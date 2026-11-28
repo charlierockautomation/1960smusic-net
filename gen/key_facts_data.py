@@ -821,6 +821,14 @@ ARTISTS = {
         ("Classic lineup", "Don Wilson, Bob Bogle, Nokie Edwards, Mel Taylor (1962 to 1968)"),
         ("Peak chart hits", "\"Walk, Don't Run\" (US No. 2, 1960); \"Perfidia\" (US No. 15); \"Walk, Don't Run '64\" (US No. 8, 1964); \"Hawaii Five-O\" (US No. 4, 1969)"),
     ]),
+    "peter-paul-and-mary": dict(years=[1962, 1963, 1969], rows=[
+        ("Origin", "New York City, New York"),
+        ("Formed", "1961"),
+        ("Genre", "Folk Rock"),
+        ("Label", "Warner Bros. (debut album, 1962)"),
+        ("Members", "Peter Yarrow, Noel Paul Stookey, Mary Travers"),
+        ("Peak chart hits", "\"Leaving on a Jet Plane\" (US No. 1, 1969); \"Puff (The Magic Dragon)\" (US No. 2, 1963); \"Blowin' in the Wind\" (US No. 2, 1963); \"If I Had a Hammer\" (US No. 10, 1962)"),
+    ]),
     "the-kinks": dict(years=[1964, 1966], rows=[
         ("Origin", "Muswell Hill, London, England"),
         ("Active", "1963-1996"),
@@ -1042,6 +1050,9 @@ SAME_AS = {
     ],
     "the-ventures": [
         "https://en.wikipedia.org/wiki/The_Ventures",
+    ],
+    "peter-paul-and-mary": [
+        "https://en.wikipedia.org/wiki/Peter,_Paul_and_Mary",
     ],
     "the-kinks": [
         "https://en.wikipedia.org/wiki/The_Kinks",

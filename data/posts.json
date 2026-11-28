@@ -2438,6 +2438,15 @@
       "description": "Walk, Don't Run was a 1954 jazz piece by Johnny Smith that The Ventures turned into a 1960 No. 2 hit. See how a Chet Atkins record started it all.",
       "date": "2026-11-28",
       "genre": "garage-surf-rock"
+    },
+    {
+      "id": "peter-paul-and-mary",
+      "title": "Peter, Paul and Mary: Folk Trio of the 1960s",
+      "slug": "/blog/artists/peter-paul-and-mary/",
+      "type": "artist-bio",
+      "description": "Peter, Paul and Mary formed in New York in 1961 and reached No. 1 with Leaving on a Jet Plane. Meet the folk trio and hear their biggest 1960s hits.",
+      "date": "2026-11-28",
+      "genre": "folk-rock"
     }
   ]
 }
