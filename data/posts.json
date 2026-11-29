@@ -2447,6 +2447,15 @@
       "description": "Peter, Paul and Mary formed in New York in 1961 and reached No. 1 with Leaving on a Jet Plane. Meet the folk trio and hear their biggest 1960s hits.",
       "date": "2026-11-28",
       "genre": "folk-rock"
+    },
+    {
+      "id": "if-i-had-a-hammer-peter-paul-and-mary-song",
+      "title": "If I Had a Hammer: Peter, Paul and Mary's 1962 Hit",
+      "slug": "/blog/songs/if-i-had-a-hammer-peter-paul-and-mary/",
+      "type": "song-story",
+      "description": "If I Had a Hammer was written by Pete Seeger and Lee Hays in 1949. Peter, Paul and Mary made it a No. 10 hit and a double Grammy winner in 1962.",
+      "date": "2026-11-28",
+      "genre": "folk-rock"
     }
   ]
 }
