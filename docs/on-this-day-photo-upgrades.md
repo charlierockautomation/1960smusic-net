@@ -49,10 +49,11 @@ September 26 (2026-11-27, Bob Dylan 1963 March on Washington photo by Rowland Sc
 domain (U.S. National Archives), reused from September 22; share image only, every card keeps its video).
 September 27 (2026-11-29, The Beach Boys 1965 Capitol Records trade photo, public domain, reused
 from the Beach Boys bio; share image only, every card keeps its video).
+October 4 (2026-11-29, The Beatles 1963 Dezo Hoffmann/Capitol publicity photo, public domain in
+the US, reused from September 16; share image only, every card keeps its video).
 
 | # | Page | Status |
 |---|------|--------|
-| 34 | /blog/on-this-day/october-4/ | pending |
 | 35 | /blog/on-this-day/october-5/ | pending |
 | 36 | /blog/on-this-day/october-6/ | pending |
 | 37 | /blog/on-this-day/october-7/ | pending |
