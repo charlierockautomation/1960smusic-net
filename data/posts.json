@@ -2476,6 +2476,15 @@
       "description": "If I Had a Hammer was written by Pete Seeger and Lee Hays in 1949. Peter, Paul and Mary made it a No. 10 hit and a double Grammy winner in 1962.",
       "date": "2026-11-28",
       "genre": "folk-rock"
+    },
+    {
+      "id": "puff-the-magic-dragon-peter-paul-and-mary-song",
+      "title": "Puff, the Magic Dragon: Peter, Paul and Mary's 1963 Hit",
+      "slug": "/blog/songs/puff-the-magic-dragon-peter-paul-and-mary/",
+      "type": "song-story",
+      "description": "Puff, the Magic Dragon began as a 1959 poem by Cornell student Leonard Lipton. Peter, Paul and Mary took it to No. 2 on the Hot 100 in 1963.",
+      "date": "2026-11-29",
+      "genre": "folk-rock"
     }
   ]
 }

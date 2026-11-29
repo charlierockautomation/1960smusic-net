@@ -44,6 +44,13 @@ SONGS = {
         ("Produced by", "Albert Grossman (Milt Okun, musical director)"),
         ("US peak", "No. 10, Billboard Hot 100 (1962); No. 13, Cash Box"),
     ]),
+    "puff-the-magic-dragon-peter-paul-and-mary": dict(year=1963, rows=[
+        ("Released", "January 1963 (US single, from the album Moving)"),
+        ("Label", "Warner Bros. (B-side: \"Pretty Mary\")"),
+        ("Written by", "Peter Yarrow and Leonard Lipton (from Lipton's 1959 poem)"),
+        ("Produced by", "Albert Grossman"),
+        ("US peak", "No. 2, Billboard Hot 100 (1963); No. 2, Cash Box"),
+    ]),
     "a-world-without-love-peter-and-gordon": dict(year=1964, rows=[
         ("Released", "February 1964 (UK); recorded January 21, 1964"),
         ("Label", "Columbia (UK), Capitol (US)"),
