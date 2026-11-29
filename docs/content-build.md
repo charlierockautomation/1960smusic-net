@@ -64,7 +64,7 @@ Live rows (1-119) are in [`docs/content-build-archive.md`](content-build-archive
 | 124 | Walk Don't Run | /blog/songs/walk-dont-run-ventures/ | song-story | garage-surf-rock | live | Walk, Don't Run | j81sy1Ibf9M |  |
 | 125 | Peter, Paul and Mary bio | /blog/artists/peter-paul-and-mary/ | artist-bio | folk-rock | live | Peter, Paul and Mary | XxWTDcP9Y5E | yt |
 | 126 | If I Had a Hammer | /blog/songs/if-i-had-a-hammer-peter-paul-and-mary/ | song-story | folk-rock | live | If I Had a Hammer | I0hsIdJHsuQ |  |
-| 127 | Puff, the Magic Dragon | /blog/songs/puff-the-magic-dragon-peter-paul-and-mary/ | song-story | folk-rock | not started | Puff, the Magic Dragon | z15pxWUXvLY | yt |
+| 127 | Puff, the Magic Dragon | /blog/songs/puff-the-magic-dragon-peter-paul-and-mary/ | song-story | folk-rock | live | Puff, the Magic Dragon | _1G9wO9-54c |  |
 | 128 | Leaving on a Jet Plane | /blog/songs/leaving-on-a-jet-plane-peter-paul-and-mary/ | song-story | folk-rock | not started | Leaving on a Jet Plane | F2m--R3J6f4 |  |
 | 129 | Freight Train | /blog/songs/freight-train-peter-paul-and-mary/ | song-story | folk-rock | not started | Freight Train by Peter, Paul and Mary | BZrb-ao5v3M |  |
 | 130 | The Four Tops bio | /blog/artists/the-four-tops/ | artist-bio | motown-soul | not started | The Four Tops | 2EaflX0MWRo | yt |
