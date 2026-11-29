@@ -51,6 +51,13 @@ SONGS = {
         ("Produced by", "Albert Grossman"),
         ("US peak", "No. 2, Billboard Hot 100 (1963); No. 2, Cash Box"),
     ]),
+    "leaving-on-a-jet-plane-peter-paul-and-mary": dict(year=1969, rows=[
+        ("Released", "September 1969 (US single; first on the 1967 album Album 1700)"),
+        ("Label", "Warner Bros.-Seven Arts (B-side: \"The House Song\")"),
+        ("Written by", "John Denver (written 1966)"),
+        ("Produced by", "Milt Okun"),
+        ("US peak", "No. 1, Billboard Hot 100 (December 1969); No. 1, Cash Box; No. 2, UK"),
+    ]),
     "a-world-without-love-peter-and-gordon": dict(year=1964, rows=[
         ("Released", "February 1964 (UK); recorded January 21, 1964"),
         ("Label", "Columbia (UK), Capitol (US)"),

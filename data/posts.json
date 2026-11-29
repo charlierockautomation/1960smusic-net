@@ -2485,6 +2485,15 @@
       "description": "Puff, the Magic Dragon began as a 1959 poem by Cornell student Leonard Lipton. Peter, Paul and Mary took it to No. 2 on the Hot 100 in 1963.",
       "date": "2026-11-29",
       "genre": "folk-rock"
+    },
+    {
+      "id": "leaving-on-a-jet-plane-peter-paul-and-mary-song",
+      "title": "Leaving on a Jet Plane: Peter, Paul and Mary's No. 1 Hit",
+      "slug": "/blog/songs/leaving-on-a-jet-plane-peter-paul-and-mary/",
+      "type": "song-story",
+      "description": "Leaving on a Jet Plane was written by John Denver in 1966. Peter, Paul and Mary made it their only No. 1 on the Hot 100 in December 1969.",
+      "date": "2026-11-29",
+      "genre": "folk-rock"
     }
   ]
 }
