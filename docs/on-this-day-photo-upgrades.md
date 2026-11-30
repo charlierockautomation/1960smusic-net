@@ -51,10 +51,11 @@ September 27 (2026-11-29, The Beach Boys 1965 Capitol Records trade photo, publi
 from the Beach Boys bio; share image only, every card keeps its video).
 October 4 (2026-11-29, The Beatles 1963 Dezo Hoffmann/Capitol publicity photo, public domain in
 the US, reused from September 16; share image only, every card keeps its video).
+October 5 (2026-11-30, The Beatles 1963 Dezo Hoffmann/Capitol publicity photo, public domain in
+the US, reused from October 4; share image only, every card keeps its video).
 
 | # | Page | Status |
 |---|------|--------|
-| 35 | /blog/on-this-day/october-5/ | pending |
 | 36 | /blog/on-this-day/october-6/ | pending |
 | 37 | /blog/on-this-day/october-7/ | pending |
 | 38 | /blog/on-this-day/october-8/ | pending |

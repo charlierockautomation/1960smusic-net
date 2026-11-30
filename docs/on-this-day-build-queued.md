@@ -35,7 +35,7 @@ Same columns and status values as the active file.
 | 125 | January 3 | /blog/on-this-day/january-3/ | data/on-this-day/01-03.json | live |
 | 126 | January 4 | /blog/on-this-day/january-4/ | data/on-this-day/01-04.json | live |
 | 127 | January 5 | /blog/on-this-day/january-5/ | data/on-this-day/01-05.json | live |
-| 128 | January 6 | /blog/on-this-day/january-6/ | data/on-this-day/01-06.json | not started |
+| 128 | January 6 | /blog/on-this-day/january-6/ | data/on-this-day/01-06.json | live |
 | 129 | January 7 | /blog/on-this-day/january-7/ | data/on-this-day/01-07.json | not started |
 | 130 | January 8 | /blog/on-this-day/january-8/ | data/on-this-day/01-08.json | not started |
 | 131 | January 9 | /blog/on-this-day/january-9/ | data/on-this-day/01-09.json | not started |
