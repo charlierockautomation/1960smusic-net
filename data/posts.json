@@ -2513,6 +2513,15 @@
       "description": "Freight Train by Peter, Paul and Mary was written by Elizabeth Cotten as a teenager. Their 1963 recording credited her after years of wrong credits.",
       "date": "2026-11-30",
       "genre": "folk-rock"
+    },
+    {
+      "id": "the-four-tops",
+      "title": "The Four Tops: Motown Vocal Group of the 1960s",
+      "slug": "/blog/artists/the-four-tops/",
+      "type": "artist-bio",
+      "description": "The Four Tops were a Detroit vocal group fronted by Levi Stubbs. Holland-Dozier-Holland wrote their two No. 1 hits for Motown in 1965 and 1966.",
+      "date": "2026-11-30",
+      "genre": "motown-soul"
     }
   ]
 }

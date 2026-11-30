@@ -857,6 +857,14 @@ ARTISTS = {
         ("Members", "Peter Yarrow, Noel Paul Stookey, Mary Travers"),
         ("Peak chart hits", "\"Leaving on a Jet Plane\" (US No. 1, 1969); \"Puff (The Magic Dragon)\" (US No. 2, 1963); \"Blowin' in the Wind\" (US No. 2, 1963); \"If I Had a Hammer\" (US No. 10, 1962)"),
     ]),
+    "the-four-tops": dict(years=[1964, 1965, 1966, 1967], rows=[
+        ("Origin", "Detroit, Michigan"),
+        ("Formed", "1953 (as the Four Aims)"),
+        ("Genre", "Motown, Soul & R&B"),
+        ("Label", "Motown (signed 1963); earlier Chess, Riverside and Columbia"),
+        ("Members", "Levi Stubbs, Abdul \"Duke\" Fakir, Renaldo \"Obie\" Benson, Lawrence Payton"),
+        ("Peak chart hits", "\"I Can't Help Myself (Sugar Pie Honey Bunch)\" (US No. 1, 1965); \"Reach Out I'll Be There\" (US No. 1, 1966); \"Bernadette\" (US No. 4, 1967); \"Standing in the Shadows of Love\" (US No. 6, 1966)"),
+    ]),
     "the-kinks": dict(years=[1964, 1966], rows=[
         ("Origin", "Muswell Hill, London, England"),
         ("Active", "1963-1996"),
@@ -1081,6 +1089,9 @@ SAME_AS = {
     ],
     "peter-paul-and-mary": [
         "https://en.wikipedia.org/wiki/Peter,_Paul_and_Mary",
+    ],
+    "the-four-tops": [
+        "https://en.wikipedia.org/wiki/Four_Tops",
     ],
     "the-kinks": [
         "https://en.wikipedia.org/wiki/The_Kinks",
