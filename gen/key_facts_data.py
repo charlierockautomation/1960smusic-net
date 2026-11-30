@@ -65,6 +65,13 @@ SONGS = {
         ("Produced by", "Albert Grossman (Milt Okun, musical director)"),
         ("Chart peak", "None as a single; the album In the Wind charted on Billboard Top LPs in November 1963"),
     ]),
+    "reach-out-ill-be-there-four-tops": dict(year=1966, rows=[
+        ("Released", "August 18, 1966 (US single); on the 1967 album Reach Out"),
+        ("Label", "Motown (B-side: \"Until You Love Someone\")"),
+        ("Written by", "Holland-Dozier-Holland"),
+        ("Produced by", "Brian Holland and Lamont Dozier"),
+        ("US peak", "No. 1, Billboard Hot 100 (two weeks, October 1966); No. 1, R&B; No. 1, UK (three weeks)"),
+    ]),
     "a-world-without-love-peter-and-gordon": dict(year=1964, rows=[
         ("Released", "February 1964 (UK); recorded January 21, 1964"),
         ("Label", "Columbia (UK), Capitol (US)"),
