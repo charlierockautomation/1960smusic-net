@@ -67,7 +67,7 @@ Live rows (1-119) are in [`docs/content-build-archive.md`](content-build-archive
 | 127 | Puff, the Magic Dragon | /blog/songs/puff-the-magic-dragon-peter-paul-and-mary/ | song-story | folk-rock | live | Puff, the Magic Dragon | _1G9wO9-54c |  |
 | 128 | Leaving on a Jet Plane | /blog/songs/leaving-on-a-jet-plane-peter-paul-and-mary/ | song-story | folk-rock | live | Leaving on a Jet Plane | F2m--R3J6f4 |  |
 | 129 | Freight Train | /blog/songs/freight-train-peter-paul-and-mary/ | song-story | folk-rock | live | Freight Train by Peter, Paul and Mary | BZrb-ao5v3M |  |
-| 130 | The Four Tops bio | /blog/artists/the-four-tops/ | artist-bio | motown-soul | not started | The Four Tops | 2EaflX0MWRo | yt |
+| 130 | The Four Tops bio | /blog/artists/the-four-tops/ | artist-bio | motown-soul | live | The Four Tops | 2EaflX0MWRo | yt |
 | 131 | Reach Out I'll Be There | /blog/songs/reach-out-ill-be-there-four-tops/ | song-story | motown-soul | not started | Reach Out I'll Be There | 2EaflX0MWRo | yt |
 | 132 | I Can't Help Myself (Sugar Pie Honey Bunch) | /blog/songs/i-cant-help-myself-sugar-pie-honey-bunch-four-tops/ | song-story | motown-soul | not started | I Can't Help Myself (Sugar Pie Honey Bunch) | s3bksUSPB4c | yt |
 | 133 | Merle Haggard bio | /blog/artists/merle-haggard/ | artist-bio | country-60s | not started | Merle Haggard | 3dM03dG3zv4 |  |
