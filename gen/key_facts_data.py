@@ -72,6 +72,13 @@ SONGS = {
         ("Produced by", "Brian Holland and Lamont Dozier"),
         ("US peak", "No. 1, Billboard Hot 100 (two weeks, October 1966); No. 1, R&B; No. 1, UK (three weeks)"),
     ]),
+    "i-cant-help-myself-sugar-pie-honey-bunch-four-tops": dict(year=1965, rows=[
+        ("Released", "April 23, 1965 (US single); on Four Tops Second Album"),
+        ("Label", "Motown (B-side: \"Sad Souvenirs\")"),
+        ("Written by", "Holland-Dozier-Holland"),
+        ("Produced by", "Brian Holland and Lamont Dozier"),
+        ("US peak", "No. 1, Billboard Hot 100 (June 12 to 19 and June 26 to July 3, 1965); No. 1, R&B (nine weeks); No. 23, UK (1965)"),
+    ]),
     "a-world-without-love-peter-and-gordon": dict(year=1964, rows=[
         ("Released", "February 1964 (UK); recorded January 21, 1964"),
         ("Label", "Columbia (UK), Capitol (US)"),
