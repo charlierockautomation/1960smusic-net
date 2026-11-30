@@ -2504,6 +2504,15 @@
       "description": "Leaving on a Jet Plane was written by John Denver in 1966. Peter, Paul and Mary made it their only No. 1 on the Hot 100 in December 1969.",
       "date": "2026-11-29",
       "genre": "folk-rock"
+    },
+    {
+      "id": "freight-train-peter-paul-and-mary-song",
+      "title": "Freight Train by Peter, Paul and Mary: The Real Story",
+      "slug": "/blog/songs/freight-train-peter-paul-and-mary/",
+      "type": "song-story",
+      "description": "Freight Train by Peter, Paul and Mary was written by Elizabeth Cotten as a teenager. Their 1963 recording credited her after years of wrong credits.",
+      "date": "2026-11-30",
+      "genre": "folk-rock"
     }
   ]
 }

@@ -58,6 +58,13 @@ SONGS = {
         ("Produced by", "Milt Okun"),
         ("US peak", "No. 1, Billboard Hot 100 (December 1969); No. 1, Cash Box; No. 2, UK"),
     ]),
+    "freight-train-peter-paul-and-mary": dict(year=1963, rows=[
+        ("Released", "October 1963, track 10 on the album In the Wind (not issued as a single)"),
+        ("Label", "Warner Bros."),
+        ("Written by", "Elizabeth Cotten (written between 1906 and 1912, by her own account)"),
+        ("Produced by", "Albert Grossman (Milt Okun, musical director)"),
+        ("Chart peak", "None as a single; the album In the Wind charted on Billboard Top LPs in November 1963"),
+    ]),
     "a-world-without-love-peter-and-gordon": dict(year=1964, rows=[
         ("Released", "February 1964 (UK); recorded January 21, 1964"),
         ("Label", "Columbia (UK), Capitol (US)"),

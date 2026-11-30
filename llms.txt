@@ -83,6 +83,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [The Beatles: The Liverpool Band That Changed Music Forever](https://1960smusic.net/blog/artists/the-beatles/): How four teenagers from Liverpool became the most influential band in music history, from Hamburg's clubs to the studio innovations of Revolver and Sgt. Pepper.
 
 ## Songs
+- [Freight Train by Peter, Paul and Mary: The Real Story](https://1960smusic.net/blog/songs/freight-train-peter-paul-and-mary/): Freight Train by Peter, Paul and Mary was written by Elizabeth Cotten as a teenager. Their 1963 recording credited her after years of wrong credits.
 - [Puff, the Magic Dragon: Peter, Paul and Mary's 1963 Hit](https://1960smusic.net/blog/songs/puff-the-magic-dragon-peter-paul-and-mary/): Puff, the Magic Dragon began as a 1959 poem by Cornell student Leonard Lipton. Peter, Paul and Mary took it to No. 2 on the Hot 100 in 1963.
 - [Leaving on a Jet Plane: Peter, Paul and Mary's No. 1 Hit](https://1960smusic.net/blog/songs/leaving-on-a-jet-plane-peter-paul-and-mary/): Leaving on a Jet Plane was written by John Denver in 1966. Peter, Paul and Mary made it their only No. 1 on the Hot 100 in December 1969.
 - [Walk, Don't Run: The Story Behind The Ventures' Hit](https://1960smusic.net/blog/songs/walk-dont-run-ventures/): Walk, Don't Run was a 1954 jazz piece by Johnny Smith that The Ventures turned into a 1960 No. 2 hit. See how a Chet Atkins record started it all.
@@ -148,7 +149,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [Surfin USA by The Beach Boys: Story Behind the 1963 Hit](https://1960smusic.net/blog/songs/surfin-usa-beach-boys/): Surfin USA turned a borrowed Chuck Berry riff into The Beach Boys' first top five hit and the song that defined American surf rock in 1963.
 - [The Crystal Ship: The Doors' 1967 Breakup Ballad](https://1960smusic.net/blog/songs/the-crystal-ship-doors/): The Crystal Ship is Jim Morrison's farewell to his first serious girlfriend, a piano led ballad The Doors tucked onto their 1967 debut album.
 - [Album Strange Days: Inside The Doors' 1967 Moog Turn](https://1960smusic.net/blog/songs/strange-days-doors/): The album Strange Days pushed The Doors into darker, theatrical ground in 1967, with an early Moog vocal effect and a Sniffen Court street shoot for the cover.
-- [The End by The Doors: Story Behind the 11-Minute Epic](https://1960smusic.net/blog/songs/the-end-doors/): The End by The Doors began as a breakup song, got the band fired from the Whisky a Go Go, and became the closing epic of Apocalypse Now.
 
 ## On This Day
 - [On This Day: January 6 in 1960s Music](https://1960smusic.net/blog/on-this-day/january-6/): 12 verified 1960s music events from January 6: Magical Mystery Tour hits No. 1, the Stones open Group Scene 1964 and Pink Floyd's happening.
