@@ -53,10 +53,11 @@ October 4 (2026-11-29, The Beatles 1963 Dezo Hoffmann/Capitol publicity photo, p
 the US, reused from September 16; share image only, every card keeps its video).
 October 5 (2026-11-30, The Beatles 1963 Dezo Hoffmann/Capitol publicity photo, public domain in
 the US, reused from October 4; share image only, every card keeps its video).
+October 6 (2026-12-01, The Beatles 1963 Dezo Hoffmann/Capitol publicity photo, public domain in
+the US, reused from October 5; share image only, every card keeps its video).
 
 | # | Page | Status |
 |---|------|--------|
-| 36 | /blog/on-this-day/october-6/ | pending |
 | 37 | /blog/on-this-day/october-7/ | pending |
 | 38 | /blog/on-this-day/october-8/ | pending |
 | 39 | /blog/on-this-day/october-9/ | pending |
