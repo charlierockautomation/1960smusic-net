@@ -2570,6 +2570,15 @@
       "description": "I Can't Help Myself (Sugar Pie Honey Bunch) gave the Four Tops their first Hot 100 No. 1 in 1965. See how Holland-Dozier-Holland made it.",
       "date": "2026-11-30",
       "genre": "motown-soul"
+    },
+    {
+      "id": "merle-haggard",
+      "title": "Merle Haggard: San Quentin to No. 1 in the 1960s",
+      "slug": "/blog/artists/merle-haggard/",
+      "type": "artist-bio",
+      "description": "Merle Haggard went from San Quentin prison to the top of the country charts in the 1960s. His story, from Strangers to Mama Tried and Okie from Muskogee.",
+      "date": "2026-12-02",
+      "genre": "country-60s"
     }
   ]
 }

@@ -973,6 +973,14 @@ ARTISTS = {
         ("Band", "The Buckaroos: Don Rich, Doyle Holly, Tom Brumley, Willie Cantu"),
         ("Peak chart hits", "\"Act Naturally\" (US country No. 1, 1963); \"Love's Gonna Live Here\" (US country No. 1 for 16 weeks, 1963); \"I've Got a Tiger by the Tail\" (US country No. 1, Hot 100 No. 25, 1965)"),
     ]),
+    "merle-haggard": dict(years=[1965, 1966, 1967, 1968, 1969], rows=[
+        ("Origin", "Oildale, California, just north of Bakersfield"),
+        ("Born", "Merle Ronald Haggard, April 6, 1937; died April 6, 2016"),
+        ("Genre", "Country (Nashville Sound & Bakersfield)"),
+        ("Label", "Tally (1962), Capitol (from 1965)"),
+        ("Band", "The Strangers: Roy Nichols, Ralph Mooney, Norm Hamlet, Roy Edward Burris"),
+        ("Peak chart hits", "\"Sing Me Back Home\" (US country No. 1, 1967); \"Mama Tried\" (US country No. 1 for four weeks, 1968); \"Okie from Muskogee\" (US country No. 1 for four weeks, Hot 100 No. 41, 1969)"),
+    ]),
     "the-ronettes": dict(years=[1963, 1964, 1966], rows=[
         ("Origin", "Washington Heights, Manhattan, New York City"),
         ("Members", "Ronnie Spector (born Veronica Bennett), Estelle Bennett, Nedra Talley"),
@@ -1001,6 +1009,11 @@ ARTISTS = {
 # Herb Alpert & The Tijuana Brass: Wikipedia redirects to the Herb Alpert
 # person article (Q344822), not the group, so only MusicBrainz is kept.
 SAME_AS = {
+    "merle-haggard": [
+        "https://en.wikipedia.org/wiki/Merle_Haggard",
+        "https://www.wikidata.org/wiki/Q183092",
+        "https://musicbrainz.org/artist/deb2448c-6fdf-4d31-921e-757630515dbd",
+    ],
     "the-ronettes": [
         "https://en.wikipedia.org/wiki/The_Ronettes",
         "https://www.wikidata.org/wiki/Q530886",

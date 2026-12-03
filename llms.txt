@@ -48,6 +48,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [British Invasion: How 1960s British Rock Bands Conquered America](https://1960smusic.net/blog/genres/british-invasion/): How UK bands led by The Beatles conquered American radio, charts, and TV starting in 1964, and the sound and artists that defined the movement.
 
 ## Artists
+- [Merle Haggard: San Quentin to No. 1 in the 1960s](https://1960smusic.net/blog/artists/merle-haggard/): Merle Haggard went from San Quentin prison to the top of the country charts in the 1960s. His story, from Strangers to Mama Tried and Okie from Muskogee.
 - [The Four Tops: Motown Vocal Group of the 1960s](https://1960smusic.net/blog/artists/the-four-tops/): The Four Tops were a Detroit vocal group fronted by Levi Stubbs. Holland-Dozier-Holland wrote their two No. 1 hits for Motown in 1965 and 1966.
 - [Peter, Paul and Mary: Folk Trio of the 1960s](https://1960smusic.net/blog/artists/peter-paul-and-mary/): Peter, Paul and Mary formed in New York in 1961 and reached No. 1 with Leaving on a Jet Plane. Meet the folk trio and hear their biggest 1960s hits.
 - [Pink Floyd: Syd Barrett and the Psychedelic Years](https://1960smusic.net/blog/artists/pink-floyd/): Pink Floyd formed in London in 1965 around Syd Barrett. Read about the early singles, The Piper at the Gates of Dawn, Gilmour's arrival and Barrett's exit.
@@ -216,7 +217,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [On This Day: November 9 in 1960s Music](https://1960smusic.net/blog/on-this-day/november-9/): 11 verified 1960s music events from November 9: Brian Epstein sees the Beatles, Rolling Stone launches, and Hey Jude tops the Hot 100.
 - [On This Day: November 4 in 1960s Music](https://1960smusic.net/blog/on-this-day/november-4/): 8 verified 1960s music events from November 4: the Beatles ask the Royal Variety crowd to rattle their jewellery, Dylan gives his first solo concert, and Horton plays his last show.
 - [On This Day: November 5 in 1960s Music](https://1960smusic.net/blog/on-this-day/november-5/): 7 verified 1960s music events from November 5: Johnny Horton dies in a Texas crash, the Beatles play Slough the day after the Royal Variety show, and the Monkees top the Hot 100.
-- [On This Day: November 6 in 1960s Music](https://1960smusic.net/blog/on-this-day/november-6/): 9 verified 1960s music events from November 6: Bob Dylan records All Along the Watchtower in Nashville, the Beatles play Southampton, and Jimmy Dean's Big Bad John tops the Hot 100.
 
 ## Trending
 - [Dolly Parton's Catalog Is Surging. It Started With "Dumb Blonde"](https://1960smusic.net/blog/trending/dolly-parton-dumb-blonde/): Dolly Parton's streams are surging after her death. The real story behind Dumb Blonde, her 1967 breakthrough single, and how it led to The Porter Wagoner Show.
