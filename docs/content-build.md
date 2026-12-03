@@ -70,7 +70,7 @@ Live rows (1-119) are in [`docs/content-build-archive.md`](content-build-archive
 | 130 | The Four Tops bio | /blog/artists/the-four-tops/ | artist-bio | motown-soul | live | The Four Tops | 2EaflX0MWRo | yt |
 | 131 | Reach Out I'll Be There | /blog/songs/reach-out-ill-be-there-four-tops/ | song-story | motown-soul | live | Reach Out I'll Be There | 2EaflX0MWRo | yt |
 | 132 | I Can't Help Myself (Sugar Pie Honey Bunch) | /blog/songs/i-cant-help-myself-sugar-pie-honey-bunch-four-tops/ | song-story | motown-soul | live | I Can't Help Myself (Sugar Pie Honey Bunch) | s3bksUSPB4c | yt |
-| 133 | Merle Haggard bio | /blog/artists/merle-haggard/ | artist-bio | country-60s | not started | Merle Haggard | 3dM03dG3zv4 |  |
+| 133 | Merle Haggard bio | /blog/artists/merle-haggard/ | artist-bio | country-60s | live | Merle Haggard | 3dM03dG3zv4 |  |
 | 134 | Okie from Muskogee | /blog/songs/okie-from-muskogee-merle-haggard/ | song-story | country-60s | not started | Okie from Muskogee | 3dM03dG3zv4 |  |
 | 135 | Mama Tried | /blog/songs/mama-tried-merle-haggard/ | song-story | country-60s | not started | Mama Tried by Merle Haggard | loT_pYzi3Vw |  |
 | 136 | The Crystals bio | /blog/artists/the-crystals/ | artist-bio | pop-brill-building | not started | The Crystals | S-OTd7DXjlo |  |
