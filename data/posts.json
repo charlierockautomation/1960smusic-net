@@ -2588,6 +2588,15 @@
       "description": "Okie from Muskogee hit No. 1 on the country chart in 1969. See how Merle Haggard wrote it, what he said it meant, and how his view changed.",
       "date": "2026-12-04",
       "genre": "country-60s"
+    },
+    {
+      "id": "mama-tried-merle-haggard-song",
+      "title": "Mama Tried: Merle Haggard's 1968 Country No. 1",
+      "slug": "/blog/songs/mama-tried-merle-haggard/",
+      "type": "song-story",
+      "description": "Mama Tried gave Merle Haggard his fifth country No. 1 in 1968. See what the song is about, why it is not literal, and how it became a classic.",
+      "date": "2026-12-04",
+      "genre": "country-60s"
     }
   ]
 }

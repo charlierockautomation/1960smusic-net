@@ -79,6 +79,13 @@ SONGS = {
         ("Produced by", "Fuzzy Owen"),
         ("US peak", "No. 1, Billboard Hot Country Singles (four weeks, from November 15, 1969); No. 41, Hot 100"),
     ]),
+    "mama-tried-merle-haggard": dict(year=1968, rows=[
+        ("Released", "July 22, 1968 (US single); title track of the album Mama Tried"),
+        ("Label", "Capitol (B-side: \"You'll Never Love Me Now\")"),
+        ("Written by", "Merle Haggard"),
+        ("Produced by", "Ken Nelson"),
+        ("US peak", "No. 1, Billboard Hot Country Singles (four weeks, August 1968)"),
+    ]),
     "i-cant-help-myself-sugar-pie-honey-bunch-four-tops": dict(year=1965, rows=[
         ("Released", "April 23, 1965 (US single); on Four Tops Second Album"),
         ("Label", "Motown (B-side: \"Sad Souvenirs\")"),
@@ -1204,6 +1211,7 @@ SONG_ALBUMS = {
     "last-train-to-clarksville-monkees": "The Monkees",
     "light-my-fire-doors": "The Doors",
     "like-a-rolling-stone-bob-dylan": "Highway 61 Revisited",
+    "mama-tried-merle-haggard": "Mama Tried",
     "my-generation-who": "My Generation",
     "okie-from-muskogee-merle-haggard": "Okie from Muskogee",
     "my-girl-temptations": "The Temptations Sing Smokey",
