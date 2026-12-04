@@ -72,6 +72,13 @@ SONGS = {
         ("Produced by", "Brian Holland and Lamont Dozier"),
         ("US peak", "No. 1, Billboard Hot 100 (two weeks, October 1966); No. 1, R&B; No. 1, UK (three weeks)"),
     ]),
+    "okie-from-muskogee-merle-haggard": dict(year=1969, rows=[
+        ("Released", "September 29, 1969 (US single); title track of the live album Okie from Muskogee"),
+        ("Label", "Capitol (B-side: \"If I Had Left It Up to You\")"),
+        ("Written by", "Merle Haggard and Roy Edward Burris"),
+        ("Produced by", "Fuzzy Owen"),
+        ("US peak", "No. 1, Billboard Hot Country Singles (four weeks, from November 15, 1969); No. 41, Hot 100"),
+    ]),
     "i-cant-help-myself-sugar-pie-honey-bunch-four-tops": dict(year=1965, rows=[
         ("Released", "April 23, 1965 (US single); on Four Tops Second Album"),
         ("Label", "Motown (B-side: \"Sad Souvenirs\")"),
@@ -1198,6 +1205,7 @@ SONG_ALBUMS = {
     "light-my-fire-doors": "The Doors",
     "like-a-rolling-stone-bob-dylan": "Highway 61 Revisited",
     "my-generation-who": "My Generation",
+    "okie-from-muskogee-merle-haggard": "Okie from Muskogee",
     "my-girl-temptations": "The Temptations Sing Smokey",
     "my-way-frank-sinatra": "My Way",
     "sherry-four-seasons": "Sherry & 11 Others",

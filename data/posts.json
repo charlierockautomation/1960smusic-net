@@ -2579,6 +2579,15 @@
       "description": "Merle Haggard went from San Quentin prison to the top of the country charts in the 1960s. His story, from Strangers to Mama Tried and Okie from Muskogee.",
       "date": "2026-12-02",
       "genre": "country-60s"
+    },
+    {
+      "id": "okie-from-muskogee-merle-haggard-song",
+      "title": "Okie from Muskogee: Merle Haggard's 1969 No. 1",
+      "slug": "/blog/songs/okie-from-muskogee-merle-haggard/",
+      "type": "song-story",
+      "description": "Okie from Muskogee hit No. 1 on the country chart in 1969. See how Merle Haggard wrote it, what he said it meant, and how his view changed.",
+      "date": "2026-12-04",
+      "genre": "country-60s"
     }
   ]
 }

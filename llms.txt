@@ -85,6 +85,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [The Beatles: The Liverpool Band That Changed Music Forever](https://1960smusic.net/blog/artists/the-beatles/): How four teenagers from Liverpool became the most influential band in music history, from Hamburg's clubs to the studio innovations of Revolver and Sgt. Pepper.
 
 ## Songs
+- [Okie from Muskogee: Merle Haggard's 1969 No. 1](https://1960smusic.net/blog/songs/okie-from-muskogee-merle-haggard/): Okie from Muskogee hit No. 1 on the country chart in 1969. See how Merle Haggard wrote it, what he said it meant, and how his view changed.
 - [Freight Train by Peter, Paul and Mary: The Real Story](https://1960smusic.net/blog/songs/freight-train-peter-paul-and-mary/): Freight Train by Peter, Paul and Mary was written by Elizabeth Cotten as a teenager. Their 1963 recording credited her after years of wrong credits.
 - [Reach Out I'll Be There: The Four Tops' 1966 No. 1](https://1960smusic.net/blog/songs/reach-out-ill-be-there-four-tops/): Reach Out I'll Be There topped the US and UK charts in 1966. Learn how Holland-Dozier-Holland wrote it and why the Four Tops doubted it.
 - [I Can't Help Myself (Sugar Pie Honey Bunch): The Real Story](https://1960smusic.net/blog/songs/i-cant-help-myself-sugar-pie-honey-bunch-four-tops/): I Can't Help Myself (Sugar Pie Honey Bunch) gave the Four Tops their first Hot 100 No. 1 in 1965. See how Holland-Dozier-Holland made it.
@@ -149,7 +150,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [California Girls by The Beach Boys: Story of the 1965 Hit](https://1960smusic.net/blog/songs/california-girls-beach-boys/): California Girls came to Brian Wilson during his first LSD trip and became The Beach Boys' 1965 No. 3 hit. Here is the full story.
 - [Surfin' Safari by The Beach Boys: Story of the 1962 Hit](https://1960smusic.net/blog/songs/surfin-safari-beach-boys/): Surfin' Safari by The Beach Boys was the band's first Capitol single in 1962. Here is how it was written, recorded and charted.
 - [Fun, Fun, Fun by The Beach Boys: Story Behind the 1964 Hit](https://1960smusic.net/blog/songs/fun-fun-fun-beach-boys/): Fun, Fun, Fun put a borrowed Chuck Berry guitar intro and a Thunderbird joyride into The Beach Boys' 1964 top five hit. Here is the full story.
-- [Good Vibrations by The Beach Boys: Story Behind the 1966 Hit](https://1960smusic.net/blog/songs/good-vibrations-beach-boys/): Good Vibrations by The Beach Boys took seven months and four studios to build, mixing an Electro-Theremin into the pocket symphony that hit No. 1 in 1966.
 
 ## On This Day
 - [On This Day: January 9 in 1960s Music](https://1960smusic.net/blog/on-this-day/january-9/): 9 verified 1960s music events from January 9: the Beatles top both US charts, Hendrix in Stockholm and Led Zeppelin at the Fillmore West.
