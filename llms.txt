@@ -86,6 +86,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [The Beatles: The Liverpool Band That Changed Music Forever](https://1960smusic.net/blog/artists/the-beatles/): How four teenagers from Liverpool became the most influential band in music history, from Hamburg's clubs to the studio innovations of Revolver and Sgt. Pepper.
 
 ## Songs
+- [Da Doo Ron Ron: The Crystals' 1963 Wall of Sound Hit](https://1960smusic.net/blog/songs/da-doo-ron-ron-crystals/): Da Doo Ron Ron reached No. 3 in 1963. See how Spector, Barry and Greenwich made it, and why its lead singer is still debated.
 - [Okie from Muskogee: Merle Haggard's 1969 No. 1](https://1960smusic.net/blog/songs/okie-from-muskogee-merle-haggard/): Okie from Muskogee hit No. 1 on the country chart in 1969. See how Merle Haggard wrote it, what he said it meant, and how his view changed.
 - [Mama Tried: Merle Haggard's 1968 Country No. 1](https://1960smusic.net/blog/songs/mama-tried-merle-haggard/): Mama Tried gave Merle Haggard his fifth country No. 1 in 1968. See what the song is about, why it is not literal, and how it became a classic.
 - [Freight Train by Peter, Paul and Mary: The Real Story](https://1960smusic.net/blog/songs/freight-train-peter-paul-and-mary/): Freight Train by Peter, Paul and Mary was written by Elizabeth Cotten as a teenager. Their 1963 recording credited her after years of wrong credits.
@@ -149,7 +150,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [Positively 4th Street by Bob Dylan: The 1965 Single](https://1960smusic.net/blog/songs/positively-4th-street-bob-dylan/): Positively 4th Street was Bob Dylan's bitter 1965 follow-up to Like a Rolling Stone. Here is the story, the session and who the song may be about.
 - [Like a Rolling Stone by Bob Dylan: Story of the 1965 Hit](https://1960smusic.net/blog/songs/like-a-rolling-stone-bob-dylan/): Like a Rolling Stone grew from pages of verse into Bob Dylan's 1965 No. 2 hit. Here is the story of the session, the organ and the legacy.
 - [Blowin' in the Wind by Bob Dylan: Story of the 1963 Song](https://1960smusic.net/blog/songs/blowin-in-the-wind-bob-dylan/): Blowin' in the Wind began as a two-verse Greenwich Village tune in 1962. Here is how Bob Dylan's song became an anthem for a generation.
-- [California Girls by The Beach Boys: Story of the 1965 Hit](https://1960smusic.net/blog/songs/california-girls-beach-boys/): California Girls came to Brian Wilson during his first LSD trip and became The Beach Boys' 1965 No. 3 hit. Here is the full story.
 
 ## On This Day
 - [On This Day: January 14 in 1960s Music](https://1960smusic.net/blog/on-this-day/january-14/): 14 verified 1960s music events from January 14: the Human Be-In, I'm a Believer at No. 1, Bowie's first single and Dylan records Subterranean Homesick Blues.

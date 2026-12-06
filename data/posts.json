@@ -2666,6 +2666,15 @@
       "description": "The Crystals were a New York girl group produced by Phil Spector. See who really sang their hits, from He's a Rebel to Da Doo Ron Ron.",
       "date": "2026-12-06",
       "genre": "pop-brill-building"
+    },
+    {
+      "id": "da-doo-ron-ron-crystals-song",
+      "title": "Da Doo Ron Ron: The Crystals' 1963 Wall of Sound Hit",
+      "slug": "/blog/songs/da-doo-ron-ron-crystals/",
+      "type": "song-story",
+      "description": "Da Doo Ron Ron reached No. 3 in 1963. See how Spector, Barry and Greenwich made it, and why its lead singer is still debated.",
+      "date": "2026-12-06",
+      "genre": "pop-brill-building"
     }
   ]
 }

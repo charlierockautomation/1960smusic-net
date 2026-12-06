@@ -74,7 +74,7 @@ Live rows (1-119) are in [`docs/content-build-archive.md`](content-build-archive
 | 134 | Okie from Muskogee | /blog/songs/okie-from-muskogee-merle-haggard/ | song-story | country-60s | live | Okie from Muskogee | 3dM03dG3zv4 |  |
 | 135 | Mama Tried | /blog/songs/mama-tried-merle-haggard/ | song-story | country-60s | live | Mama Tried by Merle Haggard | XyRCvukVv6w | swapped from live VEVO loT_pYzi3Vw |
 | 136 | The Crystals bio | /blog/artists/the-crystals/ | artist-bio | pop-brill-building | live | The Crystals | S-OTd7DXjlo |  |
-| 137 | Da Doo Ron Ron | /blog/songs/da-doo-ron-ron-crystals/ | song-story | pop-brill-building | not started | Da Doo Ron Ron | S-OTd7DXjlo |  |
+| 137 | Da Doo Ron Ron | /blog/songs/da-doo-ron-ron-crystals/ | song-story | pop-brill-building | drafted | Da Doo Ron Ron | S-OTd7DXjlo |  |
 | 138 | Then He Kissed Me | /blog/songs/then-he-kissed-me-crystals/ | song-story | pop-brill-building | not started | Then He Kissed Me | MSkum4B162M | yt |
 
 Artist-bio YouTube IDs are the artist's first `notable_song_ids` entry in

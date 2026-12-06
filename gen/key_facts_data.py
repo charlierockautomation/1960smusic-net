@@ -15,6 +15,14 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "da-doo-ron-ron-crystals": dict(year=1963, rows=[
+        ("Released", "April 1963 (US single); recorded March 1963 at Gold Star Studios, Los Angeles"),
+        ("Label", "Philles Records (catalogue number 112)"),
+        ("Written by", "Jeff Barry, Ellie Greenwich and Phil Spector"),
+        ("Produced by", "Phil Spector (arranged by Jack Nitzsche)"),
+        ("US peak", "No. 3, Billboard Hot 100 (June 1963); No. 4, Cash Box"),
+        ("UK peak", "No. 5"),
+    ]),
     "astronomy-domine-pink-floyd": dict(year=1967, rows=[
         ("Released", "August 1967 (UK), as the opening track of The Piper at the Gates of Dawn; recorded April 1967"),
         ("Label", "EMI Columbia (UK), Tower (US)"),
