@@ -48,6 +48,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [British Invasion: How 1960s British Rock Bands Conquered America](https://1960smusic.net/blog/genres/british-invasion/): How UK bands led by The Beatles conquered American radio, charts, and TV starting in 1964, and the sound and artists that defined the movement.
 
 ## Artists
+- [The Crystals: Girl Group Behind Da Doo Ron Ron](https://1960smusic.net/blog/artists/the-crystals/): The Crystals were a New York girl group produced by Phil Spector. See who really sang their hits, from He's a Rebel to Da Doo Ron Ron.
 - [Merle Haggard: San Quentin to No. 1 in the 1960s](https://1960smusic.net/blog/artists/merle-haggard/): Merle Haggard went from San Quentin prison to the top of the country charts in the 1960s. His story, from Strangers to Mama Tried and Okie from Muskogee.
 - [The Four Tops: Motown Vocal Group of the 1960s](https://1960smusic.net/blog/artists/the-four-tops/): The Four Tops were a Detroit vocal group fronted by Levi Stubbs. Holland-Dozier-Holland wrote their two No. 1 hits for Motown in 1965 and 1966.
 - [Peter, Paul and Mary: Folk Trio of the 1960s](https://1960smusic.net/blog/artists/peter-paul-and-mary/): Peter, Paul and Mary formed in New York in 1961 and reached No. 1 with Leaving on a Jet Plane. Meet the folk trio and hear their biggest 1960s hits.
@@ -149,7 +150,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [Like a Rolling Stone by Bob Dylan: Story of the 1965 Hit](https://1960smusic.net/blog/songs/like-a-rolling-stone-bob-dylan/): Like a Rolling Stone grew from pages of verse into Bob Dylan's 1965 No. 2 hit. Here is the story of the session, the organ and the legacy.
 - [Blowin' in the Wind by Bob Dylan: Story of the 1963 Song](https://1960smusic.net/blog/songs/blowin-in-the-wind-bob-dylan/): Blowin' in the Wind began as a two-verse Greenwich Village tune in 1962. Here is how Bob Dylan's song became an anthem for a generation.
 - [California Girls by The Beach Boys: Story of the 1965 Hit](https://1960smusic.net/blog/songs/california-girls-beach-boys/): California Girls came to Brian Wilson during his first LSD trip and became The Beach Boys' 1965 No. 3 hit. Here is the full story.
-- [Surfin' Safari by The Beach Boys: Story of the 1962 Hit](https://1960smusic.net/blog/songs/surfin-safari-beach-boys/): Surfin' Safari by The Beach Boys was the band's first Capitol single in 1962. Here is how it was written, recorded and charted.
 
 ## On This Day
 - [On This Day: January 14 in 1960s Music](https://1960smusic.net/blog/on-this-day/january-14/): 14 verified 1960s music events from January 14: the Human Be-In, I'm a Believer at No. 1, Bowie's first single and Dylan records Subterranean Homesick Blues.

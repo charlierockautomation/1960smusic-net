@@ -893,6 +893,15 @@ ARTISTS = {
         ("Members", "Levi Stubbs, Abdul \"Duke\" Fakir, Renaldo \"Obie\" Benson, Lawrence Payton"),
         ("Peak chart hits", "\"I Can't Help Myself (Sugar Pie Honey Bunch)\" (US No. 1, 1965); \"Reach Out I'll Be There\" (US No. 1, 1966); \"Bernadette\" (US No. 4, 1967); \"Standing in the Shadows of Love\" (US No. 6, 1966)"),
     ]),
+    "the-crystals": dict(years=[1961, 1962, 1963, 1964], rows=[
+        ("Origin", "New York City"),
+        ("Formed", "1961"),
+        ("Genre", "Pop & Brill Building"),
+        ("Label", "Philles Records (1961-1964); United Artists (from 1964)"),
+        ("Producer", "Phil Spector (all Philles singles)"),
+        ("Members", "Barbara Alston, Mary Thomas, Dolores \"Dee Dee\" Kenniebrew, Myrna Giraud, Patricia \"Patsy\" Wright; later Dolores \"La La\" Brooks and Frances Collins"),
+        ("Peak chart hits", "\"He's a Rebel\" (US No. 1, 1962); \"Da Doo Ron Ron\" (US No. 3, 1963); \"Then He Kissed Me\" (US No. 6, 1963; UK No. 2); \"Uptown\" (US No. 13, 1962)"),
+    ]),
     "the-kinks": dict(years=[1964, 1966], rows=[
         ("Origin", "Muswell Hill, London, England"),
         ("Active", "1963-1996"),
@@ -1133,6 +1142,9 @@ SAME_AS = {
     ],
     "the-four-tops": [
         "https://en.wikipedia.org/wiki/Four_Tops",
+    ],
+    "the-crystals": [
+        "https://en.wikipedia.org/wiki/The_Crystals",
     ],
     "the-kinks": [
         "https://en.wikipedia.org/wiki/The_Kinks",
