@@ -31,6 +31,14 @@ SONGS = {
         ("US peak", "No. 6, Billboard Hot 100 (1963)"),
         ("UK peak", "No. 2"),
     ]),
+    "moon-river-henry-mancini": dict(year=1961, rows=[
+        ("Released", "September 1961 (US single); album version recorded December 8, 1960 at RCA Music Center of the World, Hollywood"),
+        ("Label", "RCA Victor"),
+        ("Written by", "Henry Mancini (music) and Johnny Mercer (lyrics)"),
+        ("Produced by", "Dick Peirce and Joe Reisman"),
+        ("US peak", "No. 11, Billboard Hot 100 (December 1961); No. 5, Cash Box"),
+        ("UK peak", "No. 46"),
+    ]),
     "astronomy-domine-pink-floyd": dict(year=1967, rows=[
         ("Released", "August 1967 (UK), as the opening track of The Piper at the Gates of Dawn; recorded April 1967"),
         ("Label", "EMI Columbia (UK), Tower (US)"),

@@ -2702,6 +2702,15 @@
       "description": "Henry Mancini scored Peter Gunn, Moon River and The Pink Panther. See how he won four Oscars and 20 Grammys and topped the Hot 100 in 1969.",
       "date": "2026-12-07",
       "genre": "jazz-easy-listening"
+    },
+    {
+      "id": "moon-river-henry-mancini-song",
+      "title": "Moon River by Henry Mancini: Story of an Oscar-Winning Song",
+      "slug": "/blog/songs/moon-river-henry-mancini/",
+      "type": "song-story",
+      "description": "Moon River by Henry Mancini won the Oscar for Best Original Song. See how Mercer's lyric, Audrey Hepburn and a near-cut from the film shaped it.",
+      "date": "2026-12-07",
+      "genre": "jazz-easy-listening"
     }
   ]
 }
