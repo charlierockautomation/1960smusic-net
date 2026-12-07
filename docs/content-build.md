@@ -61,7 +61,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 140 | Moon River | /blog/songs/moon-river-henry-mancini/ | song-story | jazz-easy-listening | live | Moon River by Henry Mancini | CYcSiHRPYKA |  |
 | 141 | Days of Wine and Roses | /blog/songs/days-of-wine-and-roses-henry-mancini/ | song-story | jazz-easy-listening | live | Days of Wine and Roses | bY55VayUW9I |  |
 | 142 | The Grateful Dead bio | /blog/artists/the-grateful-dead/ | artist-bio | psychedelic-rock | live | The Grateful Dead | AlWqitKLnfs |  |
-| 143 | Dark Star | /blog/songs/dark-star-grateful-dead/ | song-story | psychedelic-rock | not started | Dark Star by The Grateful Dead | AlWqitKLnfs |  |
+| 143 | Dark Star | /blog/songs/dark-star-grateful-dead/ | song-story | psychedelic-rock | live | Dark Star by The Grateful Dead | AlWqitKLnfs |  |
 | 144 | The Kingsmen bio | /blog/artists/the-kingsmen/ | artist-bio | garage-surf-rock | not started | The Kingsmen | CfRZNNyQoF0 | yt |
 | 145 | Louie Louie | /blog/songs/louie-louie-kingsmen/ | song-story | garage-surf-rock | not started | Louie Louie by The Kingsmen | CfRZNNyQoF0 | yt |
 | 146 | The Mamas & The Papas bio | /blog/artists/the-mamas-and-the-papas/ | artist-bio | folk-rock | not started | The Mamas & The Papas | N-aK6JnyFmk | yt |
