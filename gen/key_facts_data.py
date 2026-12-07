@@ -23,6 +23,14 @@ SONGS = {
         ("US peak", "No. 3, Billboard Hot 100 (June 1963); No. 4, Cash Box"),
         ("UK peak", "No. 5"),
     ]),
+    "then-he-kissed-me-crystals": dict(year=1963, rows=[
+        ("Released", "Mid-1963 (US single); recorded at Gold Star Studios, Los Angeles"),
+        ("Label", "Philles Records (catalogue number 115)"),
+        ("Written by", "Jeff Barry, Ellie Greenwich and Phil Spector"),
+        ("Produced by", "Phil Spector (arranged by Jack Nitzsche)"),
+        ("US peak", "No. 6, Billboard Hot 100 (1963)"),
+        ("UK peak", "No. 2"),
+    ]),
     "astronomy-domine-pink-floyd": dict(year=1967, rows=[
         ("Released", "August 1967 (UK), as the opening track of The Piper at the Gates of Dawn; recorded April 1967"),
         ("Label", "EMI Columbia (UK), Tower (US)"),
