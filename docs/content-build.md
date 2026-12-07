@@ -57,7 +57,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 
 | # | Title | Slug | Type | Genre | Status | Focus Keyword | YouTube ID | Flag |
 |---|-------|------|------|-------|--------|----------------|------------|------|
-| 139 | Henry Mancini bio | /blog/artists/henry-mancini/ | artist-bio | jazz-easy-listening | not started | Henry Mancini | CYcSiHRPYKA |  |
+| 139 | Henry Mancini bio | /blog/artists/henry-mancini/ | artist-bio | jazz-easy-listening | live | Henry Mancini | CYcSiHRPYKA |  |
 | 140 | Moon River | /blog/songs/moon-river-henry-mancini/ | song-story | jazz-easy-listening | not started | Moon River by Henry Mancini | CYcSiHRPYKA |  |
 | 141 | Days of Wine and Roses | /blog/songs/days-of-wine-and-roses-henry-mancini/ | song-story | jazz-easy-listening | not started | Days of Wine and Roses | bY55VayUW9I |  |
 | 142 | The Grateful Dead bio | /blog/artists/the-grateful-dead/ | artist-bio | psychedelic-rock | not started | The Grateful Dead | AlWqitKLnfs |  |
