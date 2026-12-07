@@ -48,6 +48,14 @@ SONGS = {
         ("US peak", "No. 33, Billboard Hot 100 (1963); No. 10, Billboard Easy Listening"),
         ("Awards", "Academy Award for Best Original Song; Grammys for Record of the Year and Song of the Year (1964)"),
     ]),
+    "dark-star-grateful-dead": dict(year=1968, rows=[
+        ("Released", "April 1968 (single, backed with \"Born Cross-Eyed\")"),
+        ("Label", "Warner Bros."),
+        ("Written by", "Jerry Garcia (music) and Robert Hunter (lyrics); band credit varies by source"),
+        ("Produced by", "Not confirmed"),
+        ("US peak", "Did not chart"),
+        ("Best-known version", "The 1969 live recording on Live/Dead (23 minutes)"),
+    ]),
     "astronomy-domine-pink-floyd": dict(year=1967, rows=[
         ("Released", "August 1967 (UK), as the opening track of The Piper at the Gates of Dawn; recorded April 1967"),
         ("Label", "EMI Columbia (UK), Tower (US)"),

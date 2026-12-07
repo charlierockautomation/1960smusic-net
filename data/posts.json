@@ -2739,6 +2739,15 @@
       "description": "The Grateful Dead grew out of the Acid Tests into a touring legend led by Jerry Garcia. See the early albums, key songs and members behind the band.",
       "date": "2026-12-07",
       "genre": "psychedelic-rock"
+    },
+    {
+      "id": "dark-star-grateful-dead-song",
+      "title": "Dark Star by The Grateful Dead: From Flop Single to Jam Epic",
+      "slug": "/blog/songs/dark-star-grateful-dead/",
+      "type": "song-story",
+      "description": "Dark Star by The Grateful Dead flopped as a 1968 single, then grew into their great jam on Live/Dead. See how Garcia and Hunter wrote it and why fans prize it.",
+      "date": "2026-12-07",
+      "genre": "psychedelic-rock"
     }
   ]
 }
