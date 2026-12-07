@@ -253,6 +253,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://1960smusic.net/blog/artists/the-grateful-dead/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://1960smusic.net/blog/artists/the-jimi-hendrix-experience/</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>monthly</changefreq>

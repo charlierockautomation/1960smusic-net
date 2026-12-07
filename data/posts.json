@@ -2720,6 +2720,15 @@
       "description": "Days of Wine and Roses won Henry Mancini and Johnny Mercer an Oscar. See how a poem, a harrowing film and Andy Williams made it a standard.",
       "date": "2026-12-07",
       "genre": "jazz-easy-listening"
+    },
+    {
+      "id": "the-grateful-dead",
+      "title": "The Grateful Dead: From Palo Alto Jug Band to Jam Band Pioneers",
+      "slug": "/blog/artists/the-grateful-dead/",
+      "type": "artist-bio",
+      "description": "The Grateful Dead grew out of the Acid Tests into a touring legend led by Jerry Garcia. See the early albums, key songs and members behind the band.",
+      "date": "2026-12-07",
+      "genre": "psychedelic-rock"
     }
   ]
 }

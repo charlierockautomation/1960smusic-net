@@ -935,6 +935,15 @@ ARTISTS = {
         ("Members", "Barbara Alston, Mary Thomas, Dolores \"Dee Dee\" Kenniebrew, Myrna Giraud, Patricia \"Patsy\" Wright; later Dolores \"La La\" Brooks and Frances Collins"),
         ("Peak chart hits", "\"He's a Rebel\" (US No. 1, 1962); \"Da Doo Ron Ron\" (US No. 3, 1963); \"Then He Kissed Me\" (US No. 6, 1963; UK No. 2); \"Uptown\" (US No. 13, 1962)"),
     ]),
+    "the-grateful-dead": dict(years=[1966, 1967, 1968, 1969], rows=[
+        ("Origin", "Palo Alto, California"),
+        ("Active", "1965-1995"),
+        ("Genre", "Psychedelic Rock"),
+        ("Label", "Warner Bros. (1960s albums); later Grateful Dead Records and Arista"),
+        ("Members", "Jerry Garcia, Bob Weir, Phil Lesh, Bill Kreutzmann, Ron \"Pigpen\" McKernan; Mickey Hart from 1967"),
+        ("Peak chart hits", "\"Touch of Grey\" (US No. 9, 1987); \"Uncle John's Band\" (US No. 69, 1970); \"Truckin'\" (US No. 64, 1970)"),
+        ("Honors", "Rock and Roll Hall of Fame (1994)"),
+    ]),
     "henry-mancini": dict(years=[1961, 1962, 1963, 1964, 1969], rows=[
         ("Origin", "Cleveland, Ohio (raised in Aliquippa, Pennsylvania)"),
         ("Active", "1946-1994"),
@@ -1187,6 +1196,9 @@ SAME_AS = {
     ],
     "the-crystals": [
         "https://en.wikipedia.org/wiki/The_Crystals",
+    ],
+    "the-grateful-dead": [
+        "https://en.wikipedia.org/wiki/Grateful_Dead",
     ],
     "henry-mancini": [
         "https://en.wikipedia.org/wiki/Henry_Mancini",
