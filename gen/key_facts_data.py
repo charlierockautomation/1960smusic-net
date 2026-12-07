@@ -918,6 +918,15 @@ ARTISTS = {
         ("Members", "Barbara Alston, Mary Thomas, Dolores \"Dee Dee\" Kenniebrew, Myrna Giraud, Patricia \"Patsy\" Wright; later Dolores \"La La\" Brooks and Frances Collins"),
         ("Peak chart hits", "\"He's a Rebel\" (US No. 1, 1962); \"Da Doo Ron Ron\" (US No. 3, 1963); \"Then He Kissed Me\" (US No. 6, 1963; UK No. 2); \"Uptown\" (US No. 13, 1962)"),
     ]),
+    "henry-mancini": dict(years=[1961, 1962, 1963, 1964, 1969], rows=[
+        ("Origin", "Cleveland, Ohio (raised in Aliquippa, Pennsylvania)"),
+        ("Active", "1946-1994"),
+        ("Genre", "Jazz & Easy Listening"),
+        ("Label", "RCA Victor (20-year contract)"),
+        ("Key collaborators", "Blake Edwards (director), Johnny Mercer (lyricist)"),
+        ("Peak chart hits", "\"Love Theme from Romeo and Juliet\" (US No. 1, 1969); \"Moon River\" (US No. 11, 1961); \"Mr. Lucky\" (US No. 21, 1960); \"The Pink Panther Theme\" (US No. 31, 1964)"),
+        ("Awards", "Four Academy Awards, twenty Grammy Awards"),
+    ]),
     "the-kinks": dict(years=[1964, 1966], rows=[
         ("Origin", "Muswell Hill, London, England"),
         ("Active", "1963-1996"),
@@ -1161,6 +1170,9 @@ SAME_AS = {
     ],
     "the-crystals": [
         "https://en.wikipedia.org/wiki/The_Crystals",
+    ],
+    "henry-mancini": [
+        "https://en.wikipedia.org/wiki/Henry_Mancini",
     ],
     "the-kinks": [
         "https://en.wikipedia.org/wiki/The_Kinks",
