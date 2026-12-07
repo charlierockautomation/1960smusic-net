@@ -59,7 +59,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 |---|-------|------|------|-------|--------|----------------|------------|------|
 | 139 | Henry Mancini bio | /blog/artists/henry-mancini/ | artist-bio | jazz-easy-listening | live | Henry Mancini | CYcSiHRPYKA |  |
 | 140 | Moon River | /blog/songs/moon-river-henry-mancini/ | song-story | jazz-easy-listening | live | Moon River by Henry Mancini | CYcSiHRPYKA |  |
-| 141 | Days of Wine and Roses | /blog/songs/days-of-wine-and-roses-henry-mancini/ | song-story | jazz-easy-listening | not started | Days of Wine and Roses | bY55VayUW9I |  |
+| 141 | Days of Wine and Roses | /blog/songs/days-of-wine-and-roses-henry-mancini/ | song-story | jazz-easy-listening | live | Days of Wine and Roses | bY55VayUW9I |  |
 | 142 | The Grateful Dead bio | /blog/artists/the-grateful-dead/ | artist-bio | psychedelic-rock | not started | The Grateful Dead | AlWqitKLnfs |  |
 | 143 | Dark Star | /blog/songs/dark-star-grateful-dead/ | song-story | psychedelic-rock | not started | Dark Star by The Grateful Dead | AlWqitKLnfs |  |
 | 144 | The Kingsmen bio | /blog/artists/the-kingsmen/ | artist-bio | garage-surf-rock | not started | The Kingsmen | CfRZNNyQoF0 | yt |
