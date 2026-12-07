@@ -39,6 +39,15 @@ SONGS = {
         ("US peak", "No. 11, Billboard Hot 100 (December 1961); No. 5, Cash Box"),
         ("UK peak", "No. 46"),
     ]),
+    "days-of-wine-and-roses-henry-mancini": dict(year=1963, rows=[
+        ("Released", "1963 (Mancini single); written for the film, which opened December 26, 1962"),
+        ("Label", "RCA Victor (Mancini's label under his 20-year contract)"),
+        ("Written by", "Henry Mancini (music) and Johnny Mercer (lyrics)"),
+        ("Produced by", "Not confirmed"),
+        ("Film", "Days of Wine and Roses, directed by Blake Edwards"),
+        ("US peak", "No. 33, Billboard Hot 100 (1963); No. 10, Billboard Easy Listening"),
+        ("Awards", "Academy Award for Best Original Song; Grammys for Record of the Year and Song of the Year (1964)"),
+    ]),
     "astronomy-domine-pink-floyd": dict(year=1967, rows=[
         ("Released", "August 1967 (UK), as the opening track of The Piper at the Gates of Dawn; recorded April 1967"),
         ("Label", "EMI Columbia (UK), Tower (US)"),

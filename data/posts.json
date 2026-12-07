@@ -2711,6 +2711,15 @@
       "description": "Moon River by Henry Mancini won the Oscar for Best Original Song. See how Mercer's lyric, Audrey Hepburn and a near-cut from the film shaped it.",
       "date": "2026-12-07",
       "genre": "jazz-easy-listening"
+    },
+    {
+      "id": "days-of-wine-and-roses-henry-mancini-song",
+      "title": "Days of Wine and Roses: Mancini's Oscar-Winning Title Song",
+      "slug": "/blog/songs/days-of-wine-and-roses-henry-mancini/",
+      "type": "song-story",
+      "description": "Days of Wine and Roses won Henry Mancini and Johnny Mercer an Oscar. See how a poem, a harrowing film and Andy Williams made it a standard.",
+      "date": "2026-12-07",
+      "genre": "jazz-easy-listening"
     }
   ]
 }
