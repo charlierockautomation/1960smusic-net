@@ -73,7 +73,7 @@ the page, passes `check_article.py` + `publish_prep.py`, pushes only a
 `trending/YYYY-MM-DD` branch. Charlie approves before anything merges to
 `main`; post-push steps (verify_live, IndexNow, link-map) follow the normal
 pipeline. Manage at https://claude.ai/code/routines. No rotation queue file.
-The routine's repo default branch is stale (`phase-0-foundation`, no docs):
-its prompt must first run `git fetch origin main` and branch from
-`origin/main`. Sandbox cannot reach tiktok.com, wikipedia.org, vice.com,
+The repo default branch was stale (`phase-0-foundation`, no docs) until
+2026-12-07, when it was switched to `main`. The routine prompt still runs
+`git fetch origin main` and branches from `origin/main` as a harmless safety. Sandbox cannot reach tiktok.com, wikipedia.org, vice.com,
 thewrap.com unless allowed in the environment's network settings.
