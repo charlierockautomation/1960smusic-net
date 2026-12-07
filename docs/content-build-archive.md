@@ -1,6 +1,6 @@
 # Content Build Archive
 
-Live rows (through row 102) moved out of `docs/content-build.md` to keep that
+Live rows (through row 138) moved out of `docs/content-build.md` to keep that
 file short. This is a record only — for the active queue (what to build
 next), see
 [`docs/content-build.md`](content-build.md).
@@ -125,6 +125,25 @@ next), see
 | 117 | Walk On By | /blog/songs/walk-on-by-dionne-warwick/ | song-story | jazz-easy-listening | live | Walk On By | vsGsCvJWEo8 |  |
 | 118 | Do You Know the Way to San Jose | /blog/songs/do-you-know-the-way-to-san-jose-dionne-warwick/ | song-story | jazz-easy-listening | live | Do You Know the Way to San Jose | FZLa-1q-lkw |  |
 | 119 | Alfie | /blog/songs/alfie-dionne-warwick/ | song-story | jazz-easy-listening | live | Alfie by Dionne Warwick | DNXc1yy9fJw |  |
+| 120 | Pink Floyd bio | /blog/artists/pink-floyd/ | artist-bio | psychedelic-rock | live | Pink Floyd | H3DGpINHX5Q |  |
+| 121 | Arnold Layne | /blog/songs/arnold-layne-pink-floyd/ | song-story | psychedelic-rock | live | Arnold Layne by Pink Floyd | H3DGpINHX5Q |  |
+| 122 | Astronomy Domine | /blog/songs/astronomy-domine-pink-floyd/ | song-story | psychedelic-rock | live | Astronomy Domine by Pink Floyd | 8UbNbor3OqQ |  |
+| 123 | The Ventures bio | /blog/artists/the-ventures/ | artist-bio | garage-surf-rock | live | The Ventures | hIuIIqbyEIU | yt |
+| 124 | Walk Don't Run | /blog/songs/walk-dont-run-ventures/ | song-story | garage-surf-rock | live | Walk, Don't Run | j81sy1Ibf9M |  |
+| 125 | Peter, Paul and Mary bio | /blog/artists/peter-paul-and-mary/ | artist-bio | folk-rock | live | Peter, Paul and Mary | XxWTDcP9Y5E | yt |
+| 126 | If I Had a Hammer | /blog/songs/if-i-had-a-hammer-peter-paul-and-mary/ | song-story | folk-rock | live | If I Had a Hammer | I0hsIdJHsuQ |  |
+| 127 | Puff, the Magic Dragon | /blog/songs/puff-the-magic-dragon-peter-paul-and-mary/ | song-story | folk-rock | live | Puff, the Magic Dragon | _1G9wO9-54c |  |
+| 128 | Leaving on a Jet Plane | /blog/songs/leaving-on-a-jet-plane-peter-paul-and-mary/ | song-story | folk-rock | live | Leaving on a Jet Plane | F2m--R3J6f4 |  |
+| 129 | Freight Train | /blog/songs/freight-train-peter-paul-and-mary/ | song-story | folk-rock | live | Freight Train by Peter, Paul and Mary | BZrb-ao5v3M |  |
+| 130 | The Four Tops bio | /blog/artists/the-four-tops/ | artist-bio | motown-soul | live | The Four Tops | 2EaflX0MWRo | yt |
+| 131 | Reach Out I'll Be There | /blog/songs/reach-out-ill-be-there-four-tops/ | song-story | motown-soul | live | Reach Out I'll Be There | 2EaflX0MWRo | yt |
+| 132 | I Can't Help Myself (Sugar Pie Honey Bunch) | /blog/songs/i-cant-help-myself-sugar-pie-honey-bunch-four-tops/ | song-story | motown-soul | live | I Can't Help Myself (Sugar Pie Honey Bunch) | s3bksUSPB4c | yt |
+| 133 | Merle Haggard bio | /blog/artists/merle-haggard/ | artist-bio | country-60s | live | Merle Haggard | 3dM03dG3zv4 |  |
+| 134 | Okie from Muskogee | /blog/songs/okie-from-muskogee-merle-haggard/ | song-story | country-60s | live | Okie from Muskogee | 3dM03dG3zv4 |  |
+| 135 | Mama Tried | /blog/songs/mama-tried-merle-haggard/ | song-story | country-60s | live | Mama Tried by Merle Haggard | XyRCvukVv6w | swapped from live VEVO loT_pYzi3Vw |
+| 136 | The Crystals bio | /blog/artists/the-crystals/ | artist-bio | pop-brill-building | live | The Crystals | S-OTd7DXjlo |  |
+| 137 | Da Doo Ron Ron | /blog/songs/da-doo-ron-ron-crystals/ | song-story | pop-brill-building | live | Da Doo Ron Ron | S-OTd7DXjlo |  |
+| 138 | Then He Kissed Me | /blog/songs/then-he-kissed-me-crystals/ | song-story | pop-brill-building | live | Then He Kissed Me | MSkum4B162M | yt |
 
 ## Weekly refresh log
 
