@@ -47,10 +47,33 @@ Note which tier was used when reporting the page as done.
   pages (homepage, `/blog/trending/`, a relevant tool) instead.
 - At least one `/1960s/<year>/` link, woven into a sentence naming that year.
 
+## Peg ladder (set 2026-12-07): a week is never "build nothing"
+Use the FIRST source that can be verified with a citable, dated source:
+1. (a) TikTok clip, verified by search. Live TikTok embed.
+2. (b) Google Trends spike for the song or artist.
+3. (c) Spotify, Shazam, Billboard or Official Charts movement.
+4. (d) Current TV, film, trailer or ad sync placement, with a dated source.
+5. (e) Reissue, box set, documentary, biopic, Rock Hall induction or major
+   anniversary this week or next.
+6. (f) Wikipedia pageview spike: supporting evidence only, never the peg.
+
+- No TikTok source (rungs b-e): embed the song on YouTube, add
+  `<!-- TIKTOK-EXEMPT: <reason> -->`, and cite the peg in the "why it's
+  trending now" section with its source and date.
+- Never invent or guess a peg. Search snippets alone are not a source: open the
+  page, or find a second independent snippet with the same date and claim.
+- Report "no peg" only if none of (a) to (e) can be verified. Then append a
+  row to `docs/trending-log.md`: date, reason (`TikTok unreachable` /
+  `no verifiable peg` / `other`), candidates tried. Log built weeks too.
+
 ## Weekly cadence (set 2026-10-22, supersedes per-post requests)
 Cloud routine `trig_01GCntYZh1oWceGXGBxqYKHA` ("1960smusic.net weekly
-Trending draft"), Mondays 14:00 UTC: researches a resurging 1960s peg, builds
+Trending draft"), Mondays 14:00 UTC: walks the peg ladder above, builds
 the page, passes `check_article.py` + `publish_prep.py`, pushes only a
 `trending/YYYY-MM-DD` branch. Charlie approves before anything merges to
 `main`; post-push steps (verify_live, IndexNow, link-map) follow the normal
 pipeline. Manage at https://claude.ai/code/routines. No rotation queue file.
+The routine's repo default branch is stale (`phase-0-foundation`, no docs):
+its prompt must first run `git fetch origin main` and branch from
+`origin/main`. Sandbox cannot reach tiktok.com, wikipedia.org, vice.com,
+thewrap.com unless allowed in the environment's network settings.

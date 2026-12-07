@@ -84,9 +84,12 @@ matching record in `data/songs.json`.
 
 ## Trending branch check
 
-A Monday Trending routine run that succeeds but pushes no `trending/YYYY-MM-DD`
-branch means "no verifiable peg this week", not a failure. Only a failed run
-needs a look.
+A Monday Trending routine run must push a `trending/YYYY-MM-DD` branch every
+week (peg ladder in `docs/trending-posts.md`, TIKTOK-EXEMPT when no TikTok).
+No branch = something broke (before 2026-12-07 it was the stale default
+branch lacking `docs/`, plus blocked domains). Only if rungs (a)-(e) all fail
+to verify is "no peg" valid, and then it needs a dated row in
+`docs/trending-log.md` with the reason. Read that log each Monday.
 
 ## Weekly refresh log
 
