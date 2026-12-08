@@ -2766,6 +2766,15 @@
       "description": "Louie Louie by The Kingsmen began as a one-hour 1963 demo with a mumbled vocal. See how Richard Berry's song became a No. 2 hit and an FBI case.",
       "date": "2026-12-08",
       "genre": "garage-surf-rock"
+    },
+    {
+      "id": "the-mamas-and-the-papas",
+      "title": "The Mamas & The Papas: Four Voices, Six Top 10 Hits",
+      "slug": "/blog/artists/the-mamas-and-the-papas/",
+      "type": "artist-bio",
+      "description": "The Mamas & The Papas took four voices from the Virgin Islands to No. 1 with Monday, Monday. See the members, the hits, the feuds and the legacy.",
+      "date": "2026-12-08",
+      "genre": "folk-rock"
     }
   ]
 }

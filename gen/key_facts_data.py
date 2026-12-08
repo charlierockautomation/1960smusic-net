@@ -1087,6 +1087,15 @@ ARTISTS = {
         ("Songwriters", "Burt Bacharach and Hal David"),
         ("Peak chart hits", "\"I Say a Little Prayer\" (Hot 100 No. 4, 1967); \"Walk On By\" (Hot 100 No. 6, 1964); \"I'll Never Fall in Love Again\" (Hot 100 No. 6, 1969);\"Do You Know the Way to San Jose\" (Hot 100 No. 10, 1968)"),
     ]),
+    "the-mamas-and-the-papas": dict(years=[1965, 1966, 1967, 1968], rows=[
+        ("Origin", "Formed in New York City, 1965; based in Los Angeles"),
+        ("Active", "1965-1968, with a brief reunion in 1971"),
+        ("Genre", "Folk Rock"),
+        ("Label", "Dunhill Records"),
+        ("Members", "John Phillips, Michelle Phillips, Cass Elliot, Denny Doherty"),
+        ("Peak chart hits", "\"Monday, Monday\" (Hot 100 No. 1, UK No. 3, 1966); \"Dedicated to the One I Love\" (Hot 100 No. 2, UK No. 2, 1967); \"California Dreamin'\" (Hot 100 No. 4, UK No. 23, 1965-1966)"),
+        ("Honors", "Rock and Roll Hall of Fame (1998); \"California Dreamin'\" in the Grammy Hall of Fame (2001)"),
+    ]),
     "the-kingsmen": dict(years=[1963, 1964, 1965, 1966], rows=[
         ("Origin", "Portland, Oregon"),
         ("Genre", "Garage & Surf Rock"),
@@ -1274,6 +1283,11 @@ SAME_AS = {
     "dionne-warwick": [
         "https://en.wikipedia.org/wiki/Dionne_Warwick",
         "https://www.wikidata.org/wiki/Q234695",
+    ],
+    "the-mamas-and-the-papas": [
+        "https://en.wikipedia.org/wiki/The_Mamas_%26_the_Papas",
+        "https://www.wikidata.org/wiki/Q211277",
+        "https://musicbrainz.org/artist/ff294730-0315-440d-a543-54005779c15b",
     ],
     "the-kingsmen": [
         "https://en.wikipedia.org/wiki/The_Kingsmen",
