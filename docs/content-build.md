@@ -63,7 +63,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 142 | The Grateful Dead bio | /blog/artists/the-grateful-dead/ | artist-bio | psychedelic-rock | live | The Grateful Dead | AlWqitKLnfs |  |
 | 143 | Dark Star | /blog/songs/dark-star-grateful-dead/ | song-story | psychedelic-rock | live | Dark Star by The Grateful Dead | AlWqitKLnfs |  |
 | 144 | The Kingsmen bio | /blog/artists/the-kingsmen/ | artist-bio | garage-surf-rock | live | The Kingsmen | xKt75jUuKJY |  |
-| 145 | Louie Louie | /blog/songs/louie-louie-kingsmen/ | song-story | garage-surf-rock | not started | Louie Louie by The Kingsmen | CfRZNNyQoF0 | yt |
+| 145 | Louie Louie | /blog/songs/louie-louie-kingsmen/ | song-story | garage-surf-rock | live | Louie Louie by The Kingsmen | xKt75jUuKJY |  |
 | 146 | The Mamas & The Papas bio | /blog/artists/the-mamas-and-the-papas/ | artist-bio | folk-rock | not started | The Mamas & The Papas | N-aK6JnyFmk | yt |
 | 147 | California Dreamin' | /blog/songs/california-dreamin-mamas-and-the-papas/ | song-story | folk-rock | not started | California Dreamin' by The Mamas & The Papas | N-aK6JnyFmk | yt |
 | 148 | Monday, Monday | /blog/songs/monday-monday-mamas-and-the-papas/ | song-story | folk-rock | not started | Monday, Monday by The Mamas & The Papas | h81Ojd3d2rY | yt |
