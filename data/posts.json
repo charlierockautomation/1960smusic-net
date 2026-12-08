@@ -2748,6 +2748,15 @@
       "description": "Dark Star by The Grateful Dead flopped as a 1968 single, then grew into their great jam on Live/Dead. See how Garcia and Hunter wrote it and why fans prize it.",
       "date": "2026-12-07",
       "genre": "psychedelic-rock"
+    },
+    {
+      "id": "the-kingsmen",
+      "title": "The Kingsmen: The Portland Band Behind Louie Louie",
+      "slug": "/blog/artists/the-kingsmen/",
+      "type": "artist-bio",
+      "description": "The Kingsmen cut Louie Louie in one hour in 1963 and watched it hit No. 2. See the lineup split, the lawsuit, the follow-up hits and their legacy.",
+      "date": "2026-12-08",
+      "genre": "garage-surf-rock"
     }
   ]
 }

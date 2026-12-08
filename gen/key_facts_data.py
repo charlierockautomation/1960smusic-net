@@ -1079,6 +1079,13 @@ ARTISTS = {
         ("Songwriters", "Burt Bacharach and Hal David"),
         ("Peak chart hits", "\"I Say a Little Prayer\" (Hot 100 No. 4, 1967); \"Walk On By\" (Hot 100 No. 6, 1964); \"I'll Never Fall in Love Again\" (Hot 100 No. 6, 1969);\"Do You Know the Way to San Jose\" (Hot 100 No. 10, 1968)"),
     ]),
+    "the-kingsmen": dict(years=[1963, 1964, 1965, 1966], rows=[
+        ("Origin", "Portland, Oregon"),
+        ("Genre", "Garage & Surf Rock"),
+        ("Label", "Jerden (original 1963 release), Wand (national release)"),
+        ("Members", "\"Louie Louie\" lineup: Jack Ely, Lynn Easton, Mike Mitchell, Bob Nordby, Don Gallucci"),
+        ("Peak chart hits", "\"Louie Louie\" (Hot 100 No. 2, Cash Box No. 1, 1963); \"The Jolly Green Giant\" (Hot 100 No. 4, 1965); \"Money (That's What I Want)\" (Hot 100 No. 16, 1964)"),
+    ]),
 }
 
 
@@ -1259,6 +1266,11 @@ SAME_AS = {
     "dionne-warwick": [
         "https://en.wikipedia.org/wiki/Dionne_Warwick",
         "https://www.wikidata.org/wiki/Q234695",
+    ],
+    "the-kingsmen": [
+        "https://en.wikipedia.org/wiki/The_Kingsmen",
+        "https://www.wikidata.org/wiki/Q970502",
+        "https://musicbrainz.org/artist/f58654bf-c6e3-45b6-9fcc-62cf8f0021b2",
     ],
 }
 
