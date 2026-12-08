@@ -15,6 +15,14 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "louie-louie-kingsmen": dict(year=1963, rows=[
+        ("Released", "1963 (Jerden, regional), picked up nationally by Wand in October 1963; recorded April 6, 1963 at Northwestern Inc., Portland"),
+        ("Label", "Jerden 712, then Wand 143"),
+        ("Written by", "Richard Berry (1956)"),
+        ("Produced by", "Ken Chase and Jerry Dennon"),
+        ("US peak", "No. 2, Billboard Hot 100 (six non-consecutive weeks, December 1963 to January 1964); No. 1, Cash Box"),
+        ("UK peak", "No. 26"),
+    ]),
     "da-doo-ron-ron-crystals": dict(year=1963, rows=[
         ("Released", "April 1963 (US single); recorded March 1963 at Gold Star Studios, Los Angeles"),
         ("Label", "Philles Records (catalogue number 112)"),

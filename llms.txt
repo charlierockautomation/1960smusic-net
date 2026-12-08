@@ -89,6 +89,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [The Beatles: The Liverpool Band That Changed Music Forever](https://1960smusic.net/blog/artists/the-beatles/): How four teenagers from Liverpool became the most influential band in music history, from Hamburg's clubs to the studio innovations of Revolver and Sgt. Pepper.
 
 ## Songs
+- [Louie Louie by The Kingsmen: How a Garbled Demo Became a Classic](https://1960smusic.net/blog/songs/louie-louie-kingsmen/): Louie Louie by The Kingsmen began as a one-hour 1963 demo with a mumbled vocal. See how Richard Berry's song became a No. 2 hit and an FBI case.
 - [Then He Kissed Me: The Crystals' 1963 Wall of Sound Hit](https://1960smusic.net/blog/songs/then-he-kissed-me-crystals/): Then He Kissed Me reached No. 6 in the US and No. 2 in the UK in 1963. See how a studio mishap and a 15-year-old lead singer shaped it.
 - [Moon River by Henry Mancini: Story of an Oscar-Winning Song](https://1960smusic.net/blog/songs/moon-river-henry-mancini/): Moon River by Henry Mancini won the Oscar for Best Original Song. See how Mercer's lyric, Audrey Hepburn and a near-cut from the film shaped it.
 - [Days of Wine and Roses: Mancini's Oscar-Winning Title Song](https://1960smusic.net/blog/songs/days-of-wine-and-roses-henry-mancini/): Days of Wine and Roses won Henry Mancini and Johnny Mercer an Oscar. See how a poem, a harrowing film and Andy Williams made it a standard.
@@ -150,7 +151,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [Where Did Our Love Go: The Supremes' First No. 1 Story](https://1960smusic.net/blog/songs/where-did-our-love-go-supremes/): Where Did Our Love Go was the 1964 Holland-Dozier-Holland single that gave The Supremes their first No. 1. Here is how it was made and charted.
 - [You Keep Me Hangin' On: The Supremes' 1966 No. 1 Story](https://1960smusic.net/blog/songs/you-keep-me-hangin-on-supremes/): You Keep Me Hangin' On was the 1966 Holland-Dozier-Holland rocker that gave The Supremes their eighth No. 1. Here is how it was made and charted.
 - [Come See About Me: The Supremes' 1964 No. 1 Story](https://1960smusic.net/blog/songs/come-see-about-me-supremes/): Come See About Me was the 1964 Holland-Dozier-Holland hit that gave The Supremes their third straight No. 1. Here is how it was made and charted.
-- [Ring of Fire: Johnny Cash's 1963 Country No. 1 Story](https://1960smusic.net/blog/songs/ring-of-fire-johnny-cash/): Ring of Fire was Johnny Cash's 1963 country No. 1, co-written by June Carter and Merle Kilgore. Here is the story of the mariachi horns, the charts and the authorship dispute.
 
 ## On This Day
 - [On This Day: January 16 in 1960s Music](https://1960smusic.net/blog/on-this-day/january-16/): 13 verified 1960s music events from January 16: the Beatles open at the Paris Olympia, Hello, Dolly! opens, Blue Cheer debut and Come See About Me back at No. 1.

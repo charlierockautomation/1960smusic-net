@@ -2757,6 +2757,15 @@
       "description": "The Kingsmen cut Louie Louie in one hour in 1963 and watched it hit No. 2. See the lineup split, the lawsuit, the follow-up hits and their legacy.",
       "date": "2026-12-08",
       "genre": "garage-surf-rock"
+    },
+    {
+      "id": "louie-louie-kingsmen-song",
+      "title": "Louie Louie by The Kingsmen: How a Garbled Demo Became a Classic",
+      "slug": "/blog/songs/louie-louie-kingsmen/",
+      "type": "song-story",
+      "description": "Louie Louie by The Kingsmen began as a one-hour 1963 demo with a mumbled vocal. See how Richard Berry's song became a No. 2 hit and an FBI case.",
+      "date": "2026-12-08",
+      "genre": "garage-surf-rock"
     }
   ]
 }
