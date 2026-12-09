@@ -48,6 +48,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [British Invasion: How 1960s British Rock Bands Conquered America](https://1960smusic.net/blog/genres/british-invasion/): How UK bands led by The Beatles conquered American radio, charts, and TV starting in 1964, and the sound and artists that defined the movement.
 
 ## Artists
+- [Stevie Wonder: From 11-Year-Old Prodigy to Motown Hitmaker](https://1960smusic.net/blog/artists/stevie-wonder/): Stevie Wonder signed to Motown at 11 and hit No. 1 at 13. Follow his 1960s story, from Fingertips and Uptight to For Once in My Life.
 - [The Kingsmen: The Portland Band Behind Louie Louie](https://1960smusic.net/blog/artists/the-kingsmen/): The Kingsmen cut Louie Louie in one hour in 1963 and watched it hit No. 2. See the lineup split, the lawsuit, the follow-up hits and their legacy.
 - [The Mamas & The Papas: Four Voices, Six Top 10 Hits](https://1960smusic.net/blog/artists/the-mamas-and-the-papas/): The Mamas & The Papas took four voices from the Virgin Islands to No. 1 with Monday, Monday. See the members, the hits, the feuds and the legacy.
 - [Henry Mancini: The Composer Behind Moon River and The Pink Panther](https://1960smusic.net/blog/artists/henry-mancini/): Henry Mancini scored Peter Gunn, Moon River and The Pink Panther. See how he won four Oscars and 20 Grammys and topped the Hot 100 in 1969.
@@ -151,7 +152,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [Last Train to Clarksville: The Monkees' 1966 No. 1 Hit](https://1960smusic.net/blog/songs/last-train-to-clarksville-monkees/): Last Train to Clarksville was The Monkees' debut single, written by Boyce and Hart. Here is how it was made, what it means, and how it hit number one in 1966.
 - [Daydream Believer by The Monkees: 1967 No. 1 Story](https://1960smusic.net/blog/songs/daydream-believer-monkees/): Daydream Believer by The Monkees was written by John Stewart and spent four weeks at number one in 1967. Here is the story of its rejections, lyric change and recording.
 - [Baby Love by The Supremes: The 1964 No. 1 Story](https://1960smusic.net/blog/songs/baby-love-supremes/): Baby Love by The Supremes was the 1964 Holland-Dozier-Holland follow-up to Where Did Our Love Go. Here is how it was made, charted and remembered.
-- [Where Did Our Love Go: The Supremes' First No. 1 Story](https://1960smusic.net/blog/songs/where-did-our-love-go-supremes/): Where Did Our Love Go was the 1964 Holland-Dozier-Holland single that gave The Supremes their first No. 1. Here is how it was made and charted.
 
 ## On This Day
 - [On This Day: January 17 in 1960s Music](https://1960smusic.net/blog/on-this-day/january-17/): 11 verified 1960s music events from January 17: Lennon starts A Day in the Life, Penny Lane is finished and Yellow Submarine reaches the UK.

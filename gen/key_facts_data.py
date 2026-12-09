@@ -1103,6 +1103,14 @@ ARTISTS = {
         ("Songwriters", "Burt Bacharach and Hal David"),
         ("Peak chart hits", "\"I Say a Little Prayer\" (Hot 100 No. 4, 1967); \"Walk On By\" (Hot 100 No. 6, 1964); \"I'll Never Fall in Love Again\" (Hot 100 No. 6, 1969);\"Do You Know the Way to San Jose\" (Hot 100 No. 10, 1968)"),
     ]),
+    "stevie-wonder": dict(years=[1963, 1965, 1967, 1968, 1969], rows=[
+        ("Origin", "Saginaw, Michigan; raised in Detroit"),
+        ("Born", "Stevland Hardaway Judkins (later Morris), May 13, 1950"),
+        ("Genre", "Motown, Soul & R&B"),
+        ("Label", "Tamla (Motown), signed 1961"),
+        ("Peak chart hits", "\"Fingertips, Pt. 2\" (Hot 100 No. 1, 1963); \"I Was Made to Love Her\" (Hot 100 No. 2, UK No. 5, 1967); \"For Once in My Life\" (Hot 100 No. 2, UK No. 3, 1968); \"Uptight (Everything's Alright)\" (Hot 100 No. 3, 1965-1966)"),
+        ("Honors", "Songwriters Hall of Fame (1983); Rock and Roll Hall of Fame (1989); 25 Grammy Awards; Presidential Medal of Freedom (2014)"),
+    ]),
     "the-mamas-and-the-papas": dict(years=[1965, 1966, 1967, 1968], rows=[
         ("Origin", "Formed in New York City, 1965; based in Los Angeles"),
         ("Active", "1965-1968, with a brief reunion in 1971"),
@@ -1131,6 +1139,11 @@ ARTISTS = {
 # Herb Alpert & The Tijuana Brass: Wikipedia redirects to the Herb Alpert
 # person article (Q344822), not the group, so only MusicBrainz is kept.
 SAME_AS = {
+    "stevie-wonder": [
+        "https://en.wikipedia.org/wiki/Stevie_Wonder",
+        "https://www.wikidata.org/wiki/Q714",
+        "https://musicbrainz.org/artist/1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e",
+    ],
     "merle-haggard": [
         "https://en.wikipedia.org/wiki/Merle_Haggard",
         "https://www.wikidata.org/wiki/Q183092",

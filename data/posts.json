@@ -2813,6 +2813,15 @@
       "description": "Monday, Monday by The Mamas & The Papas took John Phillips about 20 minutes to write. See why two members hated it and how it hit No. 1 in 1966.",
       "date": "2026-12-09",
       "genre": "folk-rock"
+    },
+    {
+      "id": "stevie-wonder",
+      "title": "Stevie Wonder: From 11-Year-Old Prodigy to Motown Hitmaker",
+      "slug": "/blog/artists/stevie-wonder/",
+      "type": "artist-bio",
+      "description": "Stevie Wonder signed to Motown at 11 and hit No. 1 at 13. Follow his 1960s story, from Fingertips and Uptight to For Once in My Life.",
+      "date": "2026-12-09",
+      "genre": "motown-soul"
     }
   ]
 }
