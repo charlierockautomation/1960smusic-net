@@ -67,10 +67,10 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 146 | The Mamas & The Papas bio | /blog/artists/the-mamas-and-the-papas/ | artist-bio | folk-rock | live | The Mamas & The Papas | oU6uUEwZ8FM |  |
 | 147 | California Dreamin' | /blog/songs/california-dreamin-mamas-and-the-papas/ | song-story | folk-rock | live | California Dreamin' by The Mamas & The Papas | oU6uUEwZ8FM |  |
 | 148 | Monday, Monday | /blog/songs/monday-monday-mamas-and-the-papas/ | song-story | folk-rock | live | Monday, Monday by The Mamas & The Papas | VsIjOKCxRSE |  |
-| 149 | Stevie Wonder bio | /blog/artists/stevie-wonder/ | artist-bio | motown-soul | not started | Stevie Wonder | l3qi3E40aWE |  |
+| 149 | Stevie Wonder bio | /blog/artists/stevie-wonder/ | artist-bio | motown-soul | live | Stevie Wonder | l3qi3E40aWE |  |
 | 150 | For Once in My Life | /blog/songs/for-once-in-my-life-stevie-wonder/ | song-story | motown-soul | not started | For Once in My Life | l3qi3E40aWE |  |
-| 151 | Uptight (Everything's Alright) | /blog/songs/uptight-everythings-alright-stevie-wonder/ | song-story | motown-soul | not started | Uptight by Stevie Wonder | kZf3Byq8oLA | yt |
-| 152 | Fingertips, Pt. 2 | /blog/songs/fingertips-pt-2-stevie-wonder/ | song-story | motown-soul | not started | Fingertips, Pt. 2 | 2cSjOxqldFs |  |
+| 151 | Uptight (Everything's Alright) | /blog/songs/uptight-everythings-alright-stevie-wonder/ | song-story | motown-soul | not started | Uptight by Stevie Wonder | HPPwO7OaTIc |  |
+| 152 | Fingertips, Pt. 2 | /blog/songs/fingertips-pt-2-stevie-wonder/ | song-story | motown-soul | not started | Fingertips, Pt. 2 | LSYFMsiNMOM |  |
 | 153 | Glen Campbell bio | /blog/artists/glen-campbell/ | artist-bio | country-60s | not started | Glen Campbell | mfMnNqn-hKg |  |
 | 154 | Gentle on My Mind | /blog/songs/gentle-on-my-mind-glen-campbell/ | song-story | country-60s | not started | Gentle on My Mind | mfMnNqn-hKg |  |
 | 155 | Wichita Lineman | /blog/songs/wichita-lineman-glen-campbell/ | song-story | country-60s | not started | Wichita Lineman by Glen Campbell | Q8P_xTBpAcY |  |
