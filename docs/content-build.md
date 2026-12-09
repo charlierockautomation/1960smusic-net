@@ -65,7 +65,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 144 | The Kingsmen bio | /blog/artists/the-kingsmen/ | artist-bio | garage-surf-rock | live | The Kingsmen | xKt75jUuKJY |  |
 | 145 | Louie Louie | /blog/songs/louie-louie-kingsmen/ | song-story | garage-surf-rock | live | Louie Louie by The Kingsmen | xKt75jUuKJY |  |
 | 146 | The Mamas & The Papas bio | /blog/artists/the-mamas-and-the-papas/ | artist-bio | folk-rock | live | The Mamas & The Papas | oU6uUEwZ8FM |  |
-| 147 | California Dreamin' | /blog/songs/california-dreamin-mamas-and-the-papas/ | song-story | folk-rock | not started | California Dreamin' by The Mamas & The Papas | N-aK6JnyFmk | yt |
+| 147 | California Dreamin' | /blog/songs/california-dreamin-mamas-and-the-papas/ | song-story | folk-rock | live | California Dreamin' by The Mamas & The Papas | oU6uUEwZ8FM |  |
 | 148 | Monday, Monday | /blog/songs/monday-monday-mamas-and-the-papas/ | song-story | folk-rock | not started | Monday, Monday by The Mamas & The Papas | h81Ojd3d2rY | yt |
 | 149 | Stevie Wonder bio | /blog/artists/stevie-wonder/ | artist-bio | motown-soul | not started | Stevie Wonder | l3qi3E40aWE |  |
 | 150 | For Once in My Life | /blog/songs/for-once-in-my-life-stevie-wonder/ | song-story | motown-soul | not started | For Once in My Life | l3qi3E40aWE |  |
