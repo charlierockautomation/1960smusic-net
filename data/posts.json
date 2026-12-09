@@ -2804,6 +2804,15 @@
       "description": "California Dreamin' by The Mamas & The Papas was written in a cold New York winter. See the flute solo, the vocal swap and the No. 4 chart run.",
       "date": "2026-12-09",
       "genre": "folk-rock"
+    },
+    {
+      "id": "monday-monday-mamas-and-the-papas-song",
+      "title": "Monday, Monday by The Mamas & The Papas: A Hit Two Members Hated",
+      "slug": "/blog/songs/monday-monday-mamas-and-the-papas/",
+      "type": "song-story",
+      "description": "Monday, Monday by The Mamas & The Papas took John Phillips about 20 minutes to write. See why two members hated it and how it hit No. 1 in 1966.",
+      "date": "2026-12-09",
+      "genre": "folk-rock"
     }
   ]
 }

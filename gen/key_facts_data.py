@@ -15,6 +15,14 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "monday-monday-mamas-and-the-papas": dict(year=1966, rows=[
+        ("Released", "March 1966 (US single); recorded December 16, 1965 at United Western Recorders, Los Angeles"),
+        ("Label", "Dunhill Records"),
+        ("Written by", "John Phillips"),
+        ("Produced by", "Lou Adler"),
+        ("US peak", "No. 1, Billboard Hot 100 (three weeks from May 7, 1966); No. 1, Cash Box"),
+        ("UK peak", "No. 3"),
+    ]),
     "california-dreamin-mamas-and-the-papas": dict(year=1965, rows=[
         ("Released", "December 1965 (US single); recorded November 1965 at United Western Recorders, Hollywood"),
         ("Label", "Dunhill Records"),
