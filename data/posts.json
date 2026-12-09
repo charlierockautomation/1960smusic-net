@@ -2795,6 +2795,15 @@
       "description": "The Mamas & The Papas took four voices from the Virgin Islands to No. 1 with Monday, Monday. See the members, the hits, the feuds and the legacy.",
       "date": "2026-12-08",
       "genre": "folk-rock"
+    },
+    {
+      "id": "california-dreamin-mamas-and-the-papas-song",
+      "title": "California Dreamin' by The Mamas & The Papas: The Real Story",
+      "slug": "/blog/songs/california-dreamin-mamas-and-the-papas/",
+      "type": "song-story",
+      "description": "California Dreamin' by The Mamas & The Papas was written in a cold New York winter. See the flute solo, the vocal swap and the No. 4 chart run.",
+      "date": "2026-12-09",
+      "genre": "folk-rock"
     }
   ]
 }
