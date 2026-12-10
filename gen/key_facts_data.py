@@ -23,6 +23,14 @@ SONGS = {
         ("US peak", "No. 1, Billboard Hot 100 (three weeks from May 7, 1966); No. 1, Cash Box"),
         ("UK peak", "No. 3"),
     ]),
+    "uptight-everythings-alright-stevie-wonder": dict(year=1965, rows=[
+        ("Released", "November 22, 1965 (US single)"),
+        ("Label", "Tamla (Motown)"),
+        ("Written by", "Stevie Wonder, Sylvia Moy and Henry Cosby"),
+        ("Produced by", "Henry Cosby and William \"Mickey\" Stevenson"),
+        ("US peak", "No. 3, Billboard Hot 100 (early 1966); No. 1, Billboard R&B (five weeks); No. 3, Cash Box"),
+        ("UK peak", "No. 14"),
+    ]),
     "for-once-in-my-life-stevie-wonder": dict(year=1968, rows=[
         ("Released", "October 1968 (US single); recorded summer 1967 at Hitsville USA Studio A, Detroit"),
         ("Label", "Tamla (Motown)"),
