@@ -23,6 +23,14 @@ SONGS = {
         ("US peak", "No. 1, Billboard Hot 100 (three weeks from May 7, 1966); No. 1, Cash Box"),
         ("UK peak", "No. 3"),
     ]),
+    "for-once-in-my-life-stevie-wonder": dict(year=1968, rows=[
+        ("Released", "October 1968 (US single); recorded summer 1967 at Hitsville USA Studio A, Detroit"),
+        ("Label", "Tamla (Motown)"),
+        ("Written by", "Ron Miller and Orlando Murden"),
+        ("Produced by", "Henry Cosby"),
+        ("US peak", "No. 2, Billboard Hot 100 and R&B chart; No. 1, Cash Box"),
+        ("UK peak", "No. 3"),
+    ]),
     "california-dreamin-mamas-and-the-papas": dict(year=1965, rows=[
         ("Released", "December 1965 (US single); recorded November 1965 at United Western Recorders, Hollywood"),
         ("Label", "Dunhill Records"),
