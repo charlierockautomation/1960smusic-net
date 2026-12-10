@@ -69,7 +69,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 148 | Monday, Monday | /blog/songs/monday-monday-mamas-and-the-papas/ | song-story | folk-rock | live | Monday, Monday by The Mamas & The Papas | VsIjOKCxRSE |  |
 | 149 | Stevie Wonder bio | /blog/artists/stevie-wonder/ | artist-bio | motown-soul | live | Stevie Wonder | l3qi3E40aWE |  |
 | 150 | For Once in My Life | /blog/songs/for-once-in-my-life-stevie-wonder/ | song-story | motown-soul | live | For Once in My Life | l3qi3E40aWE |  |
-| 151 | Uptight (Everything's Alright) | /blog/songs/uptight-everythings-alright-stevie-wonder/ | song-story | motown-soul | not started | Uptight by Stevie Wonder | HPPwO7OaTIc |  |
+| 151 | Uptight (Everything's Alright) | /blog/songs/uptight-everythings-alright-stevie-wonder/ | song-story | motown-soul | live | Uptight by Stevie Wonder | HPPwO7OaTIc |  |
 | 152 | Fingertips, Pt. 2 | /blog/songs/fingertips-pt-2-stevie-wonder/ | song-story | motown-soul | not started | Fingertips, Pt. 2 | LSYFMsiNMOM |  |
 | 153 | Glen Campbell bio | /blog/artists/glen-campbell/ | artist-bio | country-60s | not started | Glen Campbell | mfMnNqn-hKg |  |
 | 154 | Gentle on My Mind | /blog/songs/gentle-on-my-mind-glen-campbell/ | song-story | country-60s | not started | Gentle on My Mind | mfMnNqn-hKg |  |
