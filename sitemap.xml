@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://1960smusic.net/1960s/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -74,13 +74,13 @@
   </url>
   <url>
     <loc>https://1960smusic.net/about/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/about/charlie/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -687,6 +687,12 @@
   <url>
     <loc>https://1960smusic.net/blog/on-this-day/january-22/</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://1960smusic.net/blog/on-this-day/january-23/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1940,13 +1946,13 @@
   </url>
   <url>
     <loc>https://1960smusic.net/contact/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/data/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1964,13 +1970,13 @@
   </url>
   <url>
     <loc>https://1960smusic.net/privacy-policy/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/terms-of-use/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -1982,43 +1988,43 @@
   </url>
   <url>
     <loc>https://1960smusic.net/tools/60s-music-crossword/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/tools/daily/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/tools/playlist-builder/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/tools/quiz/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/tools/radio/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/tools/random-song/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://1960smusic.net/tools/trivia/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
