@@ -31,6 +31,13 @@ SONGS = {
         ("US peak", "No. 3, Billboard Hot 100 (early 1966); No. 1, Billboard R&B (five weeks); No. 3, Cash Box"),
         ("UK peak", "No. 14"),
     ]),
+    "fingertips-pt-2-stevie-wonder": dict(year=1963, rows=[
+        ("Released", "May 21, 1963 (US single, live at the Regal Theater, Chicago)"),
+        ("Label", "Tamla (Motown)"),
+        ("Written by", "Clarence Paul and Henry Cosby"),
+        ("Produced by", "Berry Gordy"),
+        ("US peak", "No. 1, Billboard Hot 100 (August 1963); No. 1, Billboard R&B"),
+    ]),
     "for-once-in-my-life-stevie-wonder": dict(year=1968, rows=[
         ("Released", "October 1968 (US single); recorded summer 1967 at Hitsville USA Studio A, Detroit"),
         ("Label", "Tamla (Motown)"),

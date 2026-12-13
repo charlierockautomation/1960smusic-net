@@ -91,6 +91,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [The Beatles: The Liverpool Band That Changed Music Forever](https://1960smusic.net/blog/artists/the-beatles/): How four teenagers from Liverpool became the most influential band in music history, from Hamburg's clubs to the studio innovations of Revolver and Sgt. Pepper.
 
 ## Songs
+- [Fingertips, Pt. 2: The Live Encore That Hit No. 1](https://1960smusic.net/blog/songs/fingertips-pt-2-stevie-wonder/): Fingertips, Pt. 2 was an encore the band did not expect. See how 13-year-old Stevie Wonder's Regal Theater recording hit No. 1 on the pop and R&B charts.
 - [For Once in My Life: The Ballad Stevie Wonder Sped Up](https://1960smusic.net/blog/songs/for-once-in-my-life-stevie-wonder/): For Once in My Life began as a slow 1965 ballad. See how Stevie Wonder sped it up, why Berry Gordy shelved it and how it hit No. 2 in 1968.
 - [Uptight: The Riff That Saved Stevie Wonder's Motown Career](https://1960smusic.net/blog/songs/uptight-everythings-alright-stevie-wonder/): Uptight by Stevie Wonder began as a riff he barely had. See how Sylvia Moy turned it into his 1965 breakthrough, a No. 3 pop and No. 1 R&B hit.
 - [California Dreamin' by The Mamas & The Papas: The Real Story](https://1960smusic.net/blog/songs/california-dreamin-mamas-and-the-papas/): California Dreamin' by The Mamas & The Papas was written in a cold New York winter. See the flute solo, the vocal swap and the No. 4 chart run.
@@ -151,7 +152,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [Purple Haze by The Jimi Hendrix Experience: 1967 Story](https://1960smusic.net/blog/songs/purple-haze-jimi-hendrix-experience/): Purple Haze by The Jimi Hendrix Experience was written in December 1966 and recorded in January 1967. Here is how the riff, the fuzz and the legend came together.
 - [Fly Me to the Moon by Frank Sinatra: 1964 Story](https://1960smusic.net/blog/songs/fly-me-to-the-moon-frank-sinatra/): Fly Me to the Moon by Frank Sinatra began as a 1954 waltz called In Other Words. Here is how Quincy Jones and Count Basie made it a swing standard that reached Apollo 10.
 - [I'm a Believer: The Monkees' 1966 Hit by Neil Diamond](https://1960smusic.net/blog/songs/im-a-believer-monkees/): I'm a Believer was The Monkees' 1966 hit, written by Neil Diamond. Here is how it was recorded, why it topped the US and UK charts, and who has covered it since.
-- [Last Train to Clarksville: The Monkees' 1966 No. 1 Hit](https://1960smusic.net/blog/songs/last-train-to-clarksville-monkees/): Last Train to Clarksville was The Monkees' debut single, written by Boyce and Hart. Here is how it was made, what it means, and how it hit number one in 1966.
 
 ## On This Day
 - [On This Day: January 23 in 1960s Music](https://1960smusic.net/blog/on-this-day/january-23/): 16 verified 1960s music events from January 23: Elvis records Suspicious Minds, Petula Clark hits No. 1 and Tony Bennett cuts a signature song.
