@@ -72,7 +72,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 151 | Uptight (Everything's Alright) | /blog/songs/uptight-everythings-alright-stevie-wonder/ | song-story | motown-soul | live | Uptight by Stevie Wonder | HPPwO7OaTIc |  |
 | 152 | Fingertips, Pt. 2 | /blog/songs/fingertips-pt-2-stevie-wonder/ | song-story | motown-soul | live | Fingertips, Pt. 2 | LSYFMsiNMOM |  |
 | 153 | Glen Campbell bio | /blog/artists/glen-campbell/ | artist-bio | country-60s | live | Glen Campbell | oWBPnxKLQl8 |  |
-| 154 | Gentle on My Mind | /blog/songs/gentle-on-my-mind-glen-campbell/ | song-story | country-60s | not started | Gentle on My Mind | oWBPnxKLQl8 (old id dead) |  |
+| 154 | Gentle on My Mind | /blog/songs/gentle-on-my-mind-glen-campbell/ | song-story | country-60s | live | Gentle on My Mind | oWBPnxKLQl8 |  |
 | 155 | Wichita Lineman | /blog/songs/wichita-lineman-glen-campbell/ | song-story | country-60s | not started | Wichita Lineman by Glen Campbell | Q8P_xTBpAcY |  |
 | 156 | By the Time I Get to Phoenix | /blog/songs/by-the-time-i-get-to-phoenix-glen-campbell/ | song-story | country-60s | not started | By the Time I Get to Phoenix | aMb681nTLIo |  |
 | 157 | The Shirelles bio | /blog/artists/the-shirelles/ | artist-bio | pop-brill-building | not started | The Shirelles | Y2e8B2CmicQ | yt |
