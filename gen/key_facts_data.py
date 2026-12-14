@@ -1150,6 +1150,14 @@ ARTISTS = {
         ("Members", "\"Louie Louie\" lineup: Jack Ely, Lynn Easton, Mike Mitchell, Bob Nordby, Don Gallucci"),
         ("Peak chart hits", "\"Louie Louie\" (Hot 100 No. 2, Cash Box No. 1, 1963); \"The Jolly Green Giant\" (Hot 100 No. 4, 1965); \"Money (That's What I Want)\" (Hot 100 No. 16, 1964)"),
     ]),
+    "glen-campbell": dict(years=[1965, 1967, 1968, 1969], rows=[
+        ("Origin", "Billstown, Arkansas; session career in Los Angeles"),
+        ("Born", "Glen Travis Campbell, April 22, 1936; died August 8, 2017"),
+        ("Genre", "Country (Nashville Sound & Bakersfield)"),
+        ("Label", "Capitol (signed 1962)"),
+        ("Peak chart hits", "\"Wichita Lineman\" (Hot 100 No. 3, UK No. 7, 1968); \"Galveston\" (Hot 100 No. 4, UK No. 14, 1969); \"By the Time I Get to Phoenix\" (Hot 100 No. 26, US country No. 2, 1967); \"Gentle on My Mind\" (Hot 100 No. 39, 1968)"),
+        ("Honors", "Country Music Hall of Fame (2005); Grammy Lifetime Achievement Award (2012); four Grammys for \"Gentle on My Mind\" and \"By the Time I Get to Phoenix\""),
+    ]),
 }
 
 
@@ -1345,6 +1353,10 @@ SAME_AS = {
         "https://en.wikipedia.org/wiki/The_Kingsmen",
         "https://www.wikidata.org/wiki/Q970502",
         "https://musicbrainz.org/artist/f58654bf-c6e3-45b6-9fcc-62cf8f0021b2",
+    ],
+    "glen-campbell": [
+        "https://en.wikipedia.org/wiki/Glen_Campbell",
+        "https://www.wikidata.org/wiki/Q162667",
     ],
 }
 

@@ -2938,6 +2938,15 @@
       "description": "Fingertips, Pt. 2 was an encore the band did not expect. See how 13-year-old Stevie Wonder's Regal Theater recording hit No. 1 on the pop and R&B charts.",
       "date": "2026-12-13",
       "genre": "motown-soul"
+    },
+    {
+      "id": "glen-campbell",
+      "title": "Glen Campbell: Wrecking Crew Guitarist to Country Pop Star",
+      "slug": "/blog/artists/glen-campbell/",
+      "type": "artist-bio",
+      "description": "Glen Campbell went from Arkansas cotton fields to Wrecking Crew guitarist and 1960s star. See how Gentle on My Mind and Wichita Lineman made him big.",
+      "date": "2026-12-14",
+      "genre": "country-60s"
     }
   ]
 }
