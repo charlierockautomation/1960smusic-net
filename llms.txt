@@ -92,6 +92,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [The Beatles: The Liverpool Band That Changed Music Forever](https://1960smusic.net/blog/artists/the-beatles/): How four teenagers from Liverpool became the most influential band in music history, from Hamburg's clubs to the studio innovations of Revolver and Sgt. Pepper.
 
 ## Songs
+- [Gentle on My Mind: From a Movie Date to a Grammy Hit](https://1960smusic.net/blog/songs/gentle-on-my-mind-glen-campbell/): Gentle on My Mind began as John Hartford's song after a movie date. See how Glen Campbell's 1967 version won Grammys and became a radio staple.
 - [Fingertips, Pt. 2: The Live Encore That Hit No. 1](https://1960smusic.net/blog/songs/fingertips-pt-2-stevie-wonder/): Fingertips, Pt. 2 was an encore the band did not expect. See how 13-year-old Stevie Wonder's Regal Theater recording hit No. 1 on the pop and R&B charts.
 - [For Once in My Life: The Ballad Stevie Wonder Sped Up](https://1960smusic.net/blog/songs/for-once-in-my-life-stevie-wonder/): For Once in My Life began as a slow 1965 ballad. See how Stevie Wonder sped it up, why Berry Gordy shelved it and how it hit No. 2 in 1968.
 - [Uptight: The Riff That Saved Stevie Wonder's Motown Career](https://1960smusic.net/blog/songs/uptight-everythings-alright-stevie-wonder/): Uptight by Stevie Wonder began as a riff he barely had. See how Sylvia Moy turned it into his 1965 breakthrough, a No. 3 pop and No. 1 R&B hit.
@@ -151,7 +152,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [My Way by Frank Sinatra: The 1968 Story Behind the Song](https://1960smusic.net/blog/songs/my-way-frank-sinatra/): My Way by Frank Sinatra began as a French pop song about a dying marriage. Here is how Paul Anka rewrote it overnight and Sinatra cut it in one take.
 - [A World Without Love: Peter and Gordon's 1964 No. 1](https://1960smusic.net/blog/songs/a-world-without-love-peter-and-gordon/): A World Without Love was a Paul McCartney song the Beatles passed on. Here is how Peter and Gordon turned it into a 1964 number one in the UK and US.
 - [Purple Haze by The Jimi Hendrix Experience: 1967 Story](https://1960smusic.net/blog/songs/purple-haze-jimi-hendrix-experience/): Purple Haze by The Jimi Hendrix Experience was written in December 1966 and recorded in January 1967. Here is how the riff, the fuzz and the legend came together.
-- [Fly Me to the Moon by Frank Sinatra: 1964 Story](https://1960smusic.net/blog/songs/fly-me-to-the-moon-frank-sinatra/): Fly Me to the Moon by Frank Sinatra began as a 1954 waltz called In Other Words. Here is how Quincy Jones and Count Basie made it a swing standard that reached Apollo 10.
 
 ## On This Day
 - [On This Day: January 25 in 1960s Music](https://1960smusic.net/blog/on-this-day/january-25/): 12 verified 1960s music events from January 25: Dylan cuts One of Us Must Know, the Beatles play Paris and Dusty Springfield debuts on the Hot 100.

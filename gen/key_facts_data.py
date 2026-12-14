@@ -46,6 +46,13 @@ SONGS = {
         ("US peak", "No. 2, Billboard Hot 100 and R&B chart; No. 1, Cash Box"),
         ("UK peak", "No. 3"),
     ]),
+    "gentle-on-my-mind-glen-campbell": dict(year=1967, rows=[
+        ("Released", "June 1967 (US single, Glen Campbell version)"),
+        ("Label", "Capitol Records"),
+        ("Written by", "John Hartford"),
+        ("Produced by", "Al De Lory"),
+        ("US peak", "No. 39, Billboard Hot 100 (1968 re-release; original 1967 release No. 62); No. 30, Billboard Hot Country Singles (1967)"),
+    ]),
     "california-dreamin-mamas-and-the-papas": dict(year=1965, rows=[
         ("Released", "December 1965 (US single); recorded November 1965 at United Western Recorders, Hollywood"),
         ("Label", "Dunhill Records"),

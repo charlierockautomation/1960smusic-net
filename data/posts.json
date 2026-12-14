@@ -2947,6 +2947,15 @@
       "description": "Glen Campbell went from Arkansas cotton fields to Wrecking Crew guitarist and 1960s star. See how Gentle on My Mind and Wichita Lineman made him big.",
       "date": "2026-12-14",
       "genre": "country-60s"
+    },
+    {
+      "id": "gentle-on-my-mind-glen-campbell-song",
+      "title": "Gentle on My Mind: From a Movie Date to a Grammy Hit",
+      "slug": "/blog/songs/gentle-on-my-mind-glen-campbell/",
+      "type": "song-story",
+      "description": "Gentle on My Mind began as John Hartford's song after a movie date. See how Glen Campbell's 1967 version won Grammys and became a radio staple.",
+      "date": "2026-12-14",
+      "genre": "country-60s"
     }
   ]
 }
