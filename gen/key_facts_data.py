@@ -53,6 +53,13 @@ SONGS = {
         ("Produced by", "Al De Lory"),
         ("US peak", "No. 39, Billboard Hot 100 (1968 re-release; original 1967 release No. 62); No. 30, Billboard Hot Country Singles (1967)"),
     ]),
+    "by-the-time-i-get-to-phoenix-glen-campbell": dict(year=1967, rows=[
+        ("Released", "1967 (US single, Glen Campbell version); recorded August 29, 1967 at Capitol Studios, Hollywood"),
+        ("Label", "Capitol Records"),
+        ("Written by", "Jimmy Webb"),
+        ("Produced by", "Al De Lory"),
+        ("US peak", "No. 26, Billboard Hot 100; No. 2, Billboard Hot Country Singles"),
+    ]),
     "wichita-lineman-glen-campbell": dict(year=1968, rows=[
         ("Released", "October 1968 (US single); recorded May and August 1968 at Capitol Studios, Hollywood"),
         ("Label", "Capitol Records"),

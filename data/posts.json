@@ -2985,6 +2985,15 @@
       "description": "Wichita Lineman by Glen Campbell began as an unfinished Jimmy Webb demo. See how the Wrecking Crew turned it into a No. 3 hit and a classic.",
       "date": "2026-12-16",
       "genre": "country-60s"
+    },
+    {
+      "id": "by-the-time-i-get-to-phoenix-glen-campbell-song",
+      "title": "By the Time I Get to Phoenix: Webb's Impossible Road Trip",
+      "slug": "/blog/songs/by-the-time-i-get-to-phoenix-glen-campbell/",
+      "type": "song-story",
+      "description": "By the Time I Get to Phoenix began as Jimmy Webb's breakup song. See how Johnny Rivers and Glen Campbell made it a country-pop classic.",
+      "date": "2026-12-16",
+      "genre": "country-60s"
     }
   ]
 }
