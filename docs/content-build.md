@@ -75,7 +75,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 154 | Gentle on My Mind | /blog/songs/gentle-on-my-mind-glen-campbell/ | song-story | country-60s | live | Gentle on My Mind | oWBPnxKLQl8 |  |
 | 155 | Wichita Lineman | /blog/songs/wichita-lineman-glen-campbell/ | song-story | country-60s | live | Wichita Lineman by Glen Campbell | Q8P_xTBpAcY |  |
 | 156 | By the Time I Get to Phoenix | /blog/songs/by-the-time-i-get-to-phoenix-glen-campbell/ | song-story | country-60s | live | By the Time I Get to Phoenix | aMb681nTLIo |  |
-| 157 | The Shirelles bio | /blog/artists/the-shirelles/ | artist-bio | pop-brill-building | not started | The Shirelles | Y2e8B2CmicQ | yt |
+| 157 | The Shirelles bio | /blog/artists/the-shirelles/ | artist-bio | pop-brill-building | live | The Shirelles | WE9iwi16rDw (queue id Y2e8B2CmicQ was a fan upload) |  |
 | 158 | Will You Love Me Tomorrow | /blog/songs/will-you-love-me-tomorrow-shirelles/ | song-story | pop-brill-building | not started | Will You Love Me Tomorrow | Y2e8B2CmicQ | yt |
 | 159 | Tony Bennett bio | /blog/artists/tony-bennett/ | artist-bio | jazz-easy-listening | not started | Tony Bennett | mP2ZaQ7Wq24 |  |
 | 160 | The Shadow of Your Smile | /blog/songs/the-shadow-of-your-smile-tony-bennett/ | song-story | jazz-easy-listening | not started | The Shadow of Your Smile | mP2ZaQ7Wq24 |  |
