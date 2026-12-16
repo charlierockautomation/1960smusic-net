@@ -2994,6 +2994,15 @@
       "description": "By the Time I Get to Phoenix began as Jimmy Webb's breakup song. See how Johnny Rivers and Glen Campbell made it a country-pop classic.",
       "date": "2026-12-16",
       "genre": "country-60s"
+    },
+    {
+      "id": "the-shirelles",
+      "title": "The Shirelles: Girl Group Pioneers From Passaic",
+      "slug": "/blog/artists/the-shirelles/",
+      "type": "artist-bio",
+      "description": "The Shirelles brought girl-group harmony to the top of the charts. See how Will You Love Me Tomorrow and Soldier Boy made them 1960s stars.",
+      "date": "2026-12-16",
+      "genre": "pop-brill-building"
     }
   ]
 }

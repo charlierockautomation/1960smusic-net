@@ -1180,6 +1180,14 @@ ARTISTS = {
         ("Peak chart hits", "\"Wichita Lineman\" (Hot 100 No. 3, UK No. 7, 1968); \"Galveston\" (Hot 100 No. 4, UK No. 14, 1969); \"By the Time I Get to Phoenix\" (Hot 100 No. 26, US country No. 2, 1967); \"Gentle on My Mind\" (Hot 100 No. 39, 1968)"),
         ("Honors", "Country Music Hall of Fame (2005); Grammy Lifetime Achievement Award (2012); four Grammys for \"Gentle on My Mind\" and \"By the Time I Get to Phoenix\""),
     ]),
+    "the-shirelles": dict(years=[1960, 1961, 1962, 1963], rows=[
+        ("Origin", "Passaic, New Jersey"),
+        ("Members", "Shirley Owens, Doris Coley, Addie \"Micki\" Harris, Beverly Lee"),
+        ("Genre", "Pop & Brill Building"),
+        ("Label", "Scepter Records (also Tiara and Decca)"),
+        ("Peak chart hits", "\"Will You Love Me Tomorrow\" (Hot 100 No. 1); \"Soldier Boy\" (Hot 100 No. 1, 1962); \"Mama Said\" (Hot 100 No. 4, 1961); \"Foolish Little Girl\" (Hot 100 No. 4, 1963)"),
+        ("Honors", "Rock and Roll Hall of Fame (1996); Vocal Group Hall of Fame (2002); Rhythm and Blues Foundation Pioneer Award (1994)"),
+    ]),
 }
 
 
@@ -1379,6 +1387,10 @@ SAME_AS = {
     "glen-campbell": [
         "https://en.wikipedia.org/wiki/Glen_Campbell",
         "https://www.wikidata.org/wiki/Q162667",
+    ],
+    "the-shirelles": [
+        "https://en.wikipedia.org/wiki/The_Shirelles",
+        "https://www.wikidata.org/wiki/Q1353426",
     ],
 }
 
