@@ -53,6 +53,14 @@ SONGS = {
         ("Produced by", "Al De Lory"),
         ("US peak", "No. 39, Billboard Hot 100 (1968 re-release; original 1967 release No. 62); No. 30, Billboard Hot Country Singles (1967)"),
     ]),
+    "wichita-lineman-glen-campbell": dict(year=1968, rows=[
+        ("Released", "October 1968 (US single); recorded May and August 1968 at Capitol Studios, Hollywood"),
+        ("Label", "Capitol Records"),
+        ("Written by", "Jimmy Webb"),
+        ("Produced by", "Al De Lory"),
+        ("US peak", "No. 3, Billboard Hot 100; No. 1, Billboard Hot Country Singles"),
+        ("UK peak", "No. 7 (1969)"),
+    ]),
     "california-dreamin-mamas-and-the-papas": dict(year=1965, rows=[
         ("Released", "December 1965 (US single); recorded November 1965 at United Western Recorders, Hollywood"),
         ("Label", "Dunhill Records"),

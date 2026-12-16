@@ -2976,6 +2976,15 @@
       "description": "Gentle on My Mind began as John Hartford's song after a movie date. See how Glen Campbell's 1967 version won Grammys and became a radio staple.",
       "date": "2026-12-14",
       "genre": "country-60s"
+    },
+    {
+      "id": "wichita-lineman-glen-campbell-song",
+      "title": "Wichita Lineman by Glen Campbell: The Unfinished Hit",
+      "slug": "/blog/songs/wichita-lineman-glen-campbell/",
+      "type": "song-story",
+      "description": "Wichita Lineman by Glen Campbell began as an unfinished Jimmy Webb demo. See how the Wrecking Crew turned it into a No. 3 hit and a classic.",
+      "date": "2026-12-16",
+      "genre": "country-60s"
     }
   ]
 }
