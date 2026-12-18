@@ -60,6 +60,14 @@ SONGS = {
         ("Produced by", "Al De Lory"),
         ("US peak", "No. 26, Billboard Hot 100; No. 2, Billboard Hot Country Singles"),
     ]),
+    "will-you-love-me-tomorrow-shirelles": dict(year=1960, rows=[
+        ("Released", "November 1960 (US single); recorded 1960 at Bell Sound Studios, New York City"),
+        ("Label", "Scepter Records"),
+        ("Written by", "Gerry Goffin (lyrics) and Carole King (music)"),
+        ("Produced by", "Luther Dixon"),
+        ("US peak", "No. 1, Billboard Hot 100 (January 1961); No. 2, Billboard R&B; No. 1, Cash Box"),
+        ("UK peak", "No. 4"),
+    ]),
     "wichita-lineman-glen-campbell": dict(year=1968, rows=[
         ("Released", "October 1968 (US single); recorded May and August 1968 at Capitol Studios, Hollywood"),
         ("Label", "Capitol Records"),
@@ -1403,6 +1411,7 @@ SAME_AS = {
 # or cover-version infobox, or a version mismatch (The Sound of Silence hit
 # single vs. the Wednesday Morning, 3 A.M. original).
 SONG_ALBUMS = {
+    "will-you-love-me-tomorrow-shirelles": "Tonight's the Night",
     "a-taste-of-honey-herb-alpert-and-the-tijuana-brass": "Whipped Cream & Other Delights",
     "a-world-without-love-peter-and-gordon": "A World Without Love",
     "baby-love-supremes": "Where Did Our Love Go",

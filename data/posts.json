@@ -3043,6 +3043,15 @@
       "description": "The Shirelles brought girl-group harmony to the top of the charts. See how Will You Love Me Tomorrow and Soldier Boy made them 1960s stars.",
       "date": "2026-12-16",
       "genre": "pop-brill-building"
+    },
+    {
+      "id": "will-you-love-me-tomorrow-shirelles-song",
+      "title": "Will You Love Me Tomorrow: Story of a Girl-Group No. 1",
+      "slug": "/blog/songs/will-you-love-me-tomorrow-shirelles/",
+      "type": "song-story",
+      "description": "Will You Love Me Tomorrow gave the Shirelles the first girl-group No. 1. See how Goffin and King wrote it and why strings changed everything.",
+      "date": "2026-12-18",
+      "genre": "pop-brill-building"
     }
   ]
 }
