@@ -78,7 +78,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 157 | The Shirelles bio | /blog/artists/the-shirelles/ | artist-bio | pop-brill-building | live | The Shirelles | WE9iwi16rDw (queue id Y2e8B2CmicQ was a fan upload) |  |
 | 158 | Will You Love Me Tomorrow | /blog/songs/will-you-love-me-tomorrow-shirelles/ | song-story | pop-brill-building | live | Will You Love Me Tomorrow | WE9iwi16rDw (queue id Y2e8B2CmicQ was a fan upload) |  |
 | 159 | Tony Bennett bio | /blog/artists/tony-bennett/ | artist-bio | jazz-easy-listening | live | Tony Bennett | mP2ZaQ7Wq24 |  |
-| 160 | The Shadow of Your Smile | /blog/songs/the-shadow-of-your-smile-tony-bennett/ | song-story | jazz-easy-listening | not started | The Shadow of Your Smile | mP2ZaQ7Wq24 |  |
+| 160 | The Shadow of Your Smile | /blog/songs/the-shadow-of-your-smile-tony-bennett/ | song-story | jazz-easy-listening | live | The Shadow of Your Smile | mP2ZaQ7Wq24 |  |
 | 161 | I Left My Heart in San Francisco | /blog/songs/i-left-my-heart-in-san-francisco-tony-bennett/ | song-story | jazz-easy-listening | not started | I Left My Heart in San Francisco | r6DUwMnDxEs |  |
 | 162 | Lucy in the Sky with Diamonds | /blog/songs/lucy-in-the-sky-with-diamonds-beatles/ | song-story | psychedelic-rock | not started | Lucy in the Sky with Diamonds | naoknj1ebqI |  |
 | 163 | Strawberry Fields Forever | /blog/songs/strawberry-fields-forever-beatles/ | song-story | psychedelic-rock | not started | Strawberry Fields Forever | HtUH9z_Oey8 |  |
