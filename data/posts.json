@@ -3110,6 +3110,15 @@
       "description": "Tony Bennett sang the Great American Songbook for seven decades. See how I Left My Heart in San Francisco defined his 1960s career.",
       "date": "2026-12-21",
       "genre": "jazz-easy-listening"
+    },
+    {
+      "id": "the-shadow-of-your-smile-tony-bennett-song",
+      "title": "The Shadow of Your Smile: A Film Theme Turned Standard",
+      "slug": "/blog/songs/the-shadow-of-your-smile-tony-bennett/",
+      "type": "song-story",
+      "description": "The Shadow of Your Smile began as a film theme. See how Tony Bennett's 1965 recording and an Oscar and Grammy win made it a standard.",
+      "date": "2026-12-21",
+      "genre": "jazz-easy-listening"
     }
   ]
 }

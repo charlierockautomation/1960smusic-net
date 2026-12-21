@@ -68,6 +68,13 @@ SONGS = {
         ("US peak", "No. 1, Billboard Hot 100 (January 1961); No. 2, Billboard R&B; No. 1, Cash Box"),
         ("UK peak", "No. 4"),
     ]),
+    "the-shadow-of-your-smile-tony-bennett": dict(year=1965, rows=[
+        ("Released", "1965 (US single, Tony Bennett version); recorded September 26, 1965"),
+        ("Label", "Columbia Records"),
+        ("Written by", "Johnny Mandel (music) and Paul Francis Webster (lyrics)"),
+        ("Produced by", "Ernie Altschuler and Allen Stanton"),
+        ("US peak", "No. 95, Billboard Hot 100; No. 8, Billboard Easy Listening"),
+    ]),
     "wichita-lineman-glen-campbell": dict(year=1968, rows=[
         ("Released", "October 1968 (US single); recorded May and August 1968 at Capitol Studios, Hollywood"),
         ("Label", "Capitol Records"),
@@ -1425,6 +1432,7 @@ SAME_AS = {
 # single vs. the Wednesday Morning, 3 A.M. original).
 SONG_ALBUMS = {
     "will-you-love-me-tomorrow-shirelles": "Tonight's the Night",
+    "the-shadow-of-your-smile-tony-bennett": "The Movie Song Album",
     "a-taste-of-honey-herb-alpert-and-the-tijuana-brass": "Whipped Cream & Other Delights",
     "a-world-without-love-peter-and-gordon": "A World Without Love",
     "baby-love-supremes": "Where Did Our Love Go",
