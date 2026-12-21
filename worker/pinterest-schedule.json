@@ -58,6 +58,20 @@
    "kind": "otd"
   },
   {
+   "url": "https://1960smusic.net/blog/artists/tony-bennett/",
+   "feed": "60s-artists",
+   "type": "artist",
+   "title": "Tony Bennett: From Astoria to San Francisco",
+   "description": "Tony Bennett sang the Great American Songbook for seven decades. See how I Left My Heart in San Francisco defined his 1960s career.",
+   "image": "https://1960smusic.net/pins/artist-tony-bennett.jpg",
+   "bytes": 128239,
+   "published": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-22"
+  },
+  {
    "url": "https://1960smusic.net/blog/trending/frankie-valli-songs/",
    "feed": "60s-music",
    "type": "trending",
@@ -108,10 +122,10 @@
    "image": "https://1960smusic.net/pins/otd-february-5.jpg",
    "bytes": 102216,
    "published": "2026-12-21",
+   "release": "2026-12-22",
    "first_seen": "2026-12-21",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-22"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/january-5/",

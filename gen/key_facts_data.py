@@ -1196,6 +1196,14 @@ ARTISTS = {
         ("Peak chart hits", "\"Will You Love Me Tomorrow\" (Hot 100 No. 1); \"Soldier Boy\" (Hot 100 No. 1, 1962); \"Mama Said\" (Hot 100 No. 4, 1961); \"Foolish Little Girl\" (Hot 100 No. 4, 1963)"),
         ("Honors", "Rock and Roll Hall of Fame (1996); Vocal Group Hall of Fame (2002); Rhythm and Blues Foundation Pioneer Award (1994)"),
     ]),
+    "tony-bennett": dict(years=[1962, 1963, 1964, 1965], rows=[
+        ("Origin", "Astoria, Queens, New York"),
+        ("Born", "Anthony Dominick Benedetto, August 3, 1926; died July 21, 2023"),
+        ("Genre", "Jazz & Easy Listening (traditional pop)"),
+        ("Label", "Columbia Records (signed 1950)"),
+        ("Peak chart hits", "\"Because of You\" (No. 1, 1951); \"I Left My Heart in San Francisco\" (Hot 100 No. 19, 1962); \"I Wanna Be Around\" (Hot 100 No. 14, 1963); \"The Good Life\" (Hot 100 No. 18, 1963)"),
+        ("Honors", "20 Grammy Awards including Lifetime Achievement; Kennedy Center Honors (2005); NEA Jazz Masters (2006)"),
+    ]),
 }
 
 
@@ -1399,6 +1407,11 @@ SAME_AS = {
     "the-shirelles": [
         "https://en.wikipedia.org/wiki/The_Shirelles",
         "https://www.wikidata.org/wiki/Q1353426",
+    ],
+    "tony-bennett": [
+        "https://en.wikipedia.org/wiki/Tony_Bennett",
+        "https://www.wikidata.org/wiki/Q296729",
+        "https://musicbrainz.org/artist/8be0594f-8c13-46bb-ab06-f93ffba5c776",
     ],
 }
 

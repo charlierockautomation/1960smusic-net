@@ -3101,6 +3101,15 @@
       "description": "Frankie Valli songs from the 1960s, from Sherry to Can't Take My Eyes Off You. See each hit's Hot 100 peak and play them all after his death at 92.",
       "date": "2026-12-21",
       "genre": "pop-brill-building"
+    },
+    {
+      "id": "tony-bennett",
+      "title": "Tony Bennett: From Astoria to San Francisco",
+      "slug": "/blog/artists/tony-bennett/",
+      "type": "artist-bio",
+      "description": "Tony Bennett sang the Great American Songbook for seven decades. See how I Left My Heart in San Francisco defined his 1960s career.",
+      "date": "2026-12-21",
+      "genre": "jazz-easy-listening"
     }
   ]
 }
