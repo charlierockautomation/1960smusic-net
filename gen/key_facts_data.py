@@ -15,6 +15,14 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "i-left-my-heart-in-san-francisco-tony-bennett": dict(year=1962, rows=[
+        ("Released", "February 2, 1962 (US single); recorded January 23, 1962"),
+        ("Label", "Columbia Records"),
+        ("Written by", "George Cory (music) and Douglass Cross (lyrics)"),
+        ("Produced by", "Ernie Altschuler"),
+        ("US peak", "No. 19, Billboard Hot 100; No. 7, Billboard Easy Listening"),
+        ("UK peak", "No. 25"),
+    ]),
     "monday-monday-mamas-and-the-papas": dict(year=1966, rows=[
         ("Released", "March 1966 (US single); recorded December 16, 1965 at United Western Recorders, Los Angeles"),
         ("Label", "Dunhill Records"),

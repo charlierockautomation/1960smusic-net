@@ -3119,6 +3119,15 @@
       "description": "The Shadow of Your Smile began as a film theme. See how Tony Bennett's 1965 recording and an Oscar and Grammy win made it a standard.",
       "date": "2026-12-21",
       "genre": "jazz-easy-listening"
+    },
+    {
+      "id": "i-left-my-heart-in-san-francisco-tony-bennett-song",
+      "title": "I Left My Heart in San Francisco: The Story of the Song",
+      "slug": "/blog/songs/i-left-my-heart-in-san-francisco-tony-bennett/",
+      "type": "song-story",
+      "description": "I Left My Heart in San Francisco was written in 1953 and reached Tony Bennett by chance. See how a B-side became his Grammy-winning signature song.",
+      "date": "2026-12-21",
+      "genre": "jazz-easy-listening"
     }
   ]
 }
