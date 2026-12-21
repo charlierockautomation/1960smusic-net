@@ -66,10 +66,10 @@
    "image": "https://1960smusic.net/pins/trending-frankie-valli-songs.jpg",
    "bytes": 140952,
    "published": "2026-12-21",
+   "release": "2026-12-22",
    "first_seen": "2026-12-21",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-22"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/december-22/",
@@ -84,6 +84,20 @@
    "first_seen": "2026-12-21",
    "new": false,
    "kind": "otd"
+  },
+  {
+   "url": "https://1960smusic.net/blog/on-this-day/february-4/",
+   "feed": "on-this-day",
+   "type": "otd",
+   "title": "February 4",
+   "description": "10 verified 1960s music events from February 4: the Beatles record Across the Universe with two fans and the Monkees top the UK albums chart.",
+   "image": "https://1960smusic.net/pins/otd-february-4.jpg",
+   "bytes": 112305,
+   "published": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-22"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/january-5/",
