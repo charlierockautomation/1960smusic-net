@@ -121,6 +121,10 @@ Before adding or editing internal links, read `link-map.md` (do not import it).
 
 Artist-bio singles tables use the playable, sortable component: @docs/singles-table.md
 
+## Pinterest Feeds
+
+Pins + slow-release RSS feeds run inside `gen/publish_prep.py` (gate `gen/check_pinterest.py`); commit `pins/` and `worker/pinterest-schedule.json` with every publish. Read `docs/pinterest-feeds.md` before touching them.
+
 ## Genre Hub Linking
 
 Live hubs + linking rules (add a new hub the same commit): @docs/genre-hub-linking.md

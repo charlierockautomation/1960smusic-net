@@ -9,7 +9,9 @@ generate_sitemap.py (every live page, real lastmod), generate_llms_txt.py,
 then `check_article.py --site` to confirm sitemap.xml and llms.txt agree
 with the pages on disk, then `validate_jsonld.py` on every page (any ERROR
 blocks; WARNs print but pass), then `validate_jsonld.py --gate` (every sitemap
-page needs BreadcrumbList; articles also Article + FAQPage). Commit the regenerated files with the tracker
+page needs BreadcrumbList; articles also Article + FAQPage), then the Pinterest
+steps (build_pins.py missing pins, pinterest_schedule.py, check_pinterest.py;
+docs/pinterest-feeds.md). Commit the regenerated files with the tracker
 updates, then ping IndexNow.
 
 Usage: python3 gen/publish_prep.py
@@ -28,6 +30,9 @@ STEPS = [
     ["check_article.py", "--site"],
     ["validate_jsonld.py", "--all"],
     ["validate_jsonld.py", "--gate"],
+    ["build_pins.py"],           # missing pins only
+    ["pinterest_schedule.py"],
+    ["check_pinterest.py"],
 ]
 
 

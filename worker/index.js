@@ -3,6 +3,9 @@
 // Daily Guessing Game leaderboard, backed by a 5-row-capped KV list.
 // Everything that isn't /api/leaderboard falls straight through to assets.
 
+import { handleFeed } from './pinterest.js';
+import pinterestSchedule from './pinterest-schedule.json';
+
 const KV_KEY = 'top5';
 const MAX_SCORE = 240; // 15 * 16, see docs on the Daily Guessing Game scoring table
 const MAX_LEVEL = 15;
@@ -100,6 +103,10 @@ async function handlePost(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname.startsWith('/feeds/')) {
+      const feed = handleFeed(request, pinterestSchedule, new Date());
+      if (feed) return feed;
+    }
     if (url.pathname === '/api/leaderboard') {
       if (request.method === 'GET') return handleGet(env);
       if (request.method === 'POST') return handlePost(request, env);
