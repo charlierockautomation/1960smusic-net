@@ -15,6 +15,13 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "lucy-in-the-sky-with-diamonds-beatles": dict(year=1967, rows=[
+        ("Released", "May 26, 1967 (UK, on the album Sgt. Pepper's Lonely Hearts Club Band; official UK date June 1); recorded February 28 to March 2, 1967"),
+        ("Label", "Parlophone"),
+        ("Written by", "Lennon-McCartney (written primarily by John Lennon)"),
+        ("Produced by", "George Martin"),
+        ("US peak", "Not released as a single by the Beatles. Elton John's 1974 cover hit No. 1 on the Billboard Hot 100 for 2 weeks (from Jan 4, 1975)."),
+    ]),
     "i-left-my-heart-in-san-francisco-tony-bennett": dict(year=1962, rows=[
         ("Released", "February 2, 1962 (US single); recorded January 23, 1962"),
         ("Label", "Columbia Records"),

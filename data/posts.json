@@ -3128,6 +3128,15 @@
       "description": "I Left My Heart in San Francisco was written in 1953 and reached Tony Bennett by chance. See how a B-side became his Grammy-winning signature song.",
       "date": "2026-12-21",
       "genre": "jazz-easy-listening"
+    },
+    {
+      "id": "lucy-in-the-sky-with-diamonds-beatles-song",
+      "title": "Lucy in the Sky with Diamonds: The Story Behind the Song",
+      "slug": "/blog/songs/lucy-in-the-sky-with-diamonds-beatles/",
+      "type": "song-story",
+      "description": "Lucy in the Sky with Diamonds began with a child's drawing. See how the Beatles built it in three studio sessions and why Lennon denied the LSD claim.",
+      "date": "2026-12-21",
+      "genre": "psychedelic-rock"
     }
   ]
 }

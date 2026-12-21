@@ -175,6 +175,17 @@ Never end with "say go" or ask approval before starting a queue row: when
 the next row is clear, start it. Charlie reviews the finished page (the
 pre-push checkpoint), not the decision to begin.
 
+## Thin Research Never Stalls a Row (Charlie, 2026-12-21)
+
+A song page never stops mid-row because search snippets are thin or the
+song was never a single. Fetch full pages (WebFetch, or `curl` into the
+scratchpad plus `node scripts/strip_html.mjs <in.html> <out.txt>`; Wikipedia `action=raw` works,
+Beatles Bible blocks `curl`). Facts that still can't be confirmed are cut,
+not guessed, and the row is finished. Non-single peak row: say so and use
+the cover/album framing (e.g. "Not released as a single by the Beatles.
+Elton John's 1974 cover hit No. 1..."). Stop only for a real decision
+Charlie must make, never for a research gap.
+
 ## Context Budget
 
 Never `@`-import large data files (link maps, datasets, logs). Keep the
