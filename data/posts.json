@@ -3175,6 +3175,15 @@
       "description": "The Standells were an LA garage band whose snarling Dirty Water hit No. 11 in 1966 and became Boston's victory anthem. Read their full story.",
       "date": "2026-12-23",
       "genre": "garage-surf-rock"
+    },
+    {
+      "id": "dirty-water-standells-song",
+      "title": "Dirty Water by The Standells: Boston's Unlikely Anthem",
+      "slug": "/blog/songs/dirty-water-standells/",
+      "type": "song-story",
+      "description": "Dirty Water by The Standells was written about Boston by an LA producer. See how the 1966 hit became a garage rock classic and a sports anthem.",
+      "date": "2026-12-23",
+      "genre": "garage-surf-rock"
     }
   ]
 }

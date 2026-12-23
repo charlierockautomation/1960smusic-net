@@ -15,6 +15,14 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "dirty-water-standells": dict(year=1965, rows=[
+        ("Released", "Late 1965 (US single, B-side \"Rari\")"),
+        ("Label", "Tower Records (a Capitol Records subsidiary)"),
+        ("Written by", "Ed Cobb (sole credit)"),
+        ("Produced by", "Ed Cobb"),
+        ("US peak", "No. 11, Billboard Hot 100; No. 8, Cash Box (1966)"),
+        ("Canada peak", "No. 11, RPM (1966)"),
+    ]),
     "strawberry-fields-forever-beatles": dict(year=1967, rows=[
         ("Released", "February 13, 1967 (US) and February 17, 1967 (UK), as a double A-side single with Penny Lane; recorded November 24 to December 21, 1966, with the final edit on December 22"),
         ("Label", "Parlophone (UK), Capitol Records (US)"),
