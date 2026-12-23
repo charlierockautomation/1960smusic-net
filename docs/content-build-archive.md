@@ -1,6 +1,6 @@
 # Content Build Archive
 
-Live rows (through row 138) moved out of `docs/content-build.md` to keep that
+Live rows (through row 165) moved out of `docs/content-build.md` to keep that
 file short. This is a record only — for the active queue (what to build
 next), see
 [`docs/content-build.md`](content-build.md).
@@ -144,6 +144,33 @@ next), see
 | 136 | The Crystals bio | /blog/artists/the-crystals/ | artist-bio | pop-brill-building | live | The Crystals | S-OTd7DXjlo |  |
 | 137 | Da Doo Ron Ron | /blog/songs/da-doo-ron-ron-crystals/ | song-story | pop-brill-building | live | Da Doo Ron Ron | S-OTd7DXjlo |  |
 | 138 | Then He Kissed Me | /blog/songs/then-he-kissed-me-crystals/ | song-story | pop-brill-building | live | Then He Kissed Me | MSkum4B162M | yt |
+| 139 | Henry Mancini bio | /blog/artists/henry-mancini/ | artist-bio | jazz-easy-listening | live | Henry Mancini | CYcSiHRPYKA |  |
+| 140 | Moon River | /blog/songs/moon-river-henry-mancini/ | song-story | jazz-easy-listening | live | Moon River by Henry Mancini | CYcSiHRPYKA |  |
+| 141 | Days of Wine and Roses | /blog/songs/days-of-wine-and-roses-henry-mancini/ | song-story | jazz-easy-listening | live | Days of Wine and Roses | bY55VayUW9I |  |
+| 142 | The Grateful Dead bio | /blog/artists/the-grateful-dead/ | artist-bio | psychedelic-rock | live | The Grateful Dead | AlWqitKLnfs |  |
+| 143 | Dark Star | /blog/songs/dark-star-grateful-dead/ | song-story | psychedelic-rock | live | Dark Star by The Grateful Dead | AlWqitKLnfs |  |
+| 144 | The Kingsmen bio | /blog/artists/the-kingsmen/ | artist-bio | garage-surf-rock | live | The Kingsmen | xKt75jUuKJY |  |
+| 145 | Louie Louie | /blog/songs/louie-louie-kingsmen/ | song-story | garage-surf-rock | live | Louie Louie by The Kingsmen | xKt75jUuKJY |  |
+| 146 | The Mamas & The Papas bio | /blog/artists/the-mamas-and-the-papas/ | artist-bio | folk-rock | live | The Mamas & The Papas | oU6uUEwZ8FM |  |
+| 147 | California Dreamin' | /blog/songs/california-dreamin-mamas-and-the-papas/ | song-story | folk-rock | live | California Dreamin' by The Mamas & The Papas | oU6uUEwZ8FM |  |
+| 148 | Monday, Monday | /blog/songs/monday-monday-mamas-and-the-papas/ | song-story | folk-rock | live | Monday, Monday by The Mamas & The Papas | VsIjOKCxRSE |  |
+| 149 | Stevie Wonder bio | /blog/artists/stevie-wonder/ | artist-bio | motown-soul | live | Stevie Wonder | l3qi3E40aWE |  |
+| 150 | For Once in My Life | /blog/songs/for-once-in-my-life-stevie-wonder/ | song-story | motown-soul | live | For Once in My Life | l3qi3E40aWE |  |
+| 151 | Uptight (Everything's Alright) | /blog/songs/uptight-everythings-alright-stevie-wonder/ | song-story | motown-soul | live | Uptight by Stevie Wonder | HPPwO7OaTIc |  |
+| 152 | Fingertips, Pt. 2 | /blog/songs/fingertips-pt-2-stevie-wonder/ | song-story | motown-soul | live | Fingertips, Pt. 2 | LSYFMsiNMOM |  |
+| 153 | Glen Campbell bio | /blog/artists/glen-campbell/ | artist-bio | country-60s | live | Glen Campbell | oWBPnxKLQl8 |  |
+| 154 | Gentle on My Mind | /blog/songs/gentle-on-my-mind-glen-campbell/ | song-story | country-60s | live | Gentle on My Mind | oWBPnxKLQl8 |  |
+| 155 | Wichita Lineman | /blog/songs/wichita-lineman-glen-campbell/ | song-story | country-60s | live | Wichita Lineman by Glen Campbell | Q8P_xTBpAcY |  |
+| 156 | By the Time I Get to Phoenix | /blog/songs/by-the-time-i-get-to-phoenix-glen-campbell/ | song-story | country-60s | live | By the Time I Get to Phoenix | aMb681nTLIo |  |
+| 157 | The Shirelles bio | /blog/artists/the-shirelles/ | artist-bio | pop-brill-building | live | The Shirelles | WE9iwi16rDw (queue id Y2e8B2CmicQ was a fan upload) |  |
+| 158 | Will You Love Me Tomorrow | /blog/songs/will-you-love-me-tomorrow-shirelles/ | song-story | pop-brill-building | live | Will You Love Me Tomorrow | WE9iwi16rDw (queue id Y2e8B2CmicQ was a fan upload) |  |
+| 159 | Tony Bennett bio | /blog/artists/tony-bennett/ | artist-bio | jazz-easy-listening | live | Tony Bennett | mP2ZaQ7Wq24 |  |
+| 160 | The Shadow of Your Smile | /blog/songs/the-shadow-of-your-smile-tony-bennett/ | song-story | jazz-easy-listening | live | The Shadow of Your Smile | mP2ZaQ7Wq24 |  |
+| 161 | I Left My Heart in San Francisco | /blog/songs/i-left-my-heart-in-san-francisco-tony-bennett/ | song-story | jazz-easy-listening | live | I Left My Heart in San Francisco | r6DUwMnDxEs |  |
+| 162 | Lucy in the Sky with Diamonds | /blog/songs/lucy-in-the-sky-with-diamonds-beatles/ | song-story | psychedelic-rock | live | Lucy in the Sky with Diamonds | naoknj1ebqI |  |
+| 163 | Strawberry Fields Forever | /blog/songs/strawberry-fields-forever-beatles/ | song-story | psychedelic-rock | live | Strawberry Fields Forever | HtUH9z_Oey8 |  |
+| 164 | The Standells bio | /blog/artists/the-standells/ | artist-bio | garage-surf-rock | live | The Standells | Pvhbm3AKgMI (queue id 5apEctKwiD8 was a fan upload) |  |
+| 165 | Dirty Water | /blog/songs/dirty-water-standells/ | song-story | garage-surf-rock | live | Dirty Water by The Standells | Pvhbm3AKgMI (queue id 5apEctKwiD8 was a fan upload) |  |
 
 ## Weekly refresh log
 

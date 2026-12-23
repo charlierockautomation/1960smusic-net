@@ -39,7 +39,7 @@ Each session loads only the rows in this file. The rest of the rotation
 lives, in order, in:
 
 - [`docs/content-build-queued.md`](content-build-queued.md) — empty (rows 139-165 pulled up 2026-12-07)
-- [`docs/content-build-queued-2.md`](content-build-queued-2.md) — rows 166-251
+- [`docs/content-build-queued-2.md`](content-build-queued-2.md) — rows 193-251
 
 When every row in the Queue table below is `live`, move those rows into
 [`docs/content-build-archive.md`](content-build-archive.md) and pull the
@@ -53,37 +53,37 @@ in the rotation; their pages land in a later phase per
 
 ## Queue
 
-Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive.md).
+Live rows (1-165) are in [`docs/content-build-archive.md`](content-build-archive.md).
 
 | # | Title | Slug | Type | Genre | Status | Focus Keyword | YouTube ID | Flag |
 |---|-------|------|------|-------|--------|----------------|------------|------|
-| 139 | Henry Mancini bio | /blog/artists/henry-mancini/ | artist-bio | jazz-easy-listening | live | Henry Mancini | CYcSiHRPYKA |  |
-| 140 | Moon River | /blog/songs/moon-river-henry-mancini/ | song-story | jazz-easy-listening | live | Moon River by Henry Mancini | CYcSiHRPYKA |  |
-| 141 | Days of Wine and Roses | /blog/songs/days-of-wine-and-roses-henry-mancini/ | song-story | jazz-easy-listening | live | Days of Wine and Roses | bY55VayUW9I |  |
-| 142 | The Grateful Dead bio | /blog/artists/the-grateful-dead/ | artist-bio | psychedelic-rock | live | The Grateful Dead | AlWqitKLnfs |  |
-| 143 | Dark Star | /blog/songs/dark-star-grateful-dead/ | song-story | psychedelic-rock | live | Dark Star by The Grateful Dead | AlWqitKLnfs |  |
-| 144 | The Kingsmen bio | /blog/artists/the-kingsmen/ | artist-bio | garage-surf-rock | live | The Kingsmen | xKt75jUuKJY |  |
-| 145 | Louie Louie | /blog/songs/louie-louie-kingsmen/ | song-story | garage-surf-rock | live | Louie Louie by The Kingsmen | xKt75jUuKJY |  |
-| 146 | The Mamas & The Papas bio | /blog/artists/the-mamas-and-the-papas/ | artist-bio | folk-rock | live | The Mamas & The Papas | oU6uUEwZ8FM |  |
-| 147 | California Dreamin' | /blog/songs/california-dreamin-mamas-and-the-papas/ | song-story | folk-rock | live | California Dreamin' by The Mamas & The Papas | oU6uUEwZ8FM |  |
-| 148 | Monday, Monday | /blog/songs/monday-monday-mamas-and-the-papas/ | song-story | folk-rock | live | Monday, Monday by The Mamas & The Papas | VsIjOKCxRSE |  |
-| 149 | Stevie Wonder bio | /blog/artists/stevie-wonder/ | artist-bio | motown-soul | live | Stevie Wonder | l3qi3E40aWE |  |
-| 150 | For Once in My Life | /blog/songs/for-once-in-my-life-stevie-wonder/ | song-story | motown-soul | live | For Once in My Life | l3qi3E40aWE |  |
-| 151 | Uptight (Everything's Alright) | /blog/songs/uptight-everythings-alright-stevie-wonder/ | song-story | motown-soul | live | Uptight by Stevie Wonder | HPPwO7OaTIc |  |
-| 152 | Fingertips, Pt. 2 | /blog/songs/fingertips-pt-2-stevie-wonder/ | song-story | motown-soul | live | Fingertips, Pt. 2 | LSYFMsiNMOM |  |
-| 153 | Glen Campbell bio | /blog/artists/glen-campbell/ | artist-bio | country-60s | live | Glen Campbell | oWBPnxKLQl8 |  |
-| 154 | Gentle on My Mind | /blog/songs/gentle-on-my-mind-glen-campbell/ | song-story | country-60s | live | Gentle on My Mind | oWBPnxKLQl8 |  |
-| 155 | Wichita Lineman | /blog/songs/wichita-lineman-glen-campbell/ | song-story | country-60s | live | Wichita Lineman by Glen Campbell | Q8P_xTBpAcY |  |
-| 156 | By the Time I Get to Phoenix | /blog/songs/by-the-time-i-get-to-phoenix-glen-campbell/ | song-story | country-60s | live | By the Time I Get to Phoenix | aMb681nTLIo |  |
-| 157 | The Shirelles bio | /blog/artists/the-shirelles/ | artist-bio | pop-brill-building | live | The Shirelles | WE9iwi16rDw (queue id Y2e8B2CmicQ was a fan upload) |  |
-| 158 | Will You Love Me Tomorrow | /blog/songs/will-you-love-me-tomorrow-shirelles/ | song-story | pop-brill-building | live | Will You Love Me Tomorrow | WE9iwi16rDw (queue id Y2e8B2CmicQ was a fan upload) |  |
-| 159 | Tony Bennett bio | /blog/artists/tony-bennett/ | artist-bio | jazz-easy-listening | live | Tony Bennett | mP2ZaQ7Wq24 |  |
-| 160 | The Shadow of Your Smile | /blog/songs/the-shadow-of-your-smile-tony-bennett/ | song-story | jazz-easy-listening | live | The Shadow of Your Smile | mP2ZaQ7Wq24 |  |
-| 161 | I Left My Heart in San Francisco | /blog/songs/i-left-my-heart-in-san-francisco-tony-bennett/ | song-story | jazz-easy-listening | live | I Left My Heart in San Francisco | r6DUwMnDxEs |  |
-| 162 | Lucy in the Sky with Diamonds | /blog/songs/lucy-in-the-sky-with-diamonds-beatles/ | song-story | psychedelic-rock | live | Lucy in the Sky with Diamonds | naoknj1ebqI |  |
-| 163 | Strawberry Fields Forever | /blog/songs/strawberry-fields-forever-beatles/ | song-story | psychedelic-rock | live | Strawberry Fields Forever | HtUH9z_Oey8 |  |
-| 164 | The Standells bio | /blog/artists/the-standells/ | artist-bio | garage-surf-rock | live | The Standells | Pvhbm3AKgMI (queue id 5apEctKwiD8 was a fan upload) |  |
-| 165 | Dirty Water | /blog/songs/dirty-water-standells/ | song-story | garage-surf-rock | live | Dirty Water by The Standells | Pvhbm3AKgMI (queue id 5apEctKwiD8 was a fan upload) |  |
+| 166 | Donovan bio | /blog/artists/donovan/ | artist-bio | folk-rock | not started | Donovan | GU35oCHGhJ0 |  |
+| 167 | Catch the Wind | /blog/songs/catch-the-wind-donovan/ | song-story | folk-rock | not started | Catch the Wind | J8hjEYTpwE8 | yt |
+| 168 | Universal Soldier | /blog/songs/universal-soldier-donovan/ | song-story | folk-rock | not started | Universal Soldier by Donovan | jBF3K1J9wHI | yt |
+| 169 | Smokey Robinson & The Miracles bio | /blog/artists/smokey-robinson-and-the-miracles/ | artist-bio | motown-soul | not started | Smokey Robinson & The Miracles | rNS6D4hSQdA | yt |
+| 170 | The Tracks of My Tears | /blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/ | song-story | motown-soul | not started | The Tracks of My Tears | rNS6D4hSQdA | yt |
+| 171 | I Second That Emotion | /blog/songs/i-second-that-emotion-smokey-robinson-and-the-miracles/ | song-story | motown-soul | not started | I Second That Emotion | zp32JdgG6hg |  |
+| 172 | Tammy Wynette bio | /blog/artists/tammy-wynette/ | artist-bio | country-60s | not started | Tammy Wynette | AM-b8P1yj9w |  |
+| 173 | Stand by Your Man | /blog/songs/stand-by-your-man-tammy-wynette/ | song-story | country-60s | not started | Stand by Your Man | AM-b8P1yj9w |  |
+| 174 | Apartment No. 9 | /blog/songs/apartment-no-9-tammy-wynette/ | song-story | country-60s | not started | Apartment No. 9 | zsaQoSBJ7PQ | yt |
+| 175 | The Shangri-Las bio | /blog/artists/the-shangri-las/ | artist-bio | pop-brill-building | not started | The Shangri-Las | Q8UKf65NOzM | yt |
+| 176 | Leader of the Pack | /blog/songs/leader-of-the-pack-shangri-las/ | song-story | pop-brill-building | not started | Leader of the Pack | Q8UKf65NOzM | yt |
+| 177 | Astrud Gilberto bio | /blog/artists/astrud-gilberto/ | artist-bio | jazz-easy-listening | not started | Astrud Gilberto | sVdaFQhS86E | yt |
+| 178 | The Girl from Ipanema | /blog/songs/the-girl-from-ipanema-astrud-gilberto/ | song-story | jazz-easy-listening | not started | The Girl from Ipanema | sVdaFQhS86E | yt |
+| 179 | Eight Miles High | /blog/songs/eight-miles-high-byrds/ | song-story | psychedelic-rock | not started | Eight Miles High | NxyOhFBoxSY |  |
+| 180 | The Seeds bio | /blog/artists/the-seeds/ | artist-bio | garage-surf-rock | not started | The Seeds | pNZwCNSSWlI | yt |
+| 181 | Pushin' Too Hard | /blog/songs/pushin-too-hard-seeds/ | song-story | garage-surf-rock | not started | Pushin' Too Hard | pNZwCNSSWlI | yt |
+| 182 | Leonard Cohen bio | /blog/artists/leonard-cohen/ | artist-bio | folk-rock | not started | Leonard Cohen | svitEEpI07E |  |
+| 183 | Suzanne | /blog/songs/suzanne-leonard-cohen/ | song-story | folk-rock | not started | Suzanne by Leonard Cohen | svitEEpI07E |  |
+| 184 | Hey, That's No Way to Say Goodbye | /blog/songs/hey-thats-no-way-to-say-goodbye-leonard-cohen/ | song-story | folk-rock | not started | Hey, That's No Way to Say Goodbye | b-bJPmasXKs |  |
+| 185 | Martha and the Vandellas bio | /blog/artists/martha-and-the-vandellas/ | artist-bio | motown-soul | not started | Martha and the Vandellas | GuCBXTfoVq8 | yt |
+| 186 | Dancing in the Street | /blog/songs/dancing-in-the-street-martha-and-the-vandellas/ | song-story | motown-soul | not started | Dancing in the Street | GuCBXTfoVq8 | yt |
+| 187 | Heat Wave | /blog/songs/heat-wave-martha-and-the-vandellas/ | song-story | motown-soul | not started | Heat Wave by Martha and the Vandellas | 5k0GDQrK2jo | yt |
+| 188 | Roger Miller bio | /blog/artists/roger-miller/ | artist-bio | country-60s | not started | Roger Miller | L4kvi5IG_KE | yt |
+| 189 | King of the Road | /blog/songs/king-of-the-road-roger-miller/ | song-story | country-60s | not started | King of the Road | L4kvi5IG_KE | yt |
+| 190 | Dang Me | /blog/songs/dang-me-roger-miller/ | song-story | country-60s | not started | Dang Me by Roger Miller | Lg7DcCI39GY | yt |
+| 191 | The Turtles bio | /blog/artists/the-turtles/ | artist-bio | pop-brill-building | not started | The Turtles | sq3awlDqAVo | yt |
+| 192 | Happy Together | /blog/songs/happy-together-turtles/ | song-story | pop-brill-building | not started | Happy Together by The Turtles | sq3awlDqAVo | yt |
 
 Artist-bio YouTube IDs are the artist's first `notable_song_ids` entry in
 `data/artists.json` (same convention used for The Beatles bio, which

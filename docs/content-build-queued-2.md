@@ -1,4 +1,4 @@
-# Content Build Queue — Overflow (rows 166-251)
+# Content Build Queue — Overflow (rows 193-251)
 
 Paginated out of [`docs/content-build.md`](content-build.md) to keep every
 queue file at or under 195 lines. Not read every session. Pull the next
@@ -8,33 +8,6 @@ active file; rotation logic is documented there.
 
 | # | Title | Slug | Type | Genre | Status | Focus Keyword | YouTube ID | Flag |
 |---|-------|------|------|-------|--------|----------------|------------|------|
-| 166 | Donovan bio | /blog/artists/donovan/ | artist-bio | folk-rock | not started | Donovan | GU35oCHGhJ0 |  |
-| 167 | Catch the Wind | /blog/songs/catch-the-wind-donovan/ | song-story | folk-rock | not started | Catch the Wind | J8hjEYTpwE8 | yt |
-| 168 | Universal Soldier | /blog/songs/universal-soldier-donovan/ | song-story | folk-rock | not started | Universal Soldier by Donovan | jBF3K1J9wHI | yt |
-| 169 | Smokey Robinson & The Miracles bio | /blog/artists/smokey-robinson-and-the-miracles/ | artist-bio | motown-soul | not started | Smokey Robinson & The Miracles | rNS6D4hSQdA | yt |
-| 170 | The Tracks of My Tears | /blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/ | song-story | motown-soul | not started | The Tracks of My Tears | rNS6D4hSQdA | yt |
-| 171 | I Second That Emotion | /blog/songs/i-second-that-emotion-smokey-robinson-and-the-miracles/ | song-story | motown-soul | not started | I Second That Emotion | zp32JdgG6hg |  |
-| 172 | Tammy Wynette bio | /blog/artists/tammy-wynette/ | artist-bio | country-60s | not started | Tammy Wynette | AM-b8P1yj9w |  |
-| 173 | Stand by Your Man | /blog/songs/stand-by-your-man-tammy-wynette/ | song-story | country-60s | not started | Stand by Your Man | AM-b8P1yj9w |  |
-| 174 | Apartment No. 9 | /blog/songs/apartment-no-9-tammy-wynette/ | song-story | country-60s | not started | Apartment No. 9 | zsaQoSBJ7PQ | yt |
-| 175 | The Shangri-Las bio | /blog/artists/the-shangri-las/ | artist-bio | pop-brill-building | not started | The Shangri-Las | Q8UKf65NOzM | yt |
-| 176 | Leader of the Pack | /blog/songs/leader-of-the-pack-shangri-las/ | song-story | pop-brill-building | not started | Leader of the Pack | Q8UKf65NOzM | yt |
-| 177 | Astrud Gilberto bio | /blog/artists/astrud-gilberto/ | artist-bio | jazz-easy-listening | not started | Astrud Gilberto | sVdaFQhS86E | yt |
-| 178 | The Girl from Ipanema | /blog/songs/the-girl-from-ipanema-astrud-gilberto/ | song-story | jazz-easy-listening | not started | The Girl from Ipanema | sVdaFQhS86E | yt |
-| 179 | Eight Miles High | /blog/songs/eight-miles-high-byrds/ | song-story | psychedelic-rock | not started | Eight Miles High | NxyOhFBoxSY |  |
-| 180 | The Seeds bio | /blog/artists/the-seeds/ | artist-bio | garage-surf-rock | not started | The Seeds | pNZwCNSSWlI | yt |
-| 181 | Pushin' Too Hard | /blog/songs/pushin-too-hard-seeds/ | song-story | garage-surf-rock | not started | Pushin' Too Hard | pNZwCNSSWlI | yt |
-| 182 | Leonard Cohen bio | /blog/artists/leonard-cohen/ | artist-bio | folk-rock | not started | Leonard Cohen | svitEEpI07E |  |
-| 183 | Suzanne | /blog/songs/suzanne-leonard-cohen/ | song-story | folk-rock | not started | Suzanne by Leonard Cohen | svitEEpI07E |  |
-| 184 | Hey, That's No Way to Say Goodbye | /blog/songs/hey-thats-no-way-to-say-goodbye-leonard-cohen/ | song-story | folk-rock | not started | Hey, That's No Way to Say Goodbye | b-bJPmasXKs |  |
-| 185 | Martha and the Vandellas bio | /blog/artists/martha-and-the-vandellas/ | artist-bio | motown-soul | not started | Martha and the Vandellas | GuCBXTfoVq8 | yt |
-| 186 | Dancing in the Street | /blog/songs/dancing-in-the-street-martha-and-the-vandellas/ | song-story | motown-soul | not started | Dancing in the Street | GuCBXTfoVq8 | yt |
-| 187 | Heat Wave | /blog/songs/heat-wave-martha-and-the-vandellas/ | song-story | motown-soul | not started | Heat Wave by Martha and the Vandellas | 5k0GDQrK2jo | yt |
-| 188 | Roger Miller bio | /blog/artists/roger-miller/ | artist-bio | country-60s | not started | Roger Miller | L4kvi5IG_KE | yt |
-| 189 | King of the Road | /blog/songs/king-of-the-road-roger-miller/ | song-story | country-60s | not started | King of the Road | L4kvi5IG_KE | yt |
-| 190 | Dang Me | /blog/songs/dang-me-roger-miller/ | song-story | country-60s | not started | Dang Me by Roger Miller | Lg7DcCI39GY | yt |
-| 191 | The Turtles bio | /blog/artists/the-turtles/ | artist-bio | pop-brill-building | not started | The Turtles | sq3awlDqAVo | yt |
-| 192 | Happy Together | /blog/songs/happy-together-turtles/ | song-story | pop-brill-building | not started | Happy Together by The Turtles | sq3awlDqAVo | yt |
 | 193 | Stan Getz bio | /blog/artists/stan-getz/ | artist-bio | jazz-easy-listening | not started | Stan Getz | W-DKtzy-07Y | yt |
 | 194 | Desafinado | /blog/songs/desafinado-stan-getz/ | song-story | jazz-easy-listening | not started | Desafinado by Stan Getz & Joao Gilberto | W-DKtzy-07Y | yt |
 | 195 | Season of the Witch | /blog/songs/season-of-the-witch-donovan/ | song-story | psychedelic-rock | not started | Season of the Witch | GU35oCHGhJ0 |  |
