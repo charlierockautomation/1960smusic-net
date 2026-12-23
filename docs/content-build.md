@@ -81,7 +81,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 160 | The Shadow of Your Smile | /blog/songs/the-shadow-of-your-smile-tony-bennett/ | song-story | jazz-easy-listening | live | The Shadow of Your Smile | mP2ZaQ7Wq24 |  |
 | 161 | I Left My Heart in San Francisco | /blog/songs/i-left-my-heart-in-san-francisco-tony-bennett/ | song-story | jazz-easy-listening | live | I Left My Heart in San Francisco | r6DUwMnDxEs |  |
 | 162 | Lucy in the Sky with Diamonds | /blog/songs/lucy-in-the-sky-with-diamonds-beatles/ | song-story | psychedelic-rock | live | Lucy in the Sky with Diamonds | naoknj1ebqI |  |
-| 163 | Strawberry Fields Forever | /blog/songs/strawberry-fields-forever-beatles/ | song-story | psychedelic-rock | not started | Strawberry Fields Forever | HtUH9z_Oey8 |  |
+| 163 | Strawberry Fields Forever | /blog/songs/strawberry-fields-forever-beatles/ | song-story | psychedelic-rock | live | Strawberry Fields Forever | HtUH9z_Oey8 |  |
 | 164 | The Standells bio | /blog/artists/the-standells/ | artist-bio | garage-surf-rock | not started | The Standells | 5apEctKwiD8 | yt |
 | 165 | Dirty Water | /blog/songs/dirty-water-standells/ | song-story | garage-surf-rock | not started | Dirty Water by The Standells | 5apEctKwiD8 | yt |
 
