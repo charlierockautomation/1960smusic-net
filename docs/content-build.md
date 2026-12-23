@@ -57,7 +57,7 @@ Live rows (1-165) are in [`docs/content-build-archive.md`](content-build-archive
 
 | # | Title | Slug | Type | Genre | Status | Focus Keyword | YouTube ID | Flag |
 |---|-------|------|------|-------|--------|----------------|------------|------|
-| 166 | Donovan bio | /blog/artists/donovan/ | artist-bio | folk-rock | not started | Donovan | GU35oCHGhJ0 |  |
+| 166 | Donovan bio | /blog/artists/donovan/ | artist-bio | folk-rock | live | Donovan | YsX2FhBf9nY (queue id GU35oCHGhJ0 returned LOGIN_REQUIRED) |  |
 | 167 | Catch the Wind | /blog/songs/catch-the-wind-donovan/ | song-story | folk-rock | not started | Catch the Wind | J8hjEYTpwE8 | yt |
 | 168 | Universal Soldier | /blog/songs/universal-soldier-donovan/ | song-story | folk-rock | not started | Universal Soldier by Donovan | jBF3K1J9wHI | yt |
 | 169 | Smokey Robinson & The Miracles bio | /blog/artists/smokey-robinson-and-the-miracles/ | artist-bio | motown-soul | not started | Smokey Robinson & The Miracles | rNS6D4hSQdA | yt |
