@@ -1250,6 +1250,14 @@ ARTISTS = {
         ("Peak chart hits", "\"Dirty Water\" (Hot 100 No. 11, Cash Box No. 8, 1966); \"Sometimes Good Guys Don't Wear White\" (Hot 100 No. 43, 1966); \"Why Pick on Me\" (Hot 100 No. 54, 1966); \"Can't Help But Love You\" (Hot 100 No. 78, 1967)"),
         ("Honors", "Larry Tamblyn inducted into the California Music Hall of Fame (2023)"),
     ]),
+    "donovan": dict(years=[1965, 1966, 1967, 1968], rows=[
+        ("Origin", "Glasgow, Scotland (born in Maryhill, raised in Hatfield, England)"),
+        ("Born", "Donovan Phillips Leitch, May 10, 1946"),
+        ("Genre", "Folk Rock (folk, psychedelic pop and jazz)"),
+        ("Label", "Pye (UK); Hickory, then Epic (US)"),
+        ("Peak chart hits", "\"Sunshine Superman\" (Hot 100 No. 1, UK No. 2, 1966); \"Mellow Yellow\" (Hot 100 No. 2, UK No. 8, 1966); \"Hurdy Gurdy Man\" (Hot 100 No. 5, UK No. 4, 1968); \"Atlantis\" (Hot 100 No. 7)"),
+        ("Honors", "Rock and Roll Hall of Fame (2012); Songwriters Hall of Fame (2014)"),
+    ]),
 }
 
 
@@ -1463,6 +1471,10 @@ SAME_AS = {
         "https://en.wikipedia.org/wiki/The_Standells",
         "https://www.wikidata.org/wiki/Q765177",
         "https://musicbrainz.org/artist/795b83a0-9315-4201-aa82-675a1699a5c6",
+    ],
+    "donovan": [
+        "https://en.wikipedia.org/wiki/Donovan",
+        "https://www.wikidata.org/wiki/Q317427",
     ],
 }
 

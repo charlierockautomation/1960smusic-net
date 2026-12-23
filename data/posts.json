@@ -3184,6 +3184,15 @@
       "description": "Dirty Water by The Standells was written about Boston by an LA producer. See how the 1966 hit became a garage rock classic and a sports anthem.",
       "date": "2026-12-23",
       "genre": "garage-surf-rock"
+    },
+    {
+      "id": "donovan",
+      "title": "Donovan: Sunshine Superman and Folk's Psychedelic Turn",
+      "slug": "/blog/artists/donovan/",
+      "type": "artist-bio",
+      "description": "Donovan went from a Dylan-compared folk singer to a flower power star with Sunshine Superman, a No. 1 hit in 1966. Read his full story.",
+      "date": "2026-12-23",
+      "genre": "folk-rock"
     }
   ]
 }
