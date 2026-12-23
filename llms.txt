@@ -94,6 +94,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [The Beatles: The Liverpool Band That Changed Music Forever](https://1960smusic.net/blog/artists/the-beatles/): How four teenagers from Liverpool became the most influential band in music history, from Hamburg's clubs to the studio innovations of Revolver and Sgt. Pepper.
 
 ## Songs
+- [Strawberry Fields Forever: The Story Behind the Song](https://1960smusic.net/blog/songs/strawberry-fields-forever-beatles/): Strawberry Fields Forever took 45 hours and two spliced takes in different keys. See how the Beatles built it and why it missed No. 1 in the UK.
 - [The Shadow of Your Smile: A Film Theme Turned Standard](https://1960smusic.net/blog/songs/the-shadow-of-your-smile-tony-bennett/): The Shadow of Your Smile began as a film theme. See how Tony Bennett's 1965 recording and an Oscar and Grammy win made it a standard.
 - [I Left My Heart in San Francisco: The Story of the Song](https://1960smusic.net/blog/songs/i-left-my-heart-in-san-francisco-tony-bennett/): I Left My Heart in San Francisco was written in 1953 and reached Tony Bennett by chance. See how a B-side became his Grammy-winning signature song.
 - [Lucy in the Sky with Diamonds: The Story Behind the Song](https://1960smusic.net/blog/songs/lucy-in-the-sky-with-diamonds-beatles/): Lucy in the Sky with Diamonds began with a child's drawing. See how the Beatles built it in three studio sessions and why Lennon denied the LSD claim.
@@ -152,7 +153,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [Get Ready by The Temptations: The 1966 Kendricks Showcase](https://1960smusic.net/blog/songs/get-ready-temptations/): Get Ready by The Temptations was Smokey Robinson's last song for the group. See how it topped the R&B chart, then became a pop hit for Rare Earth.
 - [The Sound of Silence: Simon & Garfunkel's 1965 Hit](https://1960smusic.net/blog/songs/the-sound-of-silence-simon-and-garfunkel/): The Sound of Silence flopped as an acoustic track, then hit No. 1 after a secret electric overdub. Read how Simon & Garfunkel's folk rock classic was made.
 - [The Boxer by Simon & Garfunkel: Story of the 1969 Hit](https://1960smusic.net/blog/songs/the-boxer-simon-and-garfunkel/): The Boxer by Simon & Garfunkel grew from a placeholder chorus and a hotel Bible. Read how the 1969 hit was made, with a cannon-shot drum and 100 hours of work.
-- [Scarborough Fair/Canticle by Simon & Garfunkel: Story](https://1960smusic.net/blog/songs/scarborough-fair-canticle-simon-and-garfunkel/): Scarborough Fair/Canticle by Simon & Garfunkel joins an old English ballad to an anti-war counter-melody. Read how it was made, who taught Paul Simon, and the credit row.
 
 ## On This Day
 - [On This Day: February 6 in 1960s Music](https://1960smusic.net/blog/on-this-day/february-6/): 12 verified 1960s music events from February 6: the Righteous Brothers hit No. 1 and the Beatles play Bedford on the Helen Shapiro tour.

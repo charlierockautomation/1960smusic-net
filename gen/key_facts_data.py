@@ -15,6 +15,14 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "strawberry-fields-forever-beatles": dict(year=1967, rows=[
+        ("Released", "February 13, 1967 (US) and February 17, 1967 (UK), as a double A-side single with Penny Lane; recorded November 24 to December 21, 1966, with the final edit on December 22"),
+        ("Label", "Parlophone (UK), Capitol Records (US)"),
+        ("Written by", "Lennon-McCartney (written by John Lennon)"),
+        ("Produced by", "George Martin"),
+        ("US peak", "No. 8, Billboard Hot 100 (Penny Lane, the other side, reached No. 1)"),
+        ("UK peak", "No. 2, Record Retailer chart (held off No. 1 by Engelbert Humperdinck's Release Me)"),
+    ]),
     "lucy-in-the-sky-with-diamonds-beatles": dict(year=1967, rows=[
         ("Released", "May 26, 1967 (UK, on the album Sgt. Pepper's Lonely Hearts Club Band; official UK date June 1); recorded February 28 to March 2, 1967"),
         ("Label", "Parlophone"),

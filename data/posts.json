@@ -3157,6 +3157,15 @@
       "description": "Lucy in the Sky with Diamonds began with a child's drawing. See how the Beatles built it in three studio sessions and why Lennon denied the LSD claim.",
       "date": "2026-12-21",
       "genre": "psychedelic-rock"
+    },
+    {
+      "id": "strawberry-fields-forever-beatles-song",
+      "title": "Strawberry Fields Forever: The Story Behind the Song",
+      "slug": "/blog/songs/strawberry-fields-forever-beatles/",
+      "type": "song-story",
+      "description": "Strawberry Fields Forever took 45 hours and two spliced takes in different keys. See how the Beatles built it and why it missed No. 1 in the UK.",
+      "date": "2026-12-23",
+      "genre": "psychedelic-rock"
     }
   ]
 }
