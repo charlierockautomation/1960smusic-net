@@ -83,7 +83,7 @@ Live rows (1-138) are in [`docs/content-build-archive.md`](content-build-archive
 | 162 | Lucy in the Sky with Diamonds | /blog/songs/lucy-in-the-sky-with-diamonds-beatles/ | song-story | psychedelic-rock | live | Lucy in the Sky with Diamonds | naoknj1ebqI |  |
 | 163 | Strawberry Fields Forever | /blog/songs/strawberry-fields-forever-beatles/ | song-story | psychedelic-rock | live | Strawberry Fields Forever | HtUH9z_Oey8 |  |
 | 164 | The Standells bio | /blog/artists/the-standells/ | artist-bio | garage-surf-rock | live | The Standells | Pvhbm3AKgMI (queue id 5apEctKwiD8 was a fan upload) |  |
-| 165 | Dirty Water | /blog/songs/dirty-water-standells/ | song-story | garage-surf-rock | not started | Dirty Water by The Standells | 5apEctKwiD8 | yt |
+| 165 | Dirty Water | /blog/songs/dirty-water-standells/ | song-story | garage-surf-rock | live | Dirty Water by The Standells | Pvhbm3AKgMI (queue id 5apEctKwiD8 was a fan upload) |  |
 
 Artist-bio YouTube IDs are the artist's first `notable_song_ids` entry in
 `data/artists.json` (same convention used for The Beatles bio, which
