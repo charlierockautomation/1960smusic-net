@@ -1234,6 +1234,14 @@ ARTISTS = {
         ("Peak chart hits", "\"Because of You\" (No. 1, 1951); \"I Left My Heart in San Francisco\" (Hot 100 No. 19, 1962); \"I Wanna Be Around\" (Hot 100 No. 14, 1963); \"The Good Life\" (Hot 100 No. 18, 1963)"),
         ("Honors", "20 Grammy Awards including Lifetime Achievement; Kennedy Center Honors (2005); NEA Jazz Masters (2006)"),
     ]),
+    "the-standells": dict(years=[1965, 1966, 1967], rows=[
+        ("Origin", "Los Angeles, California"),
+        ("Genre", "Garage & Surf Rock"),
+        ("Label", "Tower Records (a Capitol subsidiary) for the hits; earlier Linda, Liberty, Vee-Jay and MGM"),
+        ("Members", "\"Dirty Water\" lineup: Dick Dodd, Larry Tamblyn, Tony Valentino, Gary Lane"),
+        ("Peak chart hits", "\"Dirty Water\" (Hot 100 No. 11, Cash Box No. 8, 1966); \"Sometimes Good Guys Don't Wear White\" (Hot 100 No. 43, 1966); \"Why Pick on Me\" (Hot 100 No. 54, 1966); \"Can't Help But Love You\" (Hot 100 No. 78, 1967)"),
+        ("Honors", "Larry Tamblyn inducted into the California Music Hall of Fame (2023)"),
+    ]),
 }
 
 
@@ -1442,6 +1450,11 @@ SAME_AS = {
         "https://en.wikipedia.org/wiki/Tony_Bennett",
         "https://www.wikidata.org/wiki/Q296729",
         "https://musicbrainz.org/artist/8be0594f-8c13-46bb-ab06-f93ffba5c776",
+    ],
+    "the-standells": [
+        "https://en.wikipedia.org/wiki/The_Standells",
+        "https://www.wikidata.org/wiki/Q765177",
+        "https://musicbrainz.org/artist/795b83a0-9315-4201-aa82-675a1699a5c6",
     ],
 }
 

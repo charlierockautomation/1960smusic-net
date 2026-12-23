@@ -3166,6 +3166,15 @@
       "description": "Strawberry Fields Forever took 45 hours and two spliced takes in different keys. See how the Beatles built it and why it missed No. 1 in the UK.",
       "date": "2026-12-23",
       "genre": "psychedelic-rock"
+    },
+    {
+      "id": "the-standells",
+      "title": "The Standells: LA Garage Rockers Behind Dirty Water",
+      "slug": "/blog/artists/the-standells/",
+      "type": "artist-bio",
+      "description": "The Standells were an LA garage band whose snarling Dirty Water hit No. 11 in 1966 and became Boston's victory anthem. Read their full story.",
+      "date": "2026-12-23",
+      "genre": "garage-surf-rock"
     }
   ]
 }

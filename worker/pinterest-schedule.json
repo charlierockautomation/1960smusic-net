@@ -240,6 +240,20 @@
    "kind": "otd"
   },
   {
+   "url": "https://1960smusic.net/blog/artists/the-standells/",
+   "feed": "60s-artists",
+   "type": "artist",
+   "title": "The Standells: LA Garage Rockers Behind Dirty Water",
+   "description": "The Standells were an LA garage band whose snarling Dirty Water hit No. 11 in 1966 and became Boston's victory anthem. Read their full story.",
+   "image": "https://1960smusic.net/pins/artist-the-standells.jpg",
+   "bytes": 138591,
+   "published": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-24"
+  },
+  {
    "url": "https://1960smusic.net/blog/songs/strawberry-fields-forever-beatles/",
    "feed": "60s-songs",
    "type": "song",
@@ -248,10 +262,10 @@
    "image": "https://1960smusic.net/pins/song-strawberry-fields-forever-beatles.jpg",
    "bytes": 146681,
    "published": "2026-12-23",
+   "release": "2026-12-24",
    "first_seen": "2026-12-23",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-24"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/december-24/",

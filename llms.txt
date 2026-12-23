@@ -48,6 +48,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [British Invasion: How 1960s British Rock Bands Conquered America](https://1960smusic.net/blog/genres/british-invasion/): How UK bands led by The Beatles conquered American radio, charts, and TV starting in 1964, and the sound and artists that defined the movement.
 
 ## Artists
+- [The Standells: LA Garage Rockers Behind Dirty Water](https://1960smusic.net/blog/artists/the-standells/): The Standells were an LA garage band whose snarling Dirty Water hit No. 11 in 1966 and became Boston's victory anthem. Read their full story.
 - [Tony Bennett: From Astoria to San Francisco](https://1960smusic.net/blog/artists/tony-bennett/): Tony Bennett sang the Great American Songbook for seven decades. See how I Left My Heart in San Francisco defined his 1960s career.
 - [The Shirelles: Girl Group Pioneers From Passaic](https://1960smusic.net/blog/artists/the-shirelles/): The Shirelles brought girl-group harmony to the top of the charts. See how Will You Love Me Tomorrow and Soldier Boy made them 1960s stars.
 - [Glen Campbell: Wrecking Crew Guitarist to Country Pop Star](https://1960smusic.net/blog/artists/glen-campbell/): Glen Campbell went from Arkansas cotton fields to Wrecking Crew guitarist and 1960s star. See how Gentle on My Mind and Wichita Lineman made him big.
@@ -152,7 +153,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [My Girl by The Temptations: The 1965 No. 1 Story](https://1960smusic.net/blog/songs/my-girl-temptations/): My Girl by The Temptations was the 1965 Smokey Robinson song that gave David Ruffin his big lead. Here is how it was made, charted and remembered.
 - [Get Ready by The Temptations: The 1966 Kendricks Showcase](https://1960smusic.net/blog/songs/get-ready-temptations/): Get Ready by The Temptations was Smokey Robinson's last song for the group. See how it topped the R&B chart, then became a pop hit for Rare Earth.
 - [The Sound of Silence: Simon & Garfunkel's 1965 Hit](https://1960smusic.net/blog/songs/the-sound-of-silence-simon-and-garfunkel/): The Sound of Silence flopped as an acoustic track, then hit No. 1 after a secret electric overdub. Read how Simon & Garfunkel's folk rock classic was made.
-- [The Boxer by Simon & Garfunkel: Story of the 1969 Hit](https://1960smusic.net/blog/songs/the-boxer-simon-and-garfunkel/): The Boxer by Simon & Garfunkel grew from a placeholder chorus and a hotel Bible. Read how the 1969 hit was made, with a cannon-shot drum and 100 hours of work.
 
 ## On This Day
 - [On This Day: February 6 in 1960s Music](https://1960smusic.net/blog/on-this-day/february-6/): 12 verified 1960s music events from February 6: the Righteous Brothers hit No. 1 and the Beatles play Bedford on the Helen Shapiro tour.
