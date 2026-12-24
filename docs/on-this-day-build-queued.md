@@ -69,7 +69,7 @@ Same columns and status values as the active file.
 | 159 | February 6 | /blog/on-this-day/february-6/ | data/on-this-day/02-06.json | live |
 | 160 | February 7 | /blog/on-this-day/february-7/ | data/on-this-day/02-07.json | live |
 | 161 | February 8 | /blog/on-this-day/february-8/ | data/on-this-day/02-08.json | live |
-| 162 | February 9 | /blog/on-this-day/february-9/ | data/on-this-day/02-09.json | not started |
+| 162 | February 9 | /blog/on-this-day/february-9/ | data/on-this-day/02-09.json | live |
 | 163 | February 10 | /blog/on-this-day/february-10/ | data/on-this-day/02-10.json | not started |
 | 164 | February 11 | /blog/on-this-day/february-11/ | data/on-this-day/02-11.json | not started |
 | 165 | February 12 | /blog/on-this-day/february-12/ | data/on-this-day/02-12.json | not started |
