@@ -324,6 +324,20 @@
    "kind": "otd"
   },
   {
+   "url": "https://1960smusic.net/blog/songs/catch-the-wind-donovan/",
+   "feed": "60s-songs",
+   "type": "song",
+   "title": "Catch the Wind by Donovan: His Debut Single Explained",
+   "description": "Catch the Wind was Donovan's 1965 debut single and a No. 4 UK hit. Learn how it was recorded, who it was written about and who covered it.",
+   "image": "https://1960smusic.net/pins/song-catch-the-wind-donovan.jpg",
+   "bytes": 151148,
+   "published": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-25"
+  },
+  {
    "url": "https://1960smusic.net/blog/on-this-day/december-25/",
    "feed": "on-this-day",
    "type": "otd",
@@ -360,10 +374,10 @@
    "image": "https://1960smusic.net/pins/otd-february-9.jpg",
    "bytes": 98903,
    "published": "2026-12-24",
+   "release": "2026-12-25",
    "first_seen": "2026-12-24",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-25"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/january-8/",

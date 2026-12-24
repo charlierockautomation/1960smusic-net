@@ -15,6 +15,15 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "catch-the-wind-donovan": dict(year=1965, rows=[
+        ("Released", "February 28, 1965 (UK, Pye 7N.15801, Donovan's debut single); April 1965 (US, Hickory 45-1309)"),
+        ("Label", "Pye (UK), Hickory Records (US)"),
+        ("Written by", "Donovan (Donovan Leitch)"),
+        ("Produced by", "Terry Kennedy, Peter Eden and Geoff Stephens"),
+        ("US peak", "No. 23, Billboard Hot 100 (1965)"),
+        ("UK peak", "No. 4, Record Retailer chart (1965)"),
+        ("Canada peak", "No. 10, RPM Play Sheet (1965)"),
+    ]),
     "dirty-water-standells": dict(year=1965, rows=[
         ("Released", "Late 1965 (US single, B-side \"Rari\")"),
         ("Label", "Tower Records (a Capitol Records subsidiary)"),
