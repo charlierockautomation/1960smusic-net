@@ -60,7 +60,7 @@ Live rows (1-165) are in [`docs/content-build-archive.md`](content-build-archive
 | 166 | Donovan bio | /blog/artists/donovan/ | artist-bio | folk-rock | live | Donovan | YsX2FhBf9nY (queue id GU35oCHGhJ0 returned LOGIN_REQUIRED) |  |
 | 167 | Catch the Wind | /blog/songs/catch-the-wind-donovan/ | song-story | folk-rock | live | Catch the Wind | Iuc9_46wf7I (Donovan - Topic; queue id J8hjEYTpwE8 was a fan upload) |  |
 | 168 | Universal Soldier | /blog/songs/universal-soldier-donovan/ | song-story | folk-rock | live | Universal Soldier by Donovan | PP6juBpX9CI (Donovan - Topic; queue id jBF3K1J9wHI was a fan upload) |  |
-| 169 | Smokey Robinson & The Miracles bio | /blog/artists/smokey-robinson-and-the-miracles/ | artist-bio | motown-soul | not started | Smokey Robinson & The Miracles | rNS6D4hSQdA | yt |
+| 169 | Smokey Robinson & The Miracles bio | /blog/artists/smokey-robinson-and-the-miracles/ | artist-bio | motown-soul | live | Smokey Robinson & The Miracles | H33pBjhZpq0 (Smokey Robinson - Topic; queue id rNS6D4hSQdA was a fan upload) |  |
 | 170 | The Tracks of My Tears | /blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/ | song-story | motown-soul | not started | The Tracks of My Tears | rNS6D4hSQdA | yt |
 | 171 | I Second That Emotion | /blog/songs/i-second-that-emotion-smokey-robinson-and-the-miracles/ | song-story | motown-soul | not started | I Second That Emotion | zp32JdgG6hg |  |
 | 172 | Tammy Wynette bio | /blog/artists/tammy-wynette/ | artist-bio | country-60s | not started | Tammy Wynette | AM-b8P1yj9w |  |
