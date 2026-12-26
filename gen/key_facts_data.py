@@ -24,6 +24,15 @@ SONGS = {
         ("UK peak", "No. 4, Record Retailer chart (1965)"),
         ("Canada peak", "No. 10, RPM Play Sheet (1965)"),
     ]),
+    "universal-soldier-donovan": dict(year=1965, rows=[
+        ("Released", "August 13, 1965 (UK, Pye NEP 24219, on the Universal Soldier EP); September 1965 (US single, Hickory Records)"),
+        ("Label", "Pye (UK), Hickory Records (US)"),
+        ("Written by", "Buffy Sainte-Marie"),
+        ("Produced by", "Terry Kennedy, Peter Eden and Geoff Stephens"),
+        ("US peak", "No. 53, Billboard Hot 100 (1965)"),
+        ("UK peak", "No. 1, Record Retailer EP chart (1965)"),
+        ("Canada peak", "No. 21, RPM (1965)"),
+    ]),
     "dirty-water-standells": dict(year=1965, rows=[
         ("Released", "Late 1965 (US single, B-side \"Rari\")"),
         ("Label", "Tower Records (a Capitol Records subsidiary)"),
