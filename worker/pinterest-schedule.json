@@ -436,6 +436,20 @@
    "kind": "otd"
   },
   {
+   "url": "https://1960smusic.net/blog/artists/smokey-robinson-and-the-miracles/",
+   "feed": "60s-artists",
+   "type": "artist",
+   "title": "Smokey Robinson & The Miracles: Motown's First Stars",
+   "description": "Smokey Robinson & The Miracles gave Motown its first million-seller, Shop Around, and a decade of soul hits. Read the full story of the group.",
+   "image": "https://1960smusic.net/pins/artist-smokey-robinson-and-the-miracles.jpg",
+   "bytes": 136915,
+   "published": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-27"
+  },
+  {
    "url": "https://1960smusic.net/blog/songs/universal-soldier-donovan/",
    "feed": "60s-songs",
    "type": "song",
@@ -444,10 +458,10 @@
    "image": "https://1960smusic.net/pins/song-universal-soldier-donovan.jpg",
    "bytes": 137326,
    "published": "2026-12-25",
+   "release": "2026-12-27",
    "first_seen": "2026-12-26",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-27"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/december-27/",

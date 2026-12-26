@@ -1276,6 +1276,14 @@ ARTISTS = {
         ("Peak chart hits", "\"Sunshine Superman\" (Hot 100 No. 1, UK No. 2, 1966); \"Mellow Yellow\" (Hot 100 No. 2, UK No. 8, 1966); \"Hurdy Gurdy Man\" (Hot 100 No. 5, UK No. 4, 1968); \"Atlantis\" (Hot 100 No. 7)"),
         ("Honors", "Rock and Roll Hall of Fame (2012); Songwriters Hall of Fame (2014)"),
     ]),
+    "smokey-robinson-and-the-miracles": dict(years=[1960, 1962, 1965, 1967], rows=[
+        ("Origin", "Detroit, Michigan"),
+        ("Genre", "Motown, Soul & R&B"),
+        ("Label", "Tamla (Motown); earlier End Records"),
+        ("Billed as", "The Miracles until 1965; Smokey Robinson and the Miracles from 1965 to 1972"),
+        ("Peak chart hits", "\"Shop Around\" (Hot 100 No. 2, 1960); \"I Second That Emotion\" (Hot 100 No. 4, 1967); \"You've Really Got a Hold on Me\" (Hot 100 No. 8, 1962); \"The Tears of a Clown\" (Hot 100 No. 1, 1970)"),
+        ("Honors", "Rock and Roll Hall of Fame (2012); Vocal Group Hall of Fame (2001); four Grammy Hall of Fame songs"),
+    ]),
 }
 
 
@@ -1493,6 +1501,10 @@ SAME_AS = {
     "donovan": [
         "https://en.wikipedia.org/wiki/Donovan",
         "https://www.wikidata.org/wiki/Q317427",
+    ],
+    "smokey-robinson-and-the-miracles": [
+        "https://en.wikipedia.org/wiki/The_Miracles",
+        "https://www.wikidata.org/wiki/Q1761222",
     ],
 }
 

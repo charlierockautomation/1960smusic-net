@@ -3231,6 +3231,15 @@
       "description": "Universal Soldier by Donovan topped the UK EP chart and reached No. 53 in the US in 1965. Learn who wrote it, how it was made and who covered it.",
       "date": "2026-12-25",
       "genre": "folk-rock"
+    },
+    {
+      "id": "smokey-robinson-and-the-miracles",
+      "title": "Smokey Robinson & The Miracles: Motown's First Stars",
+      "slug": "/blog/artists/smokey-robinson-and-the-miracles/",
+      "type": "artist-bio",
+      "description": "Smokey Robinson & The Miracles gave Motown its first million-seller, Shop Around, and a decade of soul hits. Read the full story of the group.",
+      "date": "2026-12-25",
+      "genre": "motown-soul"
     }
   ]
 }
