@@ -492,6 +492,20 @@
    "kind": "otd"
   },
   {
+   "url": "https://1960smusic.net/blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/",
+   "feed": "60s-songs",
+   "type": "song",
+   "title": "The Tracks of My Tears: Smokey Robinson's Masterpiece",
+   "description": "The Tracks of My Tears reached No. 16 on the Hot 100 and No. 2 on R&B in 1965. Learn how Marv Tarplin's guitar riff became a Grammy Hall of Fame song.",
+   "image": "https://1960smusic.net/pins/song-the-tracks-of-my-tears-smokey-robinson-and-the-miracles.jpg",
+   "bytes": 138041,
+   "published": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-28"
+  },
+  {
    "url": "https://1960smusic.net/blog/on-this-day/december-28/",
    "feed": "on-this-day",
    "type": "otd",
@@ -528,10 +542,10 @@
    "image": "https://1960smusic.net/pins/otd-february-11.jpg",
    "bytes": 107138,
    "published": "2026-12-27",
+   "release": "2026-12-28",
    "first_seen": "2026-12-27",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-28"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/january-11/",

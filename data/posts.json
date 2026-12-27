@@ -3260,6 +3260,15 @@
       "description": "Smokey Robinson & The Miracles gave Motown its first million-seller, Shop Around, and a decade of soul hits. Read the full story of the group.",
       "date": "2026-12-25",
       "genre": "motown-soul"
+    },
+    {
+      "id": "the-tracks-of-my-tears-smokey-robinson-and-the-miracles",
+      "title": "The Tracks of My Tears: Smokey Robinson's Masterpiece",
+      "slug": "/blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/",
+      "type": "song-story",
+      "description": "The Tracks of My Tears reached No. 16 on the Hot 100 and No. 2 on R&B in 1965. Learn how Marv Tarplin's guitar riff became a Grammy Hall of Fame song.",
+      "date": "2026-12-27",
+      "genre": "motown-soul"
     }
   ]
 }

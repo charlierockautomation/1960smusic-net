@@ -15,6 +15,15 @@ least one row whose label contains "peak" (check_article.py enforces it).
 """
 
 SONGS = {
+    "the-tracks-of-my-tears-smokey-robinson-and-the-miracles": dict(year=1965, rows=[
+        ("Released", "June 23, 1965 (US single); recorded May 19, 1965 at Hitsville USA, Detroit"),
+        ("Label", "Tamla (a Motown label), T 54118"),
+        ("Written by", "Smokey Robinson, Pete Moore and Marv Tarplin"),
+        ("Produced by", "Smokey Robinson"),
+        ("US peak", "No. 16, Billboard Hot 100 (1965); No. 2, Billboard R&B"),
+        ("UK peak", "No. 9 (1969 reissue, credited to Smokey Robinson and the Miracles)"),
+        ("Canada peak", "No. 5, RPM Top 40 (1965)"),
+    ]),
     "catch-the-wind-donovan": dict(year=1965, rows=[
         ("Released", "February 28, 1965 (UK, Pye 7N.15801, Donovan's debut single); April 1965 (US, Hickory 45-1309)"),
         ("Label", "Pye (UK), Hickory Records (US)"),
