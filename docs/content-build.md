@@ -63,7 +63,7 @@ Live rows (1-165) are in [`docs/content-build-archive.md`](content-build-archive
 | 169 | Smokey Robinson & The Miracles bio | /blog/artists/smokey-robinson-and-the-miracles/ | artist-bio | motown-soul | live | Smokey Robinson & The Miracles | H33pBjhZpq0 (Smokey Robinson - Topic; queue id rNS6D4hSQdA was a fan upload) |  |
 | 170 | The Tracks of My Tears | /blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/ | song-story | motown-soul | live | The Tracks of My Tears | H33pBjhZpq0 (Smokey Robinson - Topic; queue id rNS6D4hSQdA was a fan upload) |  |
 | 171 | I Second That Emotion | /blog/songs/i-second-that-emotion-smokey-robinson-and-the-miracles/ | song-story | motown-soul | live | I Second That Emotion | zp32JdgG6hg |  |
-| 172 | Tammy Wynette bio | /blog/artists/tammy-wynette/ | artist-bio | country-60s | not started | Tammy Wynette | AM-b8P1yj9w |  |
+| 172 | Tammy Wynette bio | /blog/artists/tammy-wynette/ | artist-bio | country-60s | live | Tammy Wynette | AM-b8P1yj9w (queue id kept; table ids are Tammy Wynette VEVO/Topic; queue id zsaQoSBJ7PQ was a fan upload) |  |
 | 173 | Stand by Your Man | /blog/songs/stand-by-your-man-tammy-wynette/ | song-story | country-60s | not started | Stand by Your Man | AM-b8P1yj9w |  |
 | 174 | Apartment No. 9 | /blog/songs/apartment-no-9-tammy-wynette/ | song-story | country-60s | not started | Apartment No. 9 | zsaQoSBJ7PQ | yt |
 | 175 | The Shangri-Las bio | /blog/artists/the-shangri-las/ | artist-bio | pop-brill-building | not started | The Shangri-Las | Q8UKf65NOzM | yt |
