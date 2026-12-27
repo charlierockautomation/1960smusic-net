@@ -500,10 +500,10 @@
    "image": "https://1960smusic.net/pins/artist-tammy-wynette.jpg",
    "bytes": 129087,
    "published": "2026-12-27",
+   "release": "2026-12-28",
    "first_seen": "2026-12-27",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-28"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/songs/i-second-that-emotion-smokey-robinson-and-the-miracles/",
@@ -518,6 +518,20 @@
    "first_seen": "2026-12-27",
    "new": true,
    "kind": "new"
+  },
+  {
+   "url": "https://1960smusic.net/blog/songs/stand-by-your-man-tammy-wynette/",
+   "feed": "60s-songs",
+   "type": "song",
+   "title": "Stand by Your Man: Tammy Wynette's Defining Hit",
+   "description": "Stand by Your Man topped the country chart in 1968 and sparked a feminist debate. Learn how Tammy Wynette and Billy Sherrill wrote it.",
+   "image": "https://1960smusic.net/pins/song-stand-by-your-man-tammy-wynette.jpg",
+   "bytes": 132308,
+   "published": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-28"
   },
   {
    "url": "https://1960smusic.net/blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/",

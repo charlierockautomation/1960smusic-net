@@ -3287,6 +3287,15 @@
       "description": "Tammy Wynette went from Mississippi cotton fields to country's first lady with Stand by Your Man and D-I-V-O-R-C-E. Read the full story of her 1960s rise.",
       "date": "2026-12-27",
       "genre": "country-60s"
+    },
+    {
+      "id": "stand-by-your-man-tammy-wynette",
+      "title": "Stand by Your Man: Tammy Wynette's Defining Hit",
+      "slug": "/blog/songs/stand-by-your-man-tammy-wynette/",
+      "type": "song-story",
+      "description": "Stand by Your Man topped the country chart in 1968 and sparked a feminist debate. Learn how Tammy Wynette and Billy Sherrill wrote it.",
+      "date": "2026-12-27",
+      "genre": "country-60s"
     }
   ]
 }

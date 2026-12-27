@@ -24,6 +24,15 @@ SONGS = {
         ("UK peak", "No. 27 (1967)"),
         ("Canada peak", "No. 2, CHUM chart (1967)"),
     ]),
+    "stand-by-your-man-tammy-wynette": dict(year=1968, rows=[
+        ("Released", "September 20, 1968 (US single); recorded August 26, 1968 at Columbia Studio B, Nashville"),
+        ("Label", "Epic, 10398"),
+        ("Written by", "Tammy Wynette and Billy Sherrill"),
+        ("Produced by", "Billy Sherrill"),
+        ("US peak", "No. 1, Billboard Hot Country Singles (three weeks); No. 19, Billboard Hot 100 (1968)"),
+        ("UK peak", "No. 1 (1975)"),
+        ("Canada peak", "No. 1, RPM Country; No. 15, RPM (1968-69)"),
+    ]),
     "the-tracks-of-my-tears-smokey-robinson-and-the-miracles": dict(year=1965, rows=[
         ("Released", "June 23, 1965 (US single); recorded May 19, 1965 at Hitsville USA, Detroit"),
         ("Label", "Tamla (a Motown label), T 54118"),
@@ -1592,6 +1601,7 @@ SONG_ALBUMS = {
     "this-guys-in-love-with-you-herb-alpert-and-the-tijuana-brass": "The Beat of the Brass",
     "walk-like-a-man-four-seasons": "Big Girls Don't Cry and Twelve Others",
     "where-did-our-love-go-supremes": "Where Did Our Love Go",
+    "stand-by-your-man-tammy-wynette": "Stand by Your Man",
     "wooden-ships-jefferson-airplane": "Volunteers",
 }
 
