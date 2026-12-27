@@ -492,6 +492,20 @@
    "kind": "otd"
   },
   {
+   "url": "https://1960smusic.net/blog/artists/tammy-wynette/",
+   "feed": "60s-artists",
+   "type": "artist",
+   "title": "Tammy Wynette: The First Lady of Country Music",
+   "description": "Tammy Wynette went from Mississippi cotton fields to country's first lady with Stand by Your Man and D-I-V-O-R-C-E. Read the full story of her 1960s rise.",
+   "image": "https://1960smusic.net/pins/artist-tammy-wynette.jpg",
+   "bytes": 129087,
+   "published": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-28"
+  },
+  {
    "url": "https://1960smusic.net/blog/songs/i-second-that-emotion-smokey-robinson-and-the-miracles/",
    "feed": "60s-songs",
    "type": "song",
@@ -500,10 +514,10 @@
    "image": "https://1960smusic.net/pins/song-i-second-that-emotion-smokey-robinson-and-the-miracles.jpg",
    "bytes": 134703,
    "published": "2026-12-27",
+   "release": "2026-12-28",
    "first_seen": "2026-12-27",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-28"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/",

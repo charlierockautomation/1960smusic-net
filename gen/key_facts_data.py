@@ -1302,6 +1302,14 @@ ARTISTS = {
         ("Peak chart hits", "\"Shop Around\" (Hot 100 No. 2, 1960); \"I Second That Emotion\" (Hot 100 No. 4, 1967); \"You've Really Got a Hold on Me\" (Hot 100 No. 8, 1962); \"The Tears of a Clown\" (Hot 100 No. 1, 1970)"),
         ("Honors", "Rock and Roll Hall of Fame (2012); Vocal Group Hall of Fame (2001); four Grammy Hall of Fame songs"),
     ]),
+    "tammy-wynette": dict(years=[1966, 1967, 1968, 1969], rows=[
+        ("Origin", "Tremont, Mississippi"),
+        ("Born", "Virginia Wynette Pugh, May 5, 1942"),
+        ("Genre", "Country (Nashville Sound)"),
+        ("Label", "Epic"),
+        ("Peak chart hits", "\"Stand by Your Man\" (Country No. 1, Hot 100 No. 19, 1968); \"I Don't Wanna Play House\" (Country No. 1, 1967); \"D-I-V-O-R-C-E\" (Country No. 1, 1968); \"Your Good Girl's Gonna Go Bad\" (Country No. 3, 1967)"),
+        ("Honors", "Country Music Hall of Fame (1998); Nashville Songwriters Hall of Fame (2009); two Grammy Awards"),
+    ]),
 }
 
 
@@ -1523,6 +1531,10 @@ SAME_AS = {
     "smokey-robinson-and-the-miracles": [
         "https://en.wikipedia.org/wiki/The_Miracles",
         "https://www.wikidata.org/wiki/Q1761222",
+    ],
+    "tammy-wynette": [
+        "https://en.wikipedia.org/wiki/Tammy_Wynette",
+        "https://www.wikidata.org/wiki/Q234017",
     ],
 }
 
