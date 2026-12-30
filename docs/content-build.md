@@ -65,7 +65,7 @@ Live rows (1-165) are in [`docs/content-build-archive.md`](content-build-archive
 | 171 | I Second That Emotion | /blog/songs/i-second-that-emotion-smokey-robinson-and-the-miracles/ | song-story | motown-soul | live | I Second That Emotion | zp32JdgG6hg |  |
 | 172 | Tammy Wynette bio | /blog/artists/tammy-wynette/ | artist-bio | country-60s | live | Tammy Wynette | AM-b8P1yj9w (queue id kept; table ids are Tammy Wynette VEVO/Topic; queue id zsaQoSBJ7PQ was a fan upload) |  |
 | 173 | Stand by Your Man | /blog/songs/stand-by-your-man-tammy-wynette/ | song-story | country-60s | live | Stand by Your Man | AM-b8P1yj9w |  |
-| 174 | Apartment No. 9 | /blog/songs/apartment-no-9-tammy-wynette/ | song-story | country-60s | not started | Apartment No. 9 | zsaQoSBJ7PQ | yt |
+| 174 | Apartment No. 9 | /blog/songs/apartment-no-9-tammy-wynette/ | song-story | country-60s | live | Apartment No. 9 | PPwd-lC2CAg (Tammy Wynette - Topic; queue id zsaQoSBJ7PQ was a fan upload) |  |
 | 175 | The Shangri-Las bio | /blog/artists/the-shangri-las/ | artist-bio | pop-brill-building | not started | The Shangri-Las | Q8UKf65NOzM | yt |
 | 176 | Leader of the Pack | /blog/songs/leader-of-the-pack-shangri-las/ | song-story | pop-brill-building | not started | Leader of the Pack | Q8UKf65NOzM | yt |
 | 177 | Astrud Gilberto bio | /blog/artists/astrud-gilberto/ | artist-bio | jazz-easy-listening | not started | Astrud Gilberto | sVdaFQhS86E | yt |
