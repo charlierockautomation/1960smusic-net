@@ -3325,6 +3325,15 @@
       "description": "Rockin' Around the Christmas Tree by Brenda Lee sits at No. 4 on the Hot 100 dated December 26, 2026. How a 1958 Decca single became a yearly hit.",
       "date": "2026-12-28",
       "genre": "pop-brill-building"
+    },
+    {
+      "id": "apartment-no-9-tammy-wynette",
+      "title": "Apartment No. 9: Tammy Wynette's First Single",
+      "slug": "/blog/songs/apartment-no-9-tammy-wynette/",
+      "type": "song-story",
+      "description": "Apartment No. 9 was Tammy Wynette's first single, a 1966 cover of a Bobby Austin hit. See how Billy Sherrill and Epic launched her career.",
+      "date": "2026-12-30",
+      "genre": "country-60s"
     }
   ]
 }

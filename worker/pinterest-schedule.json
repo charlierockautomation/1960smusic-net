@@ -688,6 +688,20 @@
    "kind": "otd"
   },
   {
+   "url": "https://1960smusic.net/blog/songs/apartment-no-9-tammy-wynette/",
+   "feed": "60s-songs",
+   "type": "song",
+   "title": "Apartment No. 9: Tammy Wynette's First Single",
+   "description": "Apartment No. 9 was Tammy Wynette's first single, a 1966 cover of a Bobby Austin hit. See how Billy Sherrill and Epic launched her career.",
+   "image": "https://1960smusic.net/pins/song-apartment-no-9-tammy-wynette.jpg",
+   "bytes": 129254,
+   "published": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "new": true,
+   "kind": "new",
+   "release": "2026-12-31"
+  },
+  {
    "url": "https://1960smusic.net/blog/on-this-day/december-31/",
    "feed": "on-this-day",
    "type": "otd",
@@ -724,10 +738,10 @@
    "image": "https://1960smusic.net/pins/otd-february-13.jpg",
    "bytes": 106790,
    "published": "2026-12-30",
+   "release": "2026-12-31",
    "first_seen": "2026-12-30",
    "new": true,
-   "kind": "new",
-   "release": "2026-12-31"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/january-14/",

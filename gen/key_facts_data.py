@@ -33,6 +33,13 @@ SONGS = {
         ("UK peak", "No. 1 (1975)"),
         ("Canada peak", "No. 1, RPM Country; No. 15, RPM (1968-69)"),
     ]),
+    "apartment-no-9-tammy-wynette": dict(year=1966, rows=[
+        ("Released", "October 1966 (US single, Tammy Wynette's debut); recorded September 1966 at Columbia Studios, Nashville"),
+        ("Label", "Epic, 5-10095"),
+        ("Written by", "Bobby Austin, Johnny Paycheck and Fuzzy Owen"),
+        ("Produced by", "Billy Sherrill"),
+        ("US peak", "No. 44, Billboard Hot Country Singles (Wynette); No. 21 (Bobby Austin's original, 1966)"),
+    ]),
     "the-tracks-of-my-tears-smokey-robinson-and-the-miracles": dict(year=1965, rows=[
         ("Released", "June 23, 1965 (US single); recorded May 19, 1965 at Hitsville USA, Detroit"),
         ("Label", "Tamla (a Motown label), T 54118"),
@@ -1603,6 +1610,7 @@ SONG_ALBUMS = {
     "where-did-our-love-go-supremes": "Where Did Our Love Go",
     "stand-by-your-man-tammy-wynette": "Stand by Your Man",
     "wooden-ships-jefferson-airplane": "Volunteers",
+    "apartment-no-9-tammy-wynette": "Your Good Girl's Gonna Go Bad",
 }
 
 # CREDIT_OVERRIDES: names for "Written by" / "Produced by" values the generic
