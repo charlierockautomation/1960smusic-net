@@ -72,7 +72,7 @@ Same columns and status values as the active file.
 | 162 | February 9 | /blog/on-this-day/february-9/ | data/on-this-day/02-09.json | live |
 | 163 | February 10 | /blog/on-this-day/february-10/ | data/on-this-day/02-10.json | live |
 | 164 | February 11 | /blog/on-this-day/february-11/ | data/on-this-day/02-11.json | live |
-| 165 | February 12 | /blog/on-this-day/february-12/ | data/on-this-day/02-12.json | not started |
+| 165 | February 12 | /blog/on-this-day/february-12/ | data/on-this-day/02-12.json | live |
 | 166 | February 13 | /blog/on-this-day/february-13/ | data/on-this-day/02-13.json | not started |
 | 167 | February 14 | /blog/on-this-day/february-14/ | data/on-this-day/02-14.json | not started |
 | 168 | February 15 | /blog/on-this-day/february-15/ | data/on-this-day/02-15.json | not started |
@@ -150,3 +150,5 @@ Same columns and status values as the active file.
 | 240 | April 28 | /blog/on-this-day/april-28/ | data/on-this-day/04-28.json | not started |
 | 241 | April 29 | /blog/on-this-day/april-29/ | data/on-this-day/04-29.json | not started |
 | 242 | April 30 | /blog/on-this-day/april-30/ | data/on-this-day/04-30.json | not started |
+
+HELD from Feb 12 (not on the page): Hendrix Garfield High honorary diploma (sources say Feb 13, 1968, diploma disputed); Penny Lane/Strawberry Fields promos on Ed Sullivan 1967 (one weak source); Donovan Pye signing and Ready Steady Go! 1965 (unconfirmed); Herman's Hermits Can't You Hear My Heartbeat US release 1965 (WWCF only); Beatles A Talent for Loving film report 1965 (Wikipedia only); Stones Ed Sullivan taping 1966 (aired Feb 13, no taping date); Pat Boone gold album 1960 (one source); Dylan Troy Armory 1965 (rumoured).
