@@ -6,3 +6,51 @@
 /pins/*
   Cache-Control: public, max-age=86400
   X-Robots-Tag: noindex
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/favicon.ico
+  Cache-Control: public, max-age=2592000
+
+/favicon.svg
+  Cache-Control: public, max-age=2592000
+
+/favicon-16x16.png
+  Cache-Control: public, max-age=2592000
+
+/favicon-32x32.png
+  Cache-Control: public, max-age=2592000
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=2592000
+
+/android-chrome-192x192.png
+  Cache-Control: public, max-age=2592000
+
+/android-chrome-512x512.png
+  Cache-Control: public, max-age=2592000
+
+/styles.css
+  Cache-Control: public, max-age=3600
+
+/site.js
+  Cache-Control: public, max-age=3600
+
+/blog/*.jpg
+  Cache-Control: public, max-age=604800
+
+/blog/*.jpeg
+  Cache-Control: public, max-age=604800
+
+/blog/*.png
+  Cache-Control: public, max-age=604800
+
+/1960s/*.jpg
+  Cache-Control: public, max-age=604800
+
+/tools/*.png
+  Cache-Control: public, max-age=604800
+
+/data/*.png
+  Cache-Control: public, max-age=604800
