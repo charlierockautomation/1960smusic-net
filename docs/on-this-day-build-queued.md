@@ -74,7 +74,7 @@ Same columns and status values as the active file.
 | 164 | February 11 | /blog/on-this-day/february-11/ | data/on-this-day/02-11.json | live |
 | 165 | February 12 | /blog/on-this-day/february-12/ | data/on-this-day/02-12.json | live |
 | 166 | February 13 | /blog/on-this-day/february-13/ | data/on-this-day/02-13.json | live |
-| 167 | February 14 | /blog/on-this-day/february-14/ | data/on-this-day/02-14.json | not started |
+| 167 | February 14 | /blog/on-this-day/february-14/ | data/on-this-day/02-14.json | live |
 | 168 | February 15 | /blog/on-this-day/february-15/ | data/on-this-day/02-15.json | not started |
 | 169 | February 16 | /blog/on-this-day/february-16/ | data/on-this-day/02-16.json | not started |
 | 170 | February 17 | /blog/on-this-day/february-17/ | data/on-this-day/02-17.json | not started |
