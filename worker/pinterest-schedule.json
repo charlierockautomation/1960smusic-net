@@ -772,6 +772,20 @@
    "kind": "new"
   },
   {
+   "url": "https://1960smusic.net/blog/on-this-day/february-15/",
+   "feed": "on-this-day",
+   "type": "otd",
+   "title": "February 15",
+   "description": "22 verified 1960s music events from February 15: the Beatles record Ticket to Ride, Nat King Cole dies and Everyday People hits No. 1.",
+   "image": "https://1960smusic.net/pins/otd-february-15.jpg",
+   "bytes": 104560,
+   "published": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "new": true,
+   "kind": "new",
+   "release": "2027-01-01"
+  },
+  {
    "url": "https://1960smusic.net/blog/on-this-day/january-1/",
    "feed": "on-this-day",
    "type": "otd",
