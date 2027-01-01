@@ -1222,6 +1222,14 @@ ARTISTS = {
         ("Band", "The Buckaroos: Don Rich, Doyle Holly, Tom Brumley, Willie Cantu"),
         ("Peak chart hits", "\"Act Naturally\" (US country No. 1, 1963); \"Love's Gonna Live Here\" (US country No. 1 for 16 weeks, 1963); \"I've Got a Tiger by the Tail\" (US country No. 1, Hot 100 No. 25, 1965)"),
     ]),
+    "the-shangri-las": dict(years=[1964, 1965, 1966], rows=[
+        ("Origin", "Cambria Heights, Queens, New York City"),
+        ("Members", "Mary Weiss (lead), Betty Weiss, Marge Ganser, Mary Ann Ganser"),
+        ("Genre", "Pop & Brill Building"),
+        ("Label", "Red Bird (from 1964), later Mercury"),
+        ("Active", "1963-1968"),
+        ("Peak chart hits", "\"Leader of the Pack\" (Hot 100 No. 1, 1964); \"Remember (Walking in the Sand)\" (Hot 100 No. 5, 1964); \"I Can Never Go Home Anymore\" (Hot 100 No. 6, 1965)"),
+    ]),
     "merle-haggard": dict(years=[1965, 1966, 1967, 1968, 1969], rows=[
         ("Origin", "Oildale, California, just north of Bakersfield"),
         ("Born", "Merle Ronald Haggard, April 6, 1937; died April 6, 2016"),
@@ -1352,6 +1360,11 @@ SAME_AS = {
         "https://en.wikipedia.org/wiki/The_Ronettes",
         "https://www.wikidata.org/wiki/Q530886",
         "https://musicbrainz.org/artist/393e5448-896f-43e9-b80b-4ee58e1e71a4",
+    ],
+    "the-shangri-las": [
+        "https://en.wikipedia.org/wiki/The_Shangri-Las",
+        "https://www.wikidata.org/wiki/Q129050",
+        "https://musicbrainz.org/artist/91d01e5f-252d-469d-a16a-12c613e48e5d",
     ],
     "buck-owens": [
         "https://en.wikipedia.org/wiki/Buck_Owens",

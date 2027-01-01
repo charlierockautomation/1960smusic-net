@@ -3374,6 +3374,15 @@
       "description": "Apartment No. 9 was Tammy Wynette's first single, a 1966 cover of a Bobby Austin hit. See how Billy Sherrill and Epic launched her career.",
       "date": "2026-12-30",
       "genre": "country-60s"
+    },
+    {
+      "id": "the-shangri-las",
+      "title": "The Shangri-Las: Queens Girls Who Led the Pack",
+      "slug": "/blog/artists/the-shangri-las/",
+      "type": "artist-bio",
+      "description": "The Shangri-Las were four Queens teens who turned heartbreak into Top 10 hits like Leader of the Pack. Read the full story of the 1960s girl group.",
+      "date": "2027-01-01",
+      "genre": "pop-brill-building"
     }
   ]
 }

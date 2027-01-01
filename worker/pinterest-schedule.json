@@ -814,6 +814,20 @@
    "kind": "otd"
   },
   {
+   "url": "https://1960smusic.net/blog/artists/the-shangri-las/",
+   "feed": "60s-artists",
+   "type": "artist",
+   "title": "The Shangri-Las: Queens Girls Who Led the Pack",
+   "description": "The Shangri-Las were four Queens teens who turned heartbreak into Top 10 hits like Leader of the Pack. Read the full story of the 1960s girl group.",
+   "image": "https://1960smusic.net/pins/artist-the-shangri-las.jpg",
+   "bytes": 137259,
+   "published": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "new": true,
+   "kind": "new",
+   "release": "2027-01-02"
+  },
+  {
    "url": "https://1960smusic.net/blog/on-this-day/february-16/",
    "feed": "on-this-day",
    "type": "otd",
@@ -836,10 +850,10 @@
    "image": "https://1960smusic.net/pins/otd-february-17.jpg",
    "bytes": 107305,
    "published": "2027-01-01",
+   "release": "2027-01-02",
    "first_seen": "2027-01-01",
    "new": true,
-   "kind": "new",
-   "release": "2027-01-02"
+   "kind": "new"
   },
   {
    "url": "https://1960smusic.net/blog/on-this-day/january-16/",
