@@ -3383,6 +3383,15 @@
       "description": "The Shangri-Las were four Queens teens who turned heartbreak into Top 10 hits like Leader of the Pack. Read the full story of the 1960s girl group.",
       "date": "2027-01-01",
       "genre": "pop-brill-building"
+    },
+    {
+      "id": "leader-of-the-pack-shangri-las",
+      "title": "Leader of the Pack: The Shangri-Las' 1964 No. 1",
+      "slug": "/blog/songs/leader-of-the-pack-shangri-las/",
+      "type": "song-story",
+      "description": "Leader of the Pack hit No. 1 for the Shangri-Las in 1964. See how Shadow Morton built a teen tragedy around a motorcycle crash and a BBC ban.",
+      "date": "2027-01-01",
+      "genre": "pop-brill-building"
     }
   ]
 }

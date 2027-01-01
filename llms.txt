@@ -99,6 +99,7 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [The Beatles: The Liverpool Band That Changed Music Forever](https://1960smusic.net/blog/artists/the-beatles/): How four teenagers from Liverpool became the most influential band in music history, from Hamburg's clubs to the studio innovations of Revolver and Sgt. Pepper.
 
 ## Songs
+- [Leader of the Pack: The Shangri-Las' 1964 No. 1](https://1960smusic.net/blog/songs/leader-of-the-pack-shangri-las/): Leader of the Pack hit No. 1 for the Shangri-Las in 1964. See how Shadow Morton built a teen tragedy around a motorcycle crash and a BBC ban.
 - [Apartment No. 9: Tammy Wynette's First Single](https://1960smusic.net/blog/songs/apartment-no-9-tammy-wynette/): Apartment No. 9 was Tammy Wynette's first single, a 1966 cover of a Bobby Austin hit. See how Billy Sherrill and Epic launched her career.
 - [The Tracks of My Tears: Smokey Robinson's Masterpiece](https://1960smusic.net/blog/songs/the-tracks-of-my-tears-smokey-robinson-and-the-miracles/): The Tracks of My Tears reached No. 16 on the Hot 100 and No. 2 on R&B in 1965. Learn how Marv Tarplin's guitar riff became a Grammy Hall of Fame song.
 - [I Second That Emotion: The Miracles' Slip-of-the-Tongue Hit](https://1960smusic.net/blog/songs/i-second-that-emotion-smokey-robinson-and-the-miracles/): I Second That Emotion reached No. 4 on the Hot 100 and No. 1 on R&B in 1967. Learn how Al Cleveland's slip of the tongue became a Miracles hit.
@@ -154,7 +155,6 @@ Sitemap: https://1960smusic.net/sitemap.xml
 - [Somebody to Love: Jefferson Airplane's First Hit, 1967](https://1960smusic.net/blog/songs/somebody-to-love-jefferson-airplane/): Somebody to Love was Darby Slick's song for the Great Society before Jefferson Airplane took it to No. 5 in 1967. How the band's first hit was made.
 - [Wooden Ships by Jefferson Airplane: The 1969 Story](https://1960smusic.net/blog/songs/wooden-ships-jefferson-airplane/): Wooden Ships by Jefferson Airplane began on David Crosby's boat in 1968. How Kantner, Crosby and Stills wrote it, and how the Airplane recut it in 1969.
 - [This Guy's in Love with You: Herb Alpert's Vocal No. 1](https://1960smusic.net/blog/songs/this-guys-in-love-with-you-herb-alpert-and-the-tijuana-brass/): This Guy's in Love with You gave Herb Alpert his first No. 1 in 1968. The Bacharach and David song, the TV special, the one-take vocal and the covers.
-- [Spanish Flea by Herb Alpert & The Tijuana Brass](https://1960smusic.net/blog/songs/spanish-flea-herb-alpert-and-the-tijuana-brass/): Spanish Flea by Herb Alpert & The Tijuana Brass: Julius Wechter's 1965 marimba-and-trumpet tune, a UK No. 3 hit and the sound of The Dating Game.
 
 ## On This Day
 - [On This Day: February 16 in 1960s Music](https://1960smusic.net/blog/on-this-day/february-16/): 16 verified 1960s music events from February 16: the Beatles play Ed Sullivan from Miami, James Brown records Man's World and Detroit honors Aretha.

@@ -704,6 +704,14 @@ SONGS = {
         ("US peak", "No. 6, Billboard Hot 100 (January 1965); No. 3 R&B; No. 9 Cash Box"),
         ("UK peak", "No. 49 (one week, from December 16, 1964)"),
     ]),
+    "leader-of-the-pack-shangri-las": dict(year=1964, rows=[
+        ("Released", "September 20, 1964 (US single); recorded July 1964, Mira Sound Studios, New York City; B-side \"What Is Love\""),
+        ("Label", "Red Bird"),
+        ("Written by", "George \"Shadow\" Morton, Jeff Barry and Ellie Greenwich"),
+        ("Produced by", "George \"Shadow\" Morton"),
+        ("US peak", "No. 1, Billboard Hot 100 (November 28, 1964); No. 8, Cash Box R&B"),
+        ("UK peak", "No. 11 (1965); reissues reached No. 3 (1972) and No. 7 (1976)"),
+    ]),
     "act-naturally-buck-owens": dict(year=1963, rows=[
         ("Released", "March 11, 1963 (non-album single); B-side \"Over and Over Again\"; recorded February 12, 1963, Capitol Studios, Hollywood"),
         ("Label", "Capitol"),
@@ -1624,6 +1632,7 @@ SONG_ALBUMS = {
     "stand-by-your-man-tammy-wynette": "Stand by Your Man",
     "wooden-ships-jefferson-airplane": "Volunteers",
     "apartment-no-9-tammy-wynette": "Your Good Girl's Gonna Go Bad",
+    "leader-of-the-pack-shangri-las": "Leader of the Pack",
 }
 
 # CREDIT_OVERRIDES: names for "Written by" / "Produced by" values the generic
